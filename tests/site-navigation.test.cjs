@@ -23,7 +23,7 @@ function page(file, width, reduced = false) {
   return dom;
 }
 
-for (const file of ['index.html', 'publications.html', 'software.html', 'news.html', 'contact.html', 'resources.html', 'arts_visual.html', 'tutorials/seqs_to_tree.html', 'portal/login.html']) {
+for (const file of ['about.html', 'publications.html', 'software.html', 'news.html', 'contact.html', 'resources.html', 'arts_visual.html', 'tutorials/seqs_to_tree.html', 'portal/login.html']) {
   test(file + ': mobile navigation opens, retains links, and closes', () => {
     const dom = page(file, 390), { window } = dom, doc = window.document;
     try {
@@ -56,8 +56,8 @@ test('desktop dropdown menus retain submenu contents', () => {
   } finally { window.close(); }
 });
 
-test('anchor scrolling remains bound on the homepage', () => {
-  const dom = page('index.html', 1365), { window } = dom;
+test('anchor scrolling remains bound on the biography page', () => {
+  const dom = page('about.html', 1365), { window } = dom;
   try {
     const link = window.document.querySelector('a.scrolly[href="#content"]');
     const event = new window.MouseEvent('click', { bubbles: true, cancelable: true });
@@ -68,7 +68,7 @@ test('anchor scrolling remains bound on the homepage', () => {
 
 
 test('reduced motion makes anchor scrolling immediate', () => {
-  const dom = page('index.html', 1365, true), { window } = dom;
+  const dom = page('about.html', 1365, true), { window } = dom;
   try {
     const durations = [];
     const animate = window.jQuery.fn.animate;
