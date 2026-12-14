@@ -79,3 +79,15 @@ Software cards keep concise introductions in software-card-desc and their
 original context, links, and badges inside native Project details disclosures.
 These disclosures also work without JavaScript. Rebuild minified CSS after
 editing styles, as described above.
+
+Pointillist homepage
+--------------------
+The homepage and its hash routes use the files in assets/pointillism.
+Open index.html directly to preview the site. The illustration order and
+drawing routines live in plates.js. The research summaries live in site.js.
+
+The original publications, software, news, CV and resource pages are the
+sources for the searchable views. After editing them, run npm ci once,
+then npm run build:archive and npm test. Commit the updated content.js
+with the source pages. GitHub Pages serves the committed files directly.
+The previous biography is available at about.html#content.

@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { JSDOM } = require('jsdom');
 
-for (const file of ['index.html', 'publications.html', 'software.html', 'news.html', 'arts_visual.html', 'resources.html', 'contact.html', 'tutorials/seqs_to_tree.html', 'portal/login.html']) {
+for (const file of ['index.html', 'about.html', 'publications.html', 'software.html', 'news.html', 'arts_visual.html', 'resources.html', 'contact.html', 'tutorials/seqs_to_tree.html', 'portal/login.html']) {
   test(file + ': local scripts, stylesheets, and responsive images resolve', () => {
     const dom = new JSDOM(fs.readFileSync(file, 'utf8'));
     try {
