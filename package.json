@@ -2,6 +2,7 @@
   "name": "jlsteenwyk-website",
   "private": true,
   "scripts": {
+    "build:archive": "node scripts/build-archive.cjs",
     "build:css": "node scripts/build-css.cjs",
     "test": "node --test tests/*.test.cjs"
   },
