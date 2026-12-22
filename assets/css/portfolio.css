@@ -519,12 +519,12 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
 
 /* Each tool has one centered logo box and one caption line. */
 .tool-index {
-  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: 1fr;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 1fr;
   gap: 1px; background: var(--faint); border-block: 1px solid var(--line);
 }
 .tool-index a {
-  display: grid; grid-template-rows: 3.6rem auto; justify-items: center; gap: .68rem;
-  padding: 1.35rem .4rem 1.4rem; background: var(--paper); color: var(--muted); text-align: center;
+  display: grid; grid-template-rows: 3.6rem auto; justify-items: center; gap: .5rem;
+  padding: .95rem .4rem 1.05rem; background: var(--paper); color: var(--muted); text-align: center;
   text-decoration: none; line-height: 1.35; font-size: clamp(.78rem, 1vw, .91rem);
 }
 .tool-brand {
@@ -555,9 +555,10 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
 .tool-index [href="#orthoflow"] { --logo-width: 7.15rem; }
 .tool-index [href="#solu"] { --logo-width: 6.5rem; }
 .tool-index [href="#lvbrs"] img { width: 9.2rem; max-width: 100%; aspect-ratio: 2.8; object-fit: cover; object-position: bottom; }
+.tool-index [href="#integrate"] img { width: 8.25rem; transform: translateY(8%); }
 @media (max-width: 940px) {
-  .tool-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .tool-index a { padding-block: 1rem; font-size: .845rem; gap: .55rem; }
+  .tool-index { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tool-index a { padding-block: 1rem; font-size: clamp(.77rem, 1.65vw, .845rem); gap: .55rem; }
 }
 @media (max-width: 870px) {
   .page-software .page-head { display: grid; grid-template-columns: 1fr auto; gap: .25rem .7rem; align-items: center; }
@@ -565,7 +566,7 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
   .page-software .page-head .button { grid-column: 2; grid-row: 1; }
   .page-software .lead { grid-column: 1/-1; }
 }
-@media (max-width: 559px) {
+@media (max-width: 680px) {
   .tool-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tool-index a { grid-template-rows: 3.25rem auto; padding-block: .85rem; gap: .5rem; font-size: clamp(.73rem, 3.35vw, .85rem); }
   .page-software .lead { font-size: 1.04rem; }
