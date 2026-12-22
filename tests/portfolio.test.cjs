@@ -65,6 +65,28 @@ test('the software directory links directly to all monitored projects', () => {
   } finally { dom.window.close(); }
 });
 
+test('software entries display a local logo with a readable name outside the details', () => {
+  const dom = read('software');
+  try {
+    const entries = dom.window.document.querySelectorAll('.project-grid article, .compact-tools li');
+    assert.equal(entries.length, 18);
+    const sources = new Set();
+    for (const entry of entries) {
+      const title = entry.querySelector('h3, b');
+      const logo = title.querySelector('img.software-card-logo');
+      assert.ok(logo && !logo.closest('details'), entry.id);
+      assert.equal(entry.querySelectorAll('.software-card-logo').length, 1);
+      assert.equal(title.textContent.trim().toLowerCase(), entry.id.toLowerCase());
+      assert.equal(logo.getAttribute('alt'), '', 'The text already names ' + entry.id);
+      const src = logo.getAttribute('src');
+      assert.match(src, /^(assets\/images|software_images_cols)\//);
+      assert.ok(fs.existsSync(src) && logo.width > 0 && logo.height > 0, src);
+      sources.add(src);
+    }
+    assert.equal(sources.size, entries.length);
+  } finally { dom.window.close(); }
+});
+
 test('the homepage and directory feature the same four scientific tools in order', () => {
   const home = read('index'), directory = read('software');
   try {
