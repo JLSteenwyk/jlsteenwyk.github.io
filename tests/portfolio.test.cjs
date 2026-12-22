@@ -65,6 +65,40 @@ test('the software directory links directly to all monitored projects', () => {
   } finally { dom.window.close(); }
 });
 
+test('the homepage and directory feature the same four scientific tools in order', () => {
+  const home = read('index'), directory = read('software');
+  try {
+    const main = home.window.document;
+    const software = directory.window.document;
+    const featured = ['iris', 'ClipKIT', 'PhyKIT', 'BioKIT'];
+    const links = [...main.querySelectorAll('.featured-tool')].map(a => a.href);
+    assert.deepEqual(links, featured.map(name => 'https://jlsteenwyk.com/' + name + '/'));
+    const tools = [...software.querySelectorAll('#featured article')];
+    assert.deepEqual(tools.map(tool => tool.id), featured);
+    assert.deepEqual(tools.map(tool => tool.querySelector('a.primary').href), links);
+    assert.ok(software.querySelector('#more-software #aura a[href="https://jlsteenwyk.com/aura/"]'));
+    assert.doesNotMatch(main.documentElement.outerHTML, /jlsteenwyk\.com\/aura\//i);
+  } finally { home.window.close(); directory.window.close(); }
+});
+
+test('the profile leads with research and keeps former affiliations out of current contact details', () => {
+  const home = read('index'), contact = read('contact', true), cv = read('curriculum_vitae');
+  try {
+    const doc = home.window.document, reach = contact.window.document;
+    assert.match(doc.querySelector('h1').textContent, /genome evolution/i);
+    assert.doesNotMatch(doc.querySelector('h1').textContent, /Steenwyk/);
+    for (const page of [doc, reach]) assert.doesNotMatch(page.documentElement.outerHTML, /berkeley/i);
+    const person = JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
+    assert.equal(person.image, doc.querySelector('meta[property="og:image"]').content);
+    assert.ok(fs.existsSync(new URL(person.image).pathname.slice(1)));
+    assert.equal(doc.querySelector('.portrait').src, reach.querySelector('.portrait').src);
+    assert.match(reach.querySelector('.address').textContent, /@gmail\.com$/);
+    for (const entry of cv.window.document.querySelectorAll('#academic li')) {
+      if (/Berkeley/.test(entry.textContent)) assert.doesNotMatch(entry.textContent, /Since|Present/i);
+    }
+  } finally { home.window.close(); contact.window.close(); cv.window.close(); }
+});
+
 test('DOI buttons and citation badges identify the paper being displayed', () => {
   const dom = read('publications');
   try {

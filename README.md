@@ -6,7 +6,7 @@ The seven primary pages use assets/css/portfolio.css and assets/js/portfolio.js.
 
 ## Layout and type
 
-The content column is at most 1,216 px wide. The homepage pairs a two-line name and introduction with a portrait surrounded by a gene tree. At 740 px and below, the figure follows the introduction. At 870 px and below, the menu becomes a disclosure. Without JavaScript the links remain in view.
+The content column is at most 1,216 px wide. The homepage introduces genome evolution with a question about gene loss and a portrait surrounded by a gene tree. The name sits in the shared masthead. At 740 px and below, the figure follows the introduction. At 870 px and below, the menu becomes a disclosure. Without JavaScript the links remain in view.
 
 The fonts are local copies of Newsreader and DM Sans with their licenses in assets/fonts/portfolio. Use the variables at the top of the stylesheet for typography, spacing and color. Preserve underlines in body text, visible keyboard focus, zoom and reduced-motion behavior.
 
@@ -15,7 +15,7 @@ The fonts are local copies of Newsreader and DM Sans with their licenses in asse
 - **Home.** Keep the four links under Selected software and the detailed directory consistent. The figure is a static vector drawing of the [published PhyKIT example](https://github.com/JLSteenwyk/PhyKIT/blob/958e31f/docs/data/Steenwyk_etal_mBio_2019_EOG091N44MS.tre) from [Steenwyk et al. (2019)](https://doi.org/10.1128/mBio.00925-19). The diagram preserves the branching pattern. The lengths are illustrative. The full-size view uses the SVG fragment identifiers to highlight groups. The portrait is served separately.
 - **Publications.** Each article has a stable ID, year, type and PDF flag. Keep full author lists in the document, including the initially open details element for long lists. Update the DOI in the visible citation, copy button and citation badges together. The badge providers load only when a reader requests metrics. The search covers names, titles, journals and DOIs without writing the query to the address bar.
 - **News.** Each year heading immediately precedes its story group. Each news item has a year attribute, date, headline and source.
-- **Software.** Preserve anchor IDs on existing tools. Use the exact published path and capitalization for project links. The Iris and Aura examples and marks are from the project repositories. See their accompanying licenses in assets/images/portfolio.
+- **Software.** Preserve anchor IDs on existing tools. Use the exact published path and capitalization for project links. Feature Iris, ClipKIT, PhyKIT and BioKIT in the same order as on the homepage. Aura is listed under Other tools. The Iris figure and mark come from the project repository. See iris-LICENSE.txt in assets/images/portfolio.
 - **CV.** The downloadable PDF and the web highlights have different update schedules. Change the displayed PDF date when the document changes.
 - **Resources and contact.** Recheck external destinations when updating the resource list. Keep download labels and file sizes current. Email addresses in the HTML retain the original bracket notation. The copy controls use the browser clipboard only when clicked.
 
