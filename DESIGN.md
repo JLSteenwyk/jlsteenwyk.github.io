@@ -29,7 +29,7 @@ The inline SVG is static so the plot displays without a build step, network requ
 
 ## Software examples
 
-The Software page presents four examples before the logo directory. Each control group uses native radios. Keep the heading, graphic, caption, description, project links and optional project details in the same reading order on desktop and mobile.
+The Software page starts with the 20-logo directory. Keep each featured tool’s description and project links visible. Its example uses native radio controls inside the existing disclosure and stays closed until requested.
 
 - Iris plots petal length and width in centimeters from the same 150 records linked above. The two views in [petal-dimensions.svg](assets/images/portfolio/petal-dimensions.svg) use identical positions. The second view includes species labels and distinct markers. The tests compare every position to the CSV.
 - ClipKIT illustrates one trimming strategy on a fixed four-row simulated alignment. Original column numbers stay visible in both views.
