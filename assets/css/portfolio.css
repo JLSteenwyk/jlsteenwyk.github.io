@@ -146,8 +146,7 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .footer-row a:hover { text-decoration: underline; color: var(--accent); }
 
 /* Homepage */
-.hero { display: grid; grid-template-columns: 1fr 48%; gap: 2.5%; align-items: center; padding-block: clamp(2rem, 3vw, 3.2rem); }
-.hero-text { padding-bottom: 1rem; }
+.hero { display: grid; grid-template-columns: 1fr 48%; gap: 2.5%; align-items: center; padding-block: clamp(3.25rem, 5.6vw, 5.4rem); }
 .hero h1 {
   font-size: min(5.55vw, 4.875rem);
   font-weight: 440; letter-spacing: -.046em; line-height: 1.04;
@@ -156,18 +155,8 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .hero h1 em { display: block; color: var(--accent); font-weight: 415; }
 .intro { font-size: clamp(1.16rem, 1.55vw, 1.4rem); max-width: 24em; line-height: 1.52; letter-spacing: -.018em; }
 .hero .actions { margin-top: clamp(1.65rem, 2.5vw, 2.45rem); }
-.hero-figure { position: relative; width: 100%; max-width: 32rem; margin-inline: auto; text-align: center; }
-.portrait-tree, .viewer-chart { position: relative; }
-.portrait-tree img, .viewer-chart img { display: block; width: 100%; }
-.portrait-tree .portrait {
-  position: absolute; inset: 0; margin: auto; width: 31.5%;
-  border-radius: 50%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%;
-}
-.hero-figure figcaption { margin-top: .45rem; }
-.tree-link { color: var(--muted); font-size: .865rem; font-weight: 500; min-height: 2.4rem; }
-.tree-link:hover { color: var(--accent); }
-.tree-link[aria-haspopup]::after { content: ""; cursor: zoom-in; position: absolute; inset: 0; border-radius: 50%; }
-.tree-link .icon { color: var(--accent); }
+.portrait { display: block; border-radius: var(--round); image-rendering: pixelated; }
+.hero .portrait { justify-self: center; width: min(76%, 23rem); }
 .tool-strip { background: var(--wash); border-block: 1px solid var(--line); padding-block: 2.15rem 2.35rem; }
 .tool-strip h2 { font-size: clamp(1.85rem, 2.6vw, 2.5rem); }
 .featured-tools { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(4, 1fr); }
@@ -215,7 +204,8 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .pick:hover .pick-title { text-decoration: underline; color: var(--accent); text-decoration-thickness: 1px; }
 .pick-pdf { font-size: .85rem; letter-spacing: .05em; font-weight: 650; }
 
-/* The full-size figure is independent of the portrait. */
+/* Interactive figure in the Phylogenomics section. */
+.tree-link { margin-top: .75rem; min-height: 2.5rem; }
 body:has(dialog[open]) { overflow: hidden; }
 #tree-viewer {
   color: var(--body); background: var(--paper); border: 1px solid var(--line);
@@ -229,7 +219,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .viewer form { position: absolute; top: .75rem; right: .75rem; }
 .close { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--wash); color: var(--ink); }
 .close:hover { background: var(--line); }
-.viewer-chart { width: min(100%, 80dvh); margin: auto; }
+.viewer-chart { position: relative; width: min(100%, 80dvh); margin: auto; }
+.viewer-chart img { display: block; width: 100%; }
 .figure-count {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column;
   color: var(--ink); line-height: 1;
@@ -301,12 +292,10 @@ body:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 740px) {
   :root { --gutter: clamp(1.25rem,6vw,2.4rem); }
   .hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.75rem 0 2rem; }
-  .hero-text { padding-bottom: 0; }
   .hero .eyebrow { font-size: clamp(.63rem, 2.7vw, .8rem); }
   .hero h1 { font-size: min(11.25vw, 4.65rem); margin-block: .4em .2em; }
   .intro { max-width: 28em; font-size: 1.125rem; }
-  .hero-figure { max-width: 26rem; }
-  .hero-figure figcaption { margin-top: .1rem; }
+  .hero .portrait { width: min(64%, 15rem); }
   .hero .button { padding-inline: 1.1rem; font-size: .96rem; }
   .viewer { grid-template-columns: 1fr; gap: 1rem; padding: 2.5rem 1.25rem 1.5rem; }
   .viewer-chart { width: min(100%, 25rem); }
@@ -630,7 +619,7 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
 .copy-email { min-height: 2.25rem; }
 .contact-layout .actions { gap: 1rem 1.6rem; }
 .contact-profile { padding-top: .5rem; }
-.contact-profile .portrait { width: min(100%, 335px); aspect-ratio: 4/5; object-fit: cover; object-position: 50% 24%; border-radius: var(--round); }
+.contact-profile .portrait { width: min(100%, 18rem); }
 .contact-profile h2 { margin-top: 1.6rem; font-size: clamp(1.5rem, 2.05vw, 1.8rem); }
 .contact-profile p { margin-block: .6rem 1.2rem; font-style: normal; font-size: 1rem; }
 @media (max-width: 940px) {

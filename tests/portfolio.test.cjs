@@ -91,7 +91,16 @@ test('the profile leads with research and keeps former affiliations out of curre
     const person = JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
     assert.equal(person.image, doc.querySelector('meta[property="og:image"]').content);
     assert.ok(fs.existsSync(new URL(person.image).pathname.slice(1)));
-    assert.equal(doc.querySelector('.portrait').src, reach.querySelector('.portrait').src);
+    assert.equal(person.image, 'https://jlsteenwyk.com/images/17225603.jpeg');
+    for (const page of [doc, reach]) {
+      const portrait = page.querySelector('img.portrait');
+      assert.equal(portrait.getAttribute('src'), 'images/17225603.jpeg');
+      assert.equal(portrait.width, portrait.height);
+    }
+    assert.ok(doc.querySelector('.hero > img.portrait'));
+    assert.equal(doc.querySelectorAll('.hero img').length, 1);
+    assert.ok(doc.querySelector('#phylogenomics .tree-link'));
+    assert.ok(!doc.querySelector('.hero #tree-viewer, .hero .tree-link, .portrait-tree'));
     assert.match(reach.querySelector('.address').textContent, /@gmail\.com$/);
     for (const entry of cv.window.document.querySelectorAll('#academic li')) {
       if (/Berkeley/.test(entry.textContent)) assert.doesNotMatch(entry.textContent, /Since|Present/i);
