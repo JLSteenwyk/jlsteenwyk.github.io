@@ -46,7 +46,7 @@
 <a class="skip" href="#main">Skip to main content</a>
 <header class="masthead" id="header">
   <div class="wrap header-row" id="titleBar">
-    <a href="index.html" class="signature" aria-label="Jacob L. Steenwyk, home"><img src="assets/images/portfolio/mark.svg" alt="" width="36" height="36"/>Jacob L. Steenwyk</a>
+    <a href="index.html" class="signature" aria-label="Jacob L. Steenwyk, home"><img class="portrait" src="images/17225603.jpeg" width="460" height="460" alt=""/>Jacob L. Steenwyk</a>
     <button type="button" class="toggle" aria-controls="navPanel" aria-expanded="false">Menu <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
     <div id="navPanel">
       <nav id="nav" aria-label="Main">
@@ -57,63 +57,249 @@
           <li><a href="news.html" class="nav-link">News</a></li>
           <li><a href="curriculum_vitae.html" class="nav-link">CV</a></li>
           <li><a href="resources.html" class="nav-link">Resources</a></li>
-          <li><a href="contact.html" class="nav-link">Contact <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
     </div>
   </div>
 </header>
 <main id="main" tabindex="-1">
-<section class="hero wrap" id="banner" aria-labelledby="home-title">
-    <div class="hero-text">
-      <h1 id="home-title">Genomics, AI <em>&amp; tool building</em></h1>
-      <p class="intro">I study how species evolve, test AI on scientific questions, and build open-source software.</p>
-      <div class="actions">
-        <a class="button primary" href="publications.html">Publications <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-        <a class="button" href="software.html">Software <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+  <header class="hero wrap" id="banner">
+    <h1 id="home-title">Genomics, AI <span>&amp; tool building</span></h1>
+    <p class="intro">I study how species evolve, test AI on scientific questions, and build open-source software.</p>
+  </header>
+
+  <figure class="iris-figure wrap" aria-labelledby="iris-question">
+    <a class="iris-flower" href="assets/images/portfolio/iris-flower.svg" aria-label="Enlarge the iris illustration">
+      <img src="assets/images/portfolio/iris-flower.svg" width="317" height="329" alt="A botanical sketch labels the upright petal and the spreading sepal of an iris."/>
+    </a>
+    <div class="iris-graph" id="iris-graph">
+      <svg viewBox="0 0 424 289" role="img" aria-labelledby="iris-title iris-desc">
+        <title id="iris-title">Petal and sepal lengths of 150 irises</title>
+        <desc id="iris-desc">Each point gives petal length horizontally and sepal length vertically, in centimeters. Of the 123 positions, 99 contain one flower, 21 contain two and 3 contain three.</desc>
+        <defs>
+          <circle id="iris-single" r="2.35" fill="currentColor"/>
+          <circle id="iris-pair" r="1.94" fill="var(--paper)" stroke="#90301e" stroke-width="1.15"/>
+          <rect id="iris-triple" x="-2.5" y="-2.5" width="5" height="5" fill="#322978"/>
+        </defs>
+        <path stroke="#ced7cf" d="M49 17H410 M49 73H410 M49 129H410 M49 185H410 M49 241H410"/>
+        <g fill="currentColor" text-anchor="middle">
+          <text x="35" y="22">8</text><text x="35" y="78">7</text><text x="35" y="134">6</text>
+          <text x="35" y="190">5</text><text x="35" y="246">4</text>
+          <text x="59" y="262">1</text><text x="116" y="262">2</text><text x="173" y="262">3</text>
+          <text x="230" y="262">4</text><text x="287" y="262">5</text><text x="344" y="262">6</text><text x="401" y="262">7</text>
+          <text x="230" y="284">Petal length (cm)</text>
+          <text transform="translate(13 129) rotate(-90)">Sepal length (cm)</text>
+        </g>
+        <!-- iris.csv, in cm. x = 59 + 57(petal - 1), y = 241 - 56(sepal - 4). -->
+        <g class="iris-marks">
+            <!-- 1 flower per position -->
+            <use href="#iris-single" x="59.0" y="207.4"/>
+            <use href="#iris-single" x="64.7" y="224.2"/>
+            <use href="#iris-single" x="70.4" y="185.0"/>
+            <use href="#iris-single" x="70.4" y="140.2"/>
+            <use href="#iris-single" x="76.1" y="213.0"/>
+            <use href="#iris-single" x="76.1" y="201.8"/>
+            <use href="#iris-single" x="76.1" y="185.0"/>
+            <use href="#iris-single" x="76.1" y="162.6"/>
+            <use href="#iris-single" x="76.1" y="157.0"/>
+            <use href="#iris-single" x="81.8" y="218.6"/>
+            <use href="#iris-single" x="81.8" y="173.8"/>
+            <use href="#iris-single" x="81.8" y="157.0"/>
+            <use href="#iris-single" x="87.5" y="207.4"/>
+            <use href="#iris-single" x="87.5" y="185.0"/>
+            <use href="#iris-single" x="87.5" y="168.2"/>
+            <use href="#iris-single" x="87.5" y="145.8"/>
+            <use href="#iris-single" x="93.2" y="201.8"/>
+            <use href="#iris-single" x="93.2" y="179.4"/>
+            <use href="#iris-single" x="98.9" y="179.4"/>
+            <use href="#iris-single" x="98.9" y="145.8"/>
+            <use href="#iris-single" x="110.3" y="196.2"/>
+            <use href="#iris-single" x="110.3" y="179.4"/>
+            <use href="#iris-single" x="173.0" y="179.4"/>
+            <use href="#iris-single" x="190.1" y="190.6"/>
+            <use href="#iris-single" x="190.1" y="185.0"/>
+            <use href="#iris-single" x="201.5" y="185.0"/>
+            <use href="#iris-single" x="201.5" y="145.8"/>
+            <use href="#iris-single" x="207.2" y="151.4"/>
+            <use href="#iris-single" x="212.9" y="157.0"/>
+            <use href="#iris-single" x="218.6" y="157.0"/>
+            <use href="#iris-single" x="224.3" y="173.8"/>
+            <use href="#iris-single" x="224.3" y="151.4"/>
+            <use href="#iris-single" x="224.3" y="140.2"/>
+            <use href="#iris-single" x="230.0" y="140.2"/>
+            <use href="#iris-single" x="230.0" y="129.0"/>
+            <use href="#iris-single" x="230.0" y="123.4"/>
+            <use href="#iris-single" x="235.7" y="151.4"/>
+            <use href="#iris-single" x="235.7" y="145.8"/>
+            <use href="#iris-single" x="235.7" y="140.2"/>
+            <use href="#iris-single" x="241.4" y="151.4"/>
+            <use href="#iris-single" x="241.4" y="134.6"/>
+            <use href="#iris-single" x="247.1" y="117.8"/>
+            <use href="#iris-single" x="247.1" y="106.6"/>
+            <use href="#iris-single" x="252.8" y="157.0"/>
+            <use href="#iris-single" x="252.8" y="112.2"/>
+            <use href="#iris-single" x="252.8" y="95.4"/>
+            <use href="#iris-single" x="252.8" y="89.8"/>
+            <use href="#iris-single" x="258.5" y="190.6"/>
+            <use href="#iris-single" x="258.5" y="162.6"/>
+            <use href="#iris-single" x="258.5" y="151.4"/>
+            <use href="#iris-single" x="258.5" y="145.8"/>
+            <use href="#iris-single" x="258.5" y="117.8"/>
+            <use href="#iris-single" x="258.5" y="106.6"/>
+            <use href="#iris-single" x="264.2" y="123.4"/>
+            <use href="#iris-single" x="264.2" y="101.0"/>
+            <use href="#iris-single" x="264.2" y="95.4"/>
+            <use href="#iris-single" x="269.9" y="112.2"/>
+            <use href="#iris-single" x="269.9" y="89.8"/>
+            <use href="#iris-single" x="269.9" y="73.0"/>
+            <use href="#iris-single" x="275.6" y="134.6"/>
+            <use href="#iris-single" x="275.6" y="129.0"/>
+            <use href="#iris-single" x="275.6" y="117.8"/>
+            <use href="#iris-single" x="275.6" y="84.2"/>
+            <use href="#iris-single" x="281.3" y="151.4"/>
+            <use href="#iris-single" x="281.3" y="123.4"/>
+            <use href="#iris-single" x="281.3" y="78.6"/>
+            <use href="#iris-single" x="287.0" y="145.8"/>
+            <use href="#iris-single" x="287.0" y="129.0"/>
+            <use href="#iris-single" x="287.0" y="112.2"/>
+            <use href="#iris-single" x="287.0" y="89.8"/>
+            <use href="#iris-single" x="292.7" y="134.6"/>
+            <use href="#iris-single" x="292.7" y="129.0"/>
+            <use href="#iris-single" x="292.7" y="112.2"/>
+            <use href="#iris-single" x="292.7" y="101.0"/>
+            <use href="#iris-single" x="292.7" y="78.6"/>
+            <use href="#iris-single" x="298.4" y="101.0"/>
+            <use href="#iris-single" x="298.4" y="89.8"/>
+            <use href="#iris-single" x="309.8" y="117.8"/>
+            <use href="#iris-single" x="309.8" y="78.6"/>
+            <use href="#iris-single" x="315.5" y="106.6"/>
+            <use href="#iris-single" x="315.5" y="101.0"/>
+            <use href="#iris-single" x="315.5" y="84.2"/>
+            <use href="#iris-single" x="321.2" y="123.4"/>
+            <use href="#iris-single" x="321.2" y="89.8"/>
+            <use href="#iris-single" x="326.9" y="78.6"/>
+            <use href="#iris-single" x="332.6" y="101.0"/>
+            <use href="#iris-single" x="332.6" y="89.8"/>
+            <use href="#iris-single" x="332.6" y="61.8"/>
+            <use href="#iris-single" x="338.3" y="84.2"/>
+            <use href="#iris-single" x="338.3" y="67.4"/>
+            <use href="#iris-single" x="344.0" y="112.2"/>
+            <use href="#iris-single" x="344.0" y="61.8"/>
+            <use href="#iris-single" x="349.7" y="61.8"/>
+            <use href="#iris-single" x="349.7" y="50.6"/>
+            <use href="#iris-single" x="349.7" y="33.8"/>
+            <use href="#iris-single" x="361.1" y="56.2"/>
+            <use href="#iris-single" x="366.8" y="22.6"/>
+            <use href="#iris-single" x="378.2" y="39.4"/>
+            <use href="#iris-single" x="395.3" y="33.8"/>
+            <!-- 2 flowers per position -->
+            <g transform="translate(76.1 218.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(81.8 207.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(81.8 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(81.8 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(81.8 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(81.8 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(87.5 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(87.5 173.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(87.5 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(93.2 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(98.9 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(230.0 157.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(241.4 145.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(258.5 129.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(269.9 123.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(281.3 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(304.1 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(321.2 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(321.2 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(326.9 89.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <g transform="translate(383.9 33.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+            <!-- 3 flowers per position -->
+            <g transform="translate(87.5 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+            <g transform="translate(93.2 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+            <g transform="translate(292.7 140.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+        </g>
+      </svg>
+      <div class="iris-key" aria-hidden="true">
+        <span class="ordinary">123 distinct pairs of lengths</span>
+        <span class="multiple single">99 singles</span>
+        <span class="multiple pair">21 pairs</span>
+        <span class="multiple triple">3 triples</span>
       </div>
     </div>
-    <img class="portrait" src="images/17225603.jpeg" width="460" height="460" alt="Pixel art portrait of Jacob L. Steenwyk" fetchpriority="high"/>
-  </section>
-  <section class="tool-strip" aria-labelledby="featured-heading">
-    <div class="wrap">
+    <figcaption>
+      <h2 id="iris-question">Why do 150 flowers make only 123 dots?</h2>
+      <p>Some irises have identical petal and sepal lengths, so their dots overlap.</p>
+      <label class="iris-control"><input type="checkbox" name="overlaps" aria-controls="iris-graph" aria-describedby="iris-desc"/> Show overlaps</label>
+      <a class="iris-link" href="https://jlsteenwyk.com/iris/joint.html">Explore the data in Iris</a>
+      <details class="iris-source">
+        <summary>Data and credits</summary>
+        <p>R. Fisher (1936), <a href="https://doi.org/10.24432/C56C76">Iris</a>, UCI Machine Learning Repository (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). I grouped the <a href="assets/images/portfolio/iris.csv" download>150 records (CSV)</a> by petal and sepal length. Illustration and reformatted data from <a href="https://github.com/JLSteenwyk/iris">Iris</a> v2.1.0.</p>
+      </details>
+    </figcaption>
+  </figure>
+
+  <div class="wrap highlights">
+    <section aria-labelledby="featured-heading">
       <div class="section-line">
-        <h2 id="featured-heading">Selected software</h2>
-        <a class="inline-link" href="software.html">All software <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <h2 id="featured-heading">Software</h2>
+        <a href="software.html">All 20 tools</a>
       </div>
       <div class="featured-tools">
-      <a class="featured-tool" href="https://jlsteenwyk.com/iris/">
-        <img class="product-mark" src="assets/images/portfolio/iris.svg" width="60" height="60" alt=""/>
-        <span><b>Iris <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></b><span>AI-assisted figures</span></span>
-      </a>
-      <a class="featured-tool" href="https://jlsteenwyk.com/ClipKIT/">
-        <img class="product-mark" src="assets/images/portfolio/clipkit.svg" width="60" height="60" alt=""/>
-        <span><b>ClipKIT <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></b><span>Alignment trimming</span></span>
-      </a>
-      <a class="featured-tool" href="https://jlsteenwyk.com/PhyKIT/">
-        <img class="product-mark" src="assets/images/portfolio/phykit.svg" width="60" height="60" alt=""/>
-        <span><b>PhyKIT <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></b><span>Phylogenomics</span></span>
-      </a>
-      <a class="featured-tool" href="https://jlsteenwyk.com/BioKIT/">
-        <img class="product-mark" src="assets/images/portfolio/biokit.svg" width="60" height="60" alt=""/>
-        <span><b>BioKIT <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></b><span>Genome analysis</span></span>
-      </a>
+        <a class="featured-tool" href="https://jlsteenwyk.com/iris/">
+          <img class="product-mark" src="assets/images/portfolio/iris.svg" width="36" height="36" alt=""/>
+          <b>Iris</b><span>AI-assisted figures</span>
+        </a>
+        <a class="featured-tool" href="https://jlsteenwyk.com/ClipKIT/">
+          <img class="product-mark" src="assets/images/portfolio/clipkit.svg" width="36" height="36" alt=""/>
+          <b>ClipKIT</b><span>Alignment trimming</span>
+        </a>
+        <a class="featured-tool" href="https://jlsteenwyk.com/PhyKIT/">
+          <img class="product-mark" src="assets/images/portfolio/phykit.svg" width="36" height="36" alt=""/>
+          <b>PhyKIT</b><span>Phylogenomics</span>
+        </a>
+        <a class="featured-tool" href="https://jlsteenwyk.com/BioKIT/">
+          <img class="product-mark" src="assets/images/portfolio/biokit.svg" width="36" height="36" alt=""/>
+          <b>BioKIT</b><span>Genome analysis</span>
+        </a>
       </div>
-    </div>
-  </section>
+    </section>
+    <section aria-labelledby="selected-heading">
+      <div class="section-line">
+        <h2 id="selected-heading">Publications</h2>
+        <a href="publications.html">Full list</a>
+      </div>
+      <div class="picks">
+        <a class="pick" href="publication_pdfs/2026_David_etal_Current_Biology.pdf">
+          <span class="pick-title">Discovery of additional ancient genome duplications in yeasts</span>
+          <span class="pick-meta"><i>Current Biology</i> (2026) <span>PDF</span></span>
+        </a>
+        <a class="pick" href="https://arxiv.org/abs/2604.09554">
+          <span class="pick-title">LABBench2: An Improved Benchmark for AI Systems Performing Biology Research</span>
+          <span class="pick-meta"><i>arXiv</i> (2026) <span>Preprint</span></span>
+        </a>
+        <a class="pick" href="publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf">
+          <span class="pick-title">PhyKIT: A Multitool for Phylogenomics</span>
+          <span class="pick-meta"><i>Current Protocols</i> (2024) <span>PDF</span></span>
+        </a>
+      </div>
+    </section>
+  </div>
+
   <section id="content" class="wrap research" tabindex="-1" aria-labelledby="about-heading">
     <div class="bio">
       <h2 id="about-heading">My research</h2>
       <p>I’m an evolutionary biologist and bioinformatician. I welcome <a href="contact.html">new collaborations</a>.</p>
       <nav aria-label="Academic profiles">
-        <a class="inline-link" href="curriculum_vitae.html">CV <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-        <a class="inline-link" href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
-        <a class="inline-link" href="https://github.com/JLSteenwyk">GitHub <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+        <a class="inline-link" href="curriculum_vitae.html">CV</a>
+        <a class="inline-link" href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="inline-link" href="https://github.com/JLSteenwyk">GitHub</a>
       </nav>
     </div>
     <div id="ResearchInterests" class="topic-list">
       <details class="topic" id="phylogenomics">
-        <summary><span class="ordinal" aria-hidden="true">01</span>Genomics <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+        <summary>Genomics <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
         <div class="topic-inner">
           <div>
             <p>I compare genomes to trace how fungi and animals evolved. With the <a href="https://y1000plus.wei.wisc.edu/">Y1000+ project</a>, I study why some yeasts thrive without genes their relatives need.</p>
@@ -127,10 +313,10 @@
         </div>
       </details>
       <details class="topic" id="ai">
-        <summary><span class="ordinal" aria-hidden="true">02</span>AI for science <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+        <summary>AI for science <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
         <div class="topic-inner">
           <div>
-            <p>I test AI on questions biologists ask and study how models represent uncertainty. With <a href="https://jlsteenwyk.com/iris/">Iris</a>, I help scientists turn data into figures.</p>
+            <p>I study how well AI answers biology questions and how language models represent uncertainty.</p>
             <p class="minor">Preprints</p>
             <div class="topic-papers">
               <a href="https://arxiv.org/abs/2604.09554">LABBench2 <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
@@ -143,7 +329,7 @@
         </div>
       </details>
       <details class="topic">
-        <summary><span class="ordinal" aria-hidden="true">03</span>Open-source tools <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+        <summary>Open-source tools <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
         <div class="topic-inner">
           <div>
             <p>I built <a href="https://clipkit.genomelybio.com/">ClipKIT</a> to trim sequence alignments and <a href="https://jlsteenwyk.com/PhyKIT/">PhyKIT</a> to analyze evolutionary trees.</p>
@@ -164,7 +350,6 @@
           <div class="figure-count" aria-live="polite" aria-atomic="true"><span>90</span><small>species</small></div>
         </div>
         <div class="figure-text">
-          <span class="eyebrow">Phylogenomics</span>
           <h2 id="tree-name">A fungal gene tree</h2>
           <p>Each dot represents a different fungus. Follow two branches inward to see where their copies of the same gene share an ancestor.</p>
           <fieldset class="legend">
@@ -179,29 +364,6 @@
         </div>
       </div>
     </dialog>
-  </section>
-  <section class="wrap selected-papers" aria-labelledby="selected-heading">
-    <div class="section-line">
-      <h2 id="selected-heading">Selected publications</h2>
-      <a class="inline-link" href="publications.html">All publications <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-    </div>
-    <div class="picks">
-      <a href="publication_pdfs/2026_David_etal_Current_Biology.pdf" class="pick">
-        <span class="pick-meta"><i>Current Biology</i> · 2026</span>
-        <span class="pick-title">Discovery of additional ancient genome duplications in yeasts</span>
-        <span class="pick-pdf">PDF <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
-      </a>
-      <a href="https://arxiv.org/abs/2604.09554" class="pick">
-        <span class="pick-meta"><i>arXiv</i> · 2026</span>
-        <span class="pick-title">LABBench2: An Improved Benchmark for AI Systems Performing Biology Research</span>
-        <span class="pick-pdf">Preprint <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
-      </a>
-      <a href="publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf" class="pick">
-        <span class="pick-meta"><i>Current Protocols</i> · 2024</span>
-        <span class="pick-title">PhyKIT: A Multitool for Phylogenomics</span>
-        <span class="pick-pdf">PDF <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
-      </a>
-    </div>
   </section>
 </main>
 <footer id="footer">

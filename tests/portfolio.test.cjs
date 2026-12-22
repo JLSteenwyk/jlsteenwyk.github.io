@@ -135,7 +135,7 @@ test('the profile leads with research and keeps former affiliations out of curre
   try {
     const doc = home.window.document, reach = contact.window.document;
     assert.match(doc.querySelector('h1').textContent, /genomics, AI & tool building/i);
-    const topics = [...doc.querySelectorAll('.topic summary')].map(el => el.textContent.replace(/^\d+/, '').trim());
+    const topics = [...doc.querySelectorAll('.topic summary')].map(el => el.textContent.trim());
     assert.deepEqual(topics, ['Genomics', 'AI for science', 'Open-source tools']);
     assert.equal(doc.querySelectorAll('.topic[open]').length, 0);
     assert.match(doc.querySelector('.pick[href="https://arxiv.org/abs/2604.09554"]').textContent, /LABBench2.*Preprint/s);
@@ -150,15 +150,56 @@ test('the profile leads with research and keeps former affiliations out of curre
       assert.equal(portrait.getAttribute('src'), 'images/17225603.jpeg');
       assert.equal(portrait.width, portrait.height);
     }
-    assert.ok(doc.querySelector('.hero > img.portrait'));
-    assert.equal(doc.querySelectorAll('.hero img').length, 1);
+    assert.ok(doc.querySelector('.signature > img.portrait'));
+    assert.equal(doc.querySelectorAll('img.portrait').length, 1);
     assert.ok(doc.querySelector('#phylogenomics .tree-link'));
-    assert.ok(!doc.querySelector('.hero #tree-viewer, .hero .tree-link, .portrait-tree'));
+    assert.ok(!doc.querySelector('.hero #tree-viewer, .hero .tree-link, .portrait-tree, .iris-figure .portrait'));
     assert.match(reach.querySelector('.address').textContent, /@gmail\.com$/);
     for (const entry of cv.window.document.querySelectorAll('#academic li')) {
       if (/Berkeley/.test(entry.textContent)) assert.doesNotMatch(entry.textContent, /Since|Present/i);
     }
   } finally { home.window.close(); contact.window.close(); cv.window.close(); }
+});
+
+test('the homepage shows all 150 Iris observations at their measured positions, including duplicates', () => {
+  const home = read('index');
+  try {
+    const doc = home.window.document;
+    const figure = doc.querySelector('.iris-figure');
+    const control = figure.querySelector('label input[type=checkbox]');
+    assert.equal(control.getAttribute('aria-controls'), figure.querySelector('.iris-graph').id);
+    assert.equal(control.checked, false);
+    assert.ok(figure.querySelector('a[href="https://jlsteenwyk.com/iris/joint.html"]'));
+    const csv = fs.readFileSync(figure.querySelector('a[download]').getAttribute('href'), 'utf8');
+    const rows = csv.trim().split(/\r?\n/).slice(1);
+    assert.equal(rows.length, 150);
+    const expected = new Map();
+    for (const row of rows) {
+      const [, , sepal, , petal] = row.split(',');
+      const x = (59 + 57 * (petal - 1)).toFixed(1);
+      const y = (241 - 56 * (sepal - 4)).toFixed(1);
+      const key = x + ',' + y;
+      expected.set(key, (expected.get(key) || 0) + 1);
+    }
+    const marks = figure.querySelector('.iris-marks');
+    assert.equal(marks.children.length, 123);
+    for (const mark of marks.children) {
+      const repeated = mark.querySelector('.multiple');
+      const [x, y] = repeated
+        ? mark.getAttribute('transform').match(/[\d.]+/g)
+        : [mark.getAttribute('x'), mark.getAttribute('y')];
+      const key = x + ',' + y;
+      const count = expected.get(key);
+      assert.ok(count, key);
+      const shape = ['single', 'pair', 'triple'][count - 1];
+      assert.equal((repeated || mark).getAttribute('href'), '#iris-' + shape, key);
+      if (repeated) assert.equal(mark.querySelector('.ordinary').getAttribute('href'), '#iris-single');
+      expected.delete(key);
+    }
+    assert.equal(expected.size, 0);
+    assert.equal(marks.querySelectorAll('[href="#iris-pair"]').length, 21);
+    assert.equal(marks.querySelectorAll('[href="#iris-triple"]').length, 3);
+  } finally { home.window.close(); }
 });
 
 test('DOI buttons and citation badges identify the paper being displayed', () => {
