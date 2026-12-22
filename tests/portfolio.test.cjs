@@ -1,0 +1,134 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { JSDOM } = require('jsdom');
+
+const pages = ['index', 'publications', 'news', 'software', 'curriculum_vitae', 'resources', 'contact'];
+const projects = [
+  'iris', 'aura', 'ClipKIT', 'PhyKIT', 'BioKIT', 'orthohmm', 'orthosnap',
+  'orthofisher', 'ggpubfigs', 'clustkit', 'gokit', 'selkit', 'treeml', 'gh-skyline-python'
+];
+
+function read(page, enhance = false) {
+  const dom = new JSDOM(fs.readFileSync(page + '.html', 'utf8'), {
+    url: 'file:///portfolio/' + page + '.html', runScripts: 'outside-only', pretendToBeVisual: true
+  });
+  if (enhance) {
+    const w = dom.window;
+    w.matchMedia = () => ({ matches: false, addEventListener() {} });
+    if (page === 'publications') w.eval(fs.readFileSync('assets/js/publication-authors.js', 'utf8'));
+    w.eval(fs.readFileSync('assets/js/portfolio.js', 'utf8'));
+  }
+  return dom;
+}
+
+test('all seven pages have consistent navigation, anchors and local file links', () => {
+  const ids = new Map(), pagesByFile = new Map();
+  try {
+    for (const name of pages) {
+      const dom = read(name);
+      const file = name + '.html';
+      pagesByFile.set(file, dom);
+      const doc = dom.window.document;
+      const anchors = [...doc.querySelectorAll('[id]')].map(node => node.id);
+      ids.set(file, new Set(anchors));
+      assert.equal(ids.get(file).size, anchors.length, file + ' has duplicate IDs');
+      assert.equal(doc.querySelectorAll('h1').length, 1, file);
+      assert.equal(doc.querySelectorAll('#nav a').length, pages.length, file);
+      assert.equal(doc.querySelectorAll('#nav [aria-current="page"]').length, 1, file);
+      assert.ok(doc.querySelector('a.skip[href="#main"]') && doc.querySelector('main#main'));
+      assert.equal(doc.querySelector('link[rel=canonical]').href,
+        'https://jlsteenwyk.com/' + (name === 'index' ? '' : file));
+    }
+    for (const [file, dom] of pagesByFile) {
+      for (const a of dom.window.document.querySelectorAll('a[href]')) {
+        const href = a.getAttribute('href');
+        assert.ok(href && !/jsessionid/i.test(href), file);
+        if (/^[a-z]+:/i.test(href)) continue;
+        const url = new URL(a.href);
+        assert.ok(url.pathname.startsWith('/portfolio/'), href + ' must also work from the local preview');
+        const dest = decodeURIComponent(url.pathname.slice('/portfolio/'.length));
+        assert.ok(fs.existsSync(dest), file + ' → ' + dest);
+        assert.ok(fs.readdirSync(path.dirname(dest)).includes(path.basename(dest)), dest + ' capitalization');
+        if (url.hash && ids.has(dest)) assert.ok(ids.get(dest).has(url.hash.slice(1)), file + ' → ' + href);
+      }
+    }
+  } finally { pagesByFile.forEach(dom => dom.window.close()); }
+});
+
+test('the software directory links directly to all monitored projects', () => {
+  const dom = read('software');
+  try {
+    const links = new Set([...dom.window.document.querySelectorAll('main a')].map(a => a.href));
+    for (const project of projects) assert.ok(links.has('https://jlsteenwyk.com/' + project + '/'), project);
+  } finally { dom.window.close(); }
+});
+
+test('DOI buttons and citation badges identify the paper being displayed', () => {
+  const dom = read('publications');
+  try {
+    const doc = dom.window.document;
+    for (const entry of doc.querySelectorAll('#Published .pub-card')) {
+      const text = entry.querySelector('.pub-status').textContent.trim();
+      const doi = text.match(/DOI:\s*(10\.\S+?)\.?$/)?.[1];
+      if (!doi) {
+        assert.equal(entry.dataset.kind, 'submitted', entry.id);
+        continue;
+      }
+      assert.equal(entry.querySelector('[data-doi-copy]').dataset.doiCopy, doi);
+      for (const badge of entry.querySelectorAll('[data-citation-provider]')) {
+        assert.equal(badge.dataset.doi.replace(/^doi:\s*/i, '').toLowerCase(), doi.toLowerCase(), entry.id);
+      }
+    }
+    assert.ok(doc.querySelector('[data-kind=retracted] .pub-title').textContent.startsWith('Retracted'));
+    assert.ok(!doc.querySelector('script[src*="publication-badges"]'));
+  } finally { dom.window.close(); }
+});
+
+test('local publication filters combine author, text, type, year and available PDF', () => {
+  const dom = read('publications', true);
+  const { window } = dom, d = window.document, form = d.querySelector('.filters');
+  const { query, type, year, pdf } = form.elements;
+  const search = text => {
+    query.value = text;
+    query.dispatchEvent(new window.Event('input', { bubbles: true }));
+    return [...d.querySelectorAll('.pub-card:not([hidden])')].map(a => a.id);
+  };
+  try {
+    const here = window.location.href;
+    assert.ok(search('Koljalg').includes('paper-102'));
+    type.value = 'research';
+    year.value = '2026';
+    pdf.checked = true;
+    assert.deepEqual(search('s41586-026-10137-y'), ['paper-92']);
+    assert.deepEqual(search('no publication matches this test phrase'), []);
+    assert.equal(d.querySelector('.empty-state').hidden, false);
+    d.querySelector('.empty-state button').click();
+    assert.equal(d.querySelectorAll('.pub-card[hidden]').length, 0);
+    assert.equal(d.activeElement, query);
+    assert.equal(window.location.href, here);
+    const entries = [...d.querySelectorAll('.pub-author-details')];
+    entries[0].open = true;
+    const before = entries.map(e => e.open);
+    window.dispatchEvent(new window.Event('beforeprint'));
+    assert.ok(entries.every(e => e.open));
+    window.dispatchEvent(new window.Event('afterprint'));
+    assert.deepEqual(entries.map(e => e.open), before);
+  } finally { window.close(); }
+});
+
+test('news filtering hides the corresponding empty year headings', () => {
+  const dom = read('news', true);
+  const { window } = dom, d = window.document;
+  try {
+    const { query, year } = d.querySelector('.filters').elements;
+    year.value = '2026';
+    query.value = 'Nature';
+    query.dispatchEvent(new window.Event('input', { bubbles: true }));
+    assert.equal(d.querySelectorAll('.news-item:not([hidden])').length, 2);
+    assert.deepEqual([...d.querySelectorAll('#content > h3:not([hidden])')].map(h => h.textContent), ['2026']);
+    d.querySelector('[data-reset]').click();
+    assert.equal(d.querySelectorAll('.news-timeline[hidden]').length, 0);
+  } finally { window.close(); }
+});

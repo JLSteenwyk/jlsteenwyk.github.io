@@ -1,0 +1,464 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-340 -340 680 680" role="img" aria-labelledby="tree-title tree-desc">
+<title id="tree-title">A fungal gene tree</title>
+<desc id="tree-desc">Ninety tips, including 42 Aspergillus, 35 Penicillium and 13 other fungi. The drawing retains the branching pattern of the PhyKIT example EOG091N44MS. Branch lengths are for layout only.</desc>
+<!-- Source: https://github.com/JLSteenwyk/PhyKIT/blob/958e31f/docs/data/Steenwyk_etal_mBio_2019_EOG091N44MS.tre, Steenwyk et al. (2019), doi:10.1128/mBio.00925-19 -->
+<style>
+.a{color:#0b7169}.p{color:#305b9d}.o{color:#c55032}.m{color:#263c40}
+#aspergillus:target ~ g :is(.p,.o),#penicillium:target ~ g :is(.a,.o),#others:target ~ g :is(.a,.p){opacity:.14}
+:target ~ g .m{opacity:.52}
+text{font:italic 8.1px Georgia,serif;fill:currentColor}
+</style>
+<g id="aspergillus"/><g id="penicillium"/><g id="others"/>
+<g fill="none" stroke="#cccdc2" stroke-width=".7">
+<circle r="112"/><circle r="161" stroke-dasharray="1 4"/><circle r="211" stroke-dasharray="1 4"/><circle r="254"/><circle r="330" stroke-dasharray="1 4.18"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7">
+<path class="m" d="M44.95 -111.26A120.0 120.0 0 1 1 -10.39 -119.55"/>
+<path class="a" d="M44.95 -111.26L94.03 -232.72"/>
+<path class="m" d="M-119.11 14.58L-124.71 15.27"/>
+<path class="m" d="M-62.89 108.77A125.64 125.64 0 0 1 -87.28 -90.38"/>
+<path class="m" d="M-62.89 108.77L-65.76 113.72"/>
+<path class="m" d="M114.53 64.34A131.36 131.36 0 1 1 -112.89 -67.16"/>
+<path class="m" d="M114.53 64.34L119.58 67.18"/>
+<path class="m" d="M101.73 -92.00A137.16 137.16 0 0 1 -25.65 134.74"/>
+<path class="m" d="M101.73 -92.00L149.92 -135.59"/>
+<path class="m" d="M134.60 -150.81A202.14 202.14 0 0 1 163.53 -118.81"/>
+<path class="a" d="M134.60 -150.81L139.74 -156.57"/>
+<path class="a" d="M121.87 -170.85A209.86 209.86 0 0 1 155.96 -140.42"/>
+<path class="a" d="M121.87 -170.85L126.61 -177.50"/>
+<path class="a" d="M112.29 -186.89A218.03 218.03 0 0 1 140.15 -167.02"/>
+<path class="a" d="M112.29 -186.89L116.85 -194.47"/>
+<path class="a" d="M106.51 -200.31A226.87 226.87 0 0 1 126.86 -188.08"/>
+<path class="a" d="M106.51 -200.31L111.19 -209.13"/>
+<path class="a" d="M103.83 -212.88A236.85 236.85 0 0 1 118.43 -205.12"/>
+<path class="a" d="M103.83 -212.88L110.03 -225.60"/>
+<path class="a" d="M118.43 -205.12L125.50 -217.37"/>
+<path class="a" d="M126.86 -188.08L140.36 -208.09"/>
+<path class="a" d="M140.15 -167.02L152.24 -181.44"/>
+<path class="a" d="M145.82 -186.64A236.85 236.85 0 0 1 158.48 -176.01"/>
+<path class="a" d="M145.82 -186.64L154.53 -197.79"/>
+<path class="a" d="M158.48 -176.01L167.95 -186.53"/>
+<path class="a" d="M155.96 -140.42L176.01 -158.48"/>
+<path class="a" d="M170.38 -164.53A236.85 236.85 0 0 1 181.44 -152.24"/>
+<path class="a" d="M170.38 -164.53L180.55 -174.36"/>
+<path class="a" d="M181.44 -152.24L192.28 -161.34"/>
+<path class="o" d="M163.53 -118.81L203.06 -147.53"/>
+<path class="m" d="M-25.65 134.74L-26.75 140.53"/>
+<path class="m" d="M134.85 47.73A143.05 143.05 0 0 1 -142.96 -5.15"/>
+<path class="m" d="M134.85 47.73L140.50 49.73"/>
+<path class="m" d="M147.93 -18.16A149.04 149.04 0 0 1 103.56 107.18"/>
+<path class="a" d="M147.93 -18.16L200.63 -24.63"/>
+<path class="a" d="M194.31 -55.72A202.14 202.14 0 0 1 202.02 7.05"/>
+<path class="a" d="M194.31 -55.72L201.73 -57.85"/>
+<path class="a" d="M191.72 -85.36A209.86 209.86 0 0 1 207.82 -29.21"/>
+<path class="a" d="M191.72 -85.36L199.18 -88.68"/>
+<path class="a" d="M188.82 -109.01A218.03 218.03 0 0 1 207.36 -67.37"/>
+<path class="a" d="M188.82 -109.01L205.12 -118.42"/>
+<path class="a" d="M200.86 -125.51A236.85 236.85 0 0 1 209.13 -111.19"/>
+<path class="a" d="M200.86 -125.51L212.86 -133.01"/>
+<path class="a" d="M209.13 -111.19L221.62 -117.84"/>
+<path class="a" d="M207.36 -67.37L215.77 -70.11"/>
+<path class="a" d="M210.35 -84.99A226.87 226.87 0 0 1 220.13 -54.88"/>
+<path class="a" d="M210.35 -84.99L219.60 -88.73"/>
+<path class="a" d="M216.37 -96.34A236.85 236.85 0 0 1 222.57 -81.01"/>
+<path class="a" d="M216.37 -96.34L229.30 -102.09"/>
+<path class="a" d="M222.57 -81.01L235.86 -85.85"/>
+<path class="a" d="M220.13 -54.88L229.81 -57.30"/>
+<path class="a" d="M227.67 -65.28A236.85 236.85 0 0 1 231.67 -49.24"/>
+<path class="a" d="M227.67 -65.28L241.28 -69.18"/>
+<path class="a" d="M231.67 -49.24L245.52 -52.19"/>
+<path class="a" d="M207.82 -29.21L248.56 -34.93"/>
+<path class="a" d="M202.02 7.05L226.73 7.92"/>
+<path class="a" d="M226.73 -7.92A226.87 226.87 0 0 1 225.63 23.71"/>
+<path class="a" d="M226.73 -7.92L236.71 -8.27"/>
+<path class="a" d="M236.27 -16.52A236.85 236.85 0 0 1 236.85 0.00"/>
+<path class="a" d="M236.27 -16.52L250.39 -17.51"/>
+<path class="a" d="M236.85 0.00L251.00 0.00"/>
+<path class="a" d="M225.63 23.71L235.55 24.76"/>
+<path class="a" d="M236.27 16.52A236.85 236.85 0 0 1 234.54 32.96"/>
+<path class="a" d="M236.27 16.52L250.39 17.51"/>
+<path class="a" d="M234.54 32.96L248.56 34.93"/>
+<path class="m" d="M103.56 107.18L107.79 111.56"/>
+<path class="m" d="M149.84 40.15A155.13 155.13 0 0 1 34.98 151.13"/>
+<path class="m" d="M149.84 40.15L219.14 58.72"/>
+<path class="m" d="M221.91 47.17A226.87 226.87 0 0 1 215.77 70.11"/>
+<path class="o" d="M221.91 47.17L245.52 52.19"/>
+<path class="p" d="M215.77 70.11L225.26 73.19"/>
+<path class="p" d="M227.67 65.28A236.85 236.85 0 0 1 222.57 81.01"/>
+<path class="p" d="M227.67 65.28L241.28 69.18"/>
+<path class="p" d="M222.57 81.01L235.86 85.85"/>
+<path class="m" d="M34.98 151.13L36.38 157.19"/>
+<path class="m" d="M147.39 65.62A161.34 161.34 0 0 1 -103.57 123.71"/>
+<path class="o" d="M147.39 65.62L229.30 102.09"/>
+<path class="p" d="M-103.57 123.71L-107.65 128.58"/>
+<path class="p" d="M-40.21 162.80A167.69 167.69 0 0 1 -153.19 68.21"/>
+<path class="p" d="M-40.21 162.80L-41.77 169.10"/>
+<path class="p" d="M72.58 158.34A174.18 174.18 0 0 1 -137.95 106.34"/>
+<path class="p" d="M72.58 158.34L75.35 164.39"/>
+<path class="p" d="M155.01 93.14A180.84 180.84 0 0 1 -30.63 178.23"/>
+<path class="p" d="M155.01 93.14L194.47 116.85"/>
+<path class="p" d="M200.31 106.51A226.87 226.87 0 0 1 188.08 126.86"/>
+<path class="p" d="M200.31 106.51L221.62 117.84"/>
+<path class="p" d="M188.08 126.86L196.36 132.44"/>
+<path class="p" d="M200.86 125.51A236.85 236.85 0 0 1 191.62 139.22"/>
+<path class="p" d="M200.86 125.51L212.86 133.01"/>
+<path class="p" d="M191.62 139.22L203.06 147.53"/>
+<path class="p" d="M-30.63 178.23L-31.79 184.99"/>
+<path class="p" d="M14.73 187.12A187.7 187.7 0 0 1 -76.34 171.47"/>
+<path class="p" d="M14.73 187.12L15.28 194.18"/>
+<path class="p" d="M66.62 183.03A194.78 194.78 0 0 1 -37.17 191.20"/>
+<path class="p" d="M66.62 183.03L69.14 189.95"/>
+<path class="p" d="M107.12 171.42A202.14 202.14 0 0 1 28.13 200.17"/>
+<path class="p" d="M107.12 171.42L111.21 177.97"/>
+<path class="p" d="M134.90 160.76A209.86 209.86 0 0 1 85.36 191.72"/>
+<path class="p" d="M134.90 160.76L140.15 167.02"/>
+<path class="p" d="M154.17 154.17A218.03 218.03 0 0 1 125.06 178.60"/>
+<path class="p" d="M154.17 154.17L160.42 160.42"/>
+<path class="p" d="M168.60 151.81A226.87 226.87 0 0 1 151.81 168.60"/>
+<path class="p" d="M168.60 151.81L176.01 158.48"/>
+<path class="p" d="M181.44 152.24A236.85 236.85 0 0 1 170.38 164.53"/>
+<path class="p" d="M181.44 152.24L192.28 161.34"/>
+<path class="p" d="M170.38 164.53L180.55 174.36"/>
+<path class="p" d="M151.81 168.60L167.95 186.53"/>
+<path class="p" d="M125.06 178.60L130.13 185.84"/>
+<path class="p" d="M139.68 178.78A226.87 226.87 0 0 1 120.22 192.40"/>
+<path class="p" d="M139.68 178.78L154.53 197.79"/>
+<path class="p" d="M120.22 192.40L125.51 200.86"/>
+<path class="p" d="M132.44 196.36A236.85 236.85 0 0 1 118.43 205.12"/>
+<path class="p" d="M132.44 196.36L140.36 208.09"/>
+<path class="p" d="M118.43 205.12L125.50 217.37"/>
+<path class="p" d="M85.36 191.72L96.34 216.37"/>
+<path class="p" d="M103.83 212.88A236.85 236.85 0 0 1 88.73 219.60"/>
+<path class="p" d="M103.83 212.88L110.03 225.60"/>
+<path class="p" d="M88.73 219.60L94.03 232.72"/>
+<path class="p" d="M28.13 200.17L30.34 215.91"/>
+<path class="p" d="M49.05 212.44A218.03 218.03 0 0 1 11.41 217.73"/>
+<path class="p" d="M49.05 212.44L51.03 221.06"/>
+<path class="p" d="M62.53 218.08A226.87 226.87 0 0 1 39.40 223.42"/>
+<path class="p" d="M62.53 218.08L65.28 227.67"/>
+<path class="p" d="M73.19 225.26A236.85 236.85 0 0 1 57.30 229.81"/>
+<path class="p" d="M73.19 225.26L77.56 238.72"/>
+<path class="p" d="M57.30 229.81L60.72 243.54"/>
+<path class="p" d="M39.40 223.42L43.59 247.19"/>
+<path class="p" d="M11.41 217.73L11.87 226.56"/>
+<path class="p" d="M23.71 225.63A226.87 226.87 0 0 1 0.00 226.87"/>
+<path class="p" d="M23.71 225.63L26.24 249.62"/>
+<path class="p" d="M0.00 226.87L0.00 236.85"/>
+<path class="p" d="M8.27 236.71A236.85 236.85 0 0 1 -8.27 236.71"/>
+<path class="p" d="M8.27 236.71L8.76 250.85"/>
+<path class="p" d="M-8.27 236.71L-8.76 250.85"/>
+<path class="p" d="M-37.17 191.20L-43.29 222.70"/>
+<path class="p" d="M-31.57 224.66A226.87 226.87 0 0 1 -54.88 220.13"/>
+<path class="p" d="M-31.57 224.66L-32.96 234.54"/>
+<path class="p" d="M-24.76 235.55A236.85 236.85 0 0 1 -41.13 233.25"/>
+<path class="p" d="M-24.76 235.55L-26.24 249.62"/>
+<path class="p" d="M-41.13 233.25L-43.59 247.19"/>
+<path class="p" d="M-54.88 220.13L-60.72 243.54"/>
+<path class="p" d="M-76.34 171.47L-92.28 207.26"/>
+<path class="p" d="M-77.59 213.19A226.87 226.87 0 0 1 -106.51 200.31"/>
+<path class="p" d="M-77.59 213.19L-81.01 222.57"/>
+<path class="p" d="M-73.19 225.26A236.85 236.85 0 0 1 -88.73 219.60"/>
+<path class="p" d="M-73.19 225.26L-77.56 238.72"/>
+<path class="p" d="M-88.73 219.60L-94.03 232.72"/>
+<path class="p" d="M-106.51 200.31L-111.19 209.13"/>
+<path class="p" d="M-103.83 212.88A236.85 236.85 0 0 1 -118.42 205.12"/>
+<path class="p" d="M-103.83 212.88L-110.03 225.60"/>
+<path class="p" d="M-118.42 205.12L-125.50 217.37"/>
+<path class="p" d="M-137.95 106.34L-160.10 123.40"/>
+<path class="p" d="M-144.79 141.05A202.14 202.14 0 0 1 -173.27 104.11"/>
+<path class="p" d="M-144.79 141.05L-150.32 146.44"/>
+<path class="p" d="M-139.06 157.18A209.86 209.86 0 0 1 -160.76 134.90"/>
+<path class="p" d="M-139.06 157.18L-144.47 163.29"/>
+<path class="p" d="M-131.21 174.13A218.03 218.03 0 0 1 -156.84 151.46"/>
+<path class="p" d="M-131.21 174.13L-136.53 181.19"/>
+<path class="p" d="M-126.86 188.08A226.87 226.87 0 0 1 -145.83 173.79"/>
+<path class="p" d="M-126.86 188.08L-140.36 208.09"/>
+<path class="p" d="M-145.83 173.79L-152.24 181.44"/>
+<path class="p" d="M-145.82 186.64A236.85 236.85 0 0 1 -158.48 176.01"/>
+<path class="p" d="M-145.82 186.64L-154.53 197.79"/>
+<path class="p" d="M-158.48 176.01L-167.95 186.53"/>
+<path class="p" d="M-156.84 151.46L-180.55 174.36"/>
+<path class="p" d="M-160.76 134.90L-192.28 161.34"/>
+<path class="p" d="M-173.27 104.11L-194.47 116.85"/>
+<path class="p" d="M-188.08 126.86A226.87 226.87 0 0 1 -200.31 106.51"/>
+<path class="p" d="M-188.08 126.86L-196.36 132.44"/>
+<path class="p" d="M-191.62 139.22A236.85 236.85 0 0 1 -200.86 125.51"/>
+<path class="p" d="M-191.62 139.22L-203.06 147.53"/>
+<path class="p" d="M-200.86 125.51L-212.86 133.01"/>
+<path class="p" d="M-200.31 106.51L-221.62 117.84"/>
+<path class="p" d="M-153.19 68.21L-229.30 102.09"/>
+<path class="a" d="M-142.96 -5.15L-194.65 -7.01"/>
+<path class="a" d="M-192.94 26.69A194.78 194.78 0 0 1 -190.52 -40.50"/>
+<path class="a" d="M-192.94 26.69L-200.23 27.70"/>
+<path class="a" d="M-192.25 62.46A202.14 202.14 0 0 1 -201.98 -7.94"/>
+<path class="a" d="M-192.25 62.46L-225.26 73.19"/>
+<path class="a" d="M-222.57 81.01A236.85 236.85 0 0 1 -227.67 65.28"/>
+<path class="a" d="M-222.57 81.01L-235.86 85.85"/>
+<path class="a" d="M-227.67 65.28L-241.28 69.18"/>
+<path class="a" d="M-201.98 -7.94L-209.70 -8.24"/>
+<path class="a" d="M-209.47 12.81A209.86 209.86 0 0 1 -207.82 -29.21"/>
+<path class="a" d="M-209.47 12.81L-217.62 13.31"/>
+<path class="a" d="M-215.35 34.11A218.03 218.03 0 0 1 -217.90 -7.61"/>
+<path class="a" d="M-215.35 34.11L-224.08 35.49"/>
+<path class="a" d="M-221.91 47.17A226.87 226.87 0 0 1 -225.63 23.71"/>
+<path class="a" d="M-221.91 47.17L-245.52 52.19"/>
+<path class="a" d="M-225.63 23.71L-235.55 24.76"/>
+<path class="a" d="M-234.54 32.96A236.85 236.85 0 0 1 -236.27 16.52"/>
+<path class="a" d="M-234.54 32.96L-248.56 34.93"/>
+<path class="a" d="M-236.27 16.52L-250.39 17.51"/>
+<path class="a" d="M-217.90 -7.61L-236.71 -8.27"/>
+<path class="a" d="M-236.85 0.00A236.85 236.85 0 0 1 -236.27 -16.52"/>
+<path class="a" d="M-236.85 0.00L-251.00 0.00"/>
+<path class="a" d="M-236.27 -16.52L-250.39 -17.51"/>
+<path class="a" d="M-207.82 -29.21L-248.56 -34.93"/>
+<path class="a" d="M-190.52 -40.50L-245.52 -52.19"/>
+<path class="m" d="M-112.89 -67.16L-180.36 -107.30"/>
+<path class="m" d="M-190.96 -87.03A209.86 209.86 0 0 1 -167.60 -126.30"/>
+<path class="a" d="M-190.96 -87.03L-198.40 -90.42"/>
+<path class="a" d="M-203.55 -78.13A218.03 218.03 0 0 1 -192.51 -102.36"/>
+<path class="a" d="M-203.55 -78.13L-211.80 -81.30"/>
+<path class="a" d="M-215.77 -70.11A226.87 226.87 0 0 1 -207.26 -92.28"/>
+<path class="a" d="M-215.77 -70.11L-225.26 -73.19"/>
+<path class="a" d="M-227.67 -65.28A236.85 236.85 0 0 1 -222.57 -81.01"/>
+<path class="a" d="M-227.67 -65.28L-241.28 -69.18"/>
+<path class="a" d="M-222.57 -81.01L-235.86 -85.85"/>
+<path class="a" d="M-207.26 -92.28L-229.30 -102.09"/>
+<path class="a" d="M-192.51 -102.36L-221.62 -117.84"/>
+<path class="o" d="M-167.60 -126.30L-181.19 -136.53"/>
+<path class="o" d="M-188.08 -126.86A226.87 226.87 0 0 1 -173.79 -145.83"/>
+<path class="o" d="M-188.08 -126.86L-196.36 -132.44"/>
+<path class="o" d="M-200.86 -125.51A236.85 236.85 0 0 1 -191.62 -139.22"/>
+<path class="o" d="M-200.86 -125.51L-212.86 -133.01"/>
+<path class="o" d="M-191.62 -139.22L-203.06 -147.53"/>
+<path class="o" d="M-173.79 -145.83L-192.28 -161.34"/>
+<path class="a" d="M-87.28 -90.38L-164.53 -170.38"/>
+<path class="a" d="M-170.38 -164.53A236.85 236.85 0 0 1 -158.48 -176.01"/>
+<path class="a" d="M-170.38 -164.53L-180.55 -174.36"/>
+<path class="a" d="M-158.48 -176.01L-167.95 -186.53"/>
+<path class="m" d="M-10.39 -119.55L-16.26 -186.99"/>
+<path class="m" d="M-49.96 -180.93A187.7 187.7 0 0 1 17.99 -186.84"/>
+<path class="a" d="M-49.96 -180.93L-51.85 -187.75"/>
+<path class="a" d="M-69.41 -181.99A194.78 194.78 0 0 1 -33.82 -191.82"/>
+<path class="a" d="M-69.41 -181.99L-72.03 -188.87"/>
+<path class="a" d="M-87.82 -182.07A202.14 202.14 0 0 1 -55.72 -194.31"/>
+<path class="a" d="M-87.82 -182.07L-91.17 -189.02"/>
+<path class="a" d="M-103.34 -182.65A209.86 209.86 0 0 1 -78.61 -194.58"/>
+<path class="a" d="M-103.34 -182.65L-107.36 -189.76"/>
+<path class="a" d="M-118.75 -182.86A218.03 218.03 0 0 1 -95.58 -195.96"/>
+<path class="a" d="M-118.75 -182.86L-123.56 -190.27"/>
+<path class="a" d="M-133.35 -183.54A226.87 226.87 0 0 1 -113.44 -196.48"/>
+<path class="a" d="M-133.35 -183.54L-139.22 -191.62"/>
+<path class="a" d="M-145.82 -186.64A236.85 236.85 0 0 1 -132.44 -196.36"/>
+<path class="a" d="M-145.82 -186.64L-154.53 -197.79"/>
+<path class="a" d="M-132.44 -196.36L-140.36 -208.09"/>
+<path class="a" d="M-113.44 -196.48L-125.50 -217.37"/>
+<path class="a" d="M-95.58 -195.96L-110.03 -225.60"/>
+<path class="a" d="M-78.61 -194.58L-94.03 -232.72"/>
+<path class="a" d="M-55.72 -194.31L-65.28 -227.67"/>
+<path class="a" d="M-73.19 -225.26A236.85 236.85 0 0 1 -57.30 -229.81"/>
+<path class="a" d="M-73.19 -225.26L-77.56 -238.72"/>
+<path class="a" d="M-57.30 -229.81L-60.72 -243.54"/>
+<path class="a" d="M-33.82 -191.82L-43.59 -247.19"/>
+<path class="o" d="M17.99 -186.84L20.90 -217.03"/>
+<path class="o" d="M-3.81 -218.00A218.03 218.03 0 0 1 45.33 -213.27"/>
+<path class="o" d="M-3.81 -218.00L-3.96 -226.84"/>
+<path class="o" d="M-15.83 -226.32A226.87 226.87 0 0 1 7.92 -226.73"/>
+<path class="o" d="M-15.83 -226.32L-16.52 -236.27"/>
+<path class="o" d="M-24.76 -235.55A236.85 236.85 0 0 1 -8.27 -236.71"/>
+<path class="o" d="M-24.76 -235.55L-26.24 -249.62"/>
+<path class="o" d="M-8.27 -236.71L-8.76 -250.85"/>
+<path class="o" d="M7.92 -226.73L8.76 -250.85"/>
+<path class="o" d="M45.33 -213.27L47.17 -221.91"/>
+<path class="o" d="M31.57 -224.66A226.87 226.87 0 0 1 62.53 -218.08"/>
+<path class="o" d="M31.57 -224.66L32.96 -234.54"/>
+<path class="o" d="M24.76 -235.55A236.85 236.85 0 0 1 41.13 -233.25"/>
+<path class="o" d="M24.76 -235.55L26.24 -249.62"/>
+<path class="o" d="M41.13 -233.25L43.59 -247.19"/>
+<path class="o" d="M62.53 -218.08L65.28 -227.67"/>
+<path class="o" d="M57.30 -229.81A236.85 236.85 0 0 1 73.19 -225.26"/>
+<path class="o" d="M57.30 -229.81L60.72 -243.54"/>
+<path class="o" d="M73.19 -225.26L77.56 -238.72"/>
+</g>
+<g>
+<g class="a" transform="rotate(-68)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. aculeatus</text></g>
+<g class="a" transform="rotate(-64)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. arachidicola</text></g>
+<g class="a" transform="rotate(-60)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. parasiticus</text></g>
+<g class="a" transform="rotate(-56)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. sojae</text></g>
+<g class="a" transform="rotate(-52)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. flavus</text></g>
+<g class="a" transform="rotate(-48)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. oryzae</text></g>
+<g class="a" transform="rotate(-44)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. bombycis</text></g>
+<g class="a" transform="rotate(-40)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. nomius</text></g>
+<g class="o" transform="rotate(-36)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">X. bisporus</text></g>
+<g class="a" transform="rotate(-32)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. calidoustus</text></g>
+<g class="a" transform="rotate(-28)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. ustus</text></g>
+<g class="a" transform="rotate(-24)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. delacroxii</text></g>
+<g class="a" transform="rotate(-20)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. nidulans</text></g>
+<g class="a" transform="rotate(-16)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. sydowii</text></g>
+<g class="a" transform="rotate(-12)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. versicolor</text></g>
+<g class="a" transform="rotate(-8)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. rambellii</text></g>
+<g class="a" transform="rotate(-4)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. chevalieri</text></g>
+<g class="a" transform="rotate(0)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. cristatus</text></g>
+<g class="a" transform="rotate(4)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. glaucus</text></g>
+<g class="a" transform="rotate(8)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">A. ruber</text></g>
+<g class="o" transform="rotate(12)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">M. ruber</text></g>
+<g class="p" transform="rotate(16)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. marneffei</text></g>
+<g class="p" transform="rotate(20)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. occitanis</text></g>
+<g class="o" transform="rotate(24)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. zonata</text></g>
+<g class="p" transform="rotate(28)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. antarcticum</text></g>
+<g class="p" transform="rotate(32)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. arizonense</text></g>
+<g class="p" transform="rotate(36)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. capsulatum</text></g>
+<g class="p" transform="rotate(40)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. biforme</text></g>
+<g class="p" transform="rotate(44)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. fuscoglaucum</text></g>
+<g class="p" transform="rotate(48)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. camemberti</text></g>
+<g class="p" transform="rotate(52)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. freii</text></g>
+<g class="p" transform="rotate(56)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. polonicum</text></g>
+<g class="p" transform="rotate(60)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. solitum</text></g>
+<g class="p" transform="rotate(64)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. nordicum</text></g>
+<g class="p" transform="rotate(68)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. verrucosum</text></g>
+<g class="p" transform="rotate(72)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. coprophilum</text></g>
+<g class="p" transform="rotate(76)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. vulpinum</text></g>
+<g class="p" transform="rotate(80)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. griseofulvum</text></g>
+<g class="p" transform="rotate(84)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. digitatum</text></g>
+<g class="p" transform="rotate(88)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. expansum</text></g>
+<g class="p" transform="rotate(92)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. italicum</text></g>
+<g class="p" transform="rotate(96)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. carneum</text></g>
+<g class="p" transform="rotate(100)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. roqueforti</text></g>
+<g class="p" transform="rotate(104)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. paneum</text></g>
+<g class="p" transform="rotate(108)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. chrysogenum</text></g>
+<g class="p" transform="rotate(112)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. rubens</text></g>
+<g class="p" transform="rotate(116)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. flavigenum</text></g>
+<g class="p" transform="rotate(120)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. nalgiovense</text></g>
+<g class="p" transform="rotate(124)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. brasilianum</text></g>
+<g class="p" transform="rotate(128)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. janthinellum</text></g>
+<g class="p" transform="rotate(132)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. oxalicum</text></g>
+<g class="p" transform="rotate(136)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. subrubescens</text></g>
+<g class="p" transform="rotate(140)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. decumbens</text></g>
+<g class="p" transform="rotate(144)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. citrinum</text></g>
+<g class="p" transform="rotate(148)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. steckii</text></g>
+<g class="p" transform="rotate(152)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. paxilli</text></g>
+<g class="p" transform="rotate(156)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">P. sclerotiorum</text></g>
+<g class="a" transform="rotate(160)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. clavatus</text></g>
+<g class="a" transform="rotate(164)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. terreus</text></g>
+<g class="a" transform="rotate(168)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. fischeri</text></g>
+<g class="a" transform="rotate(172)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. fumigatus</text></g>
+<g class="a" transform="rotate(176)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">A. novofumigatus</text></g>
+<g class="a" transform="rotate(180)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">A. thermomutatus</text></g>
+<g class="a" transform="rotate(184)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. udagawae</text></g>
+<g class="a" transform="rotate(188)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. lentulus</text></g>
+<g class="a" transform="rotate(192)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. wentii</text></g>
+<g class="a" transform="rotate(196)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. persii</text></g>
+<g class="a" transform="rotate(200)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. sclerotiorum</text></g>
+<g class="a" transform="rotate(204)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. steynii</text></g>
+<g class="a" transform="rotate(208)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">A. westerdijkiae</text></g>
+<g class="o" transform="rotate(212)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">B. chlamydospora</text></g>
+<g class="o" transform="rotate(216)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">T. reesei</text></g>
+<g class="o" transform="rotate(220)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">N. crassa</text></g>
+<g class="a" transform="rotate(224)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. candidus</text></g>
+<g class="a" transform="rotate(228)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">A. taichungensis</text></g>
+<g class="a" transform="rotate(232)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. awamori</text></g>
+<g class="a" transform="rotate(236)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. kawachii</text></g>
+<g class="a" transform="rotate(240)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. luchuensis</text></g>
+<g class="a" transform="rotate(244)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. tubingensis</text></g>
+<g class="a" transform="rotate(248)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6" textLength="56" lengthAdjust="spacingAndGlyphs">A. ochraceoroseus</text></g>
+<g class="a" transform="rotate(252)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. brasiliensis</text></g>
+<g class="a" transform="rotate(256)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. niger</text></g>
+<g class="a" transform="rotate(260)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">A. carbonarius</text></g>
+<g class="o" transform="rotate(264)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">C. immitis</text></g>
+<g class="o" transform="rotate(268)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text text-anchor="end" transform="translate(270 0) rotate(180)" y="2.6">C. posadasii</text></g>
+<g class="o" transform="rotate(272)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">U. reesii</text></g>
+<g class="o" transform="rotate(276)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">H. capsulatum</text></g>
+<g class="o" transform="rotate(280)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">P. brasiliensis</text></g>
+<g class="o" transform="rotate(284)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">M. canis</text></g>
+<g class="o" transform="rotate(288)"><circle cx="251" r="3.35" fill="currentColor"/><path stroke="currentColor" stroke-width="5.2" d="M260.87 -8.33A261 261 0 0 1 260.87 8.33"/>
+<text x="270" y="2.6">T. rubrum</text></g>
+</g>
+</svg>

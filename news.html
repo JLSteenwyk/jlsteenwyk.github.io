@@ -1,453 +1,482 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<script defer src="assets/js/analytics.js"></script>
-		<title>News & Updates | Jacob L. Steenwyk</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Latest news, awards, media coverage, and talks from evolutionary biologist and bioinformatician Jacob L. Steenwyk." />
-		<meta name="author" content="Jacob L. Steenwyk" />
-		<link rel="canonical" href="https://jlsteenwyk.com/news.html" />
-		<meta property="og:site_name" content="Jacob L. Steenwyk" />
-		<meta property="og:type" content="website" />
-		<meta property="og:title" content="News & Updates | Jacob L. Steenwyk" />
-		<meta property="og:description" content="Latest news, awards, media coverage, and talks from evolutionary biologist and bioinformatician Jacob L. Steenwyk." />
-		<meta property="og:url" content="https://jlsteenwyk.com/news.html" />
-		<meta property="og:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg" />
-		<meta property="og:image:alt" content="Portrait of evolutionary biologist Jacob L. Steenwyk" />
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="News & Updates | Jacob L. Steenwyk" />
-		<meta name="twitter:description" content="Track the latest research highlights, awards, and outreach from Jacob L. Steenwyk." />
-		<meta name="twitter:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg" />
-		<!-- Sparkit theme fonts: Geist (display + body), Geist Mono (labels) -->
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" />
-		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="assets/css/main.min.css" />
-		<link rel="icon" href="images/website_flavicon_network.png">
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="sparkit-theme is-preload page-news">
-		<article id="Top">
-			<div id="page-wrapper">
-			<!-- Header -->
-				<header id="header">
-					<!-- <div id="logo"><a href="index.html">Jacob L. Steenwyk</a></div> -->
-					<nav id="nav">
-						<ul>
-							<li><a href="index.html#content" class="nav-link">About</a></li>
-							<li><a href="publications.html" class="nav-link">Publications</a></li>
-							<li><a href="news.html" class="nav-link">News</a></li>
-							<!-- <li>
-								<a href="arts.html" style="color: white">Arts</a>
-								<ul>
-									<li><a href="sciart.html" style="color: white">SciArt Shop</a></li>
-									<li><a href="arts_visual.html" style="color: white">Visual</a></li>
-									<li><a href="arts_music.html" style="color: white">Music</a></li>
-									<li><a href="arts_poetry.html" style="color: white">Poetry</a></li>
-								</ul>
-							</li> -->
-							<li><a href="software.html" class="nav-link">Software</a></li>
-							<li><a href="curriculum_vitae.html" class="nav-link">CV</a></li>
-							<!-- <li><a href="evo_goodreads/index.html" alt="index.html" style="color: white">Evo GoodReads</a>
-								<ul>
-									<li><a href="evo_goodreads/evogoodreads_archive.html" style="color: white">2021 archive</a></li>
-								</ul>
-							</li> -->
-							<!-- <li>
-								<a href="genomely.html" style="color: white">Genomely
-								<ul>
-									<li><a href="genomely.html" style="color: white">What is Genomely?</a></li>
-									<li><a href="https://genomelybio.com" target="_blank" style="color: white">Home</a></li>
-									<li><a href="https://genomely.substack.com" target="_blank" style="color: white">Blog</a></li>
-									<li><a href="https://clipkit.genomelybio.com/#/" target="_blank" style="color: white">ClipKIT browser</a></li>
-								</ul>
-							</li> -->
-							<li><a href="resources.html" class="nav-link">Resources</a></li>
-							<li><a href="contact.html" class="nav-link">Contact</a></li>
-						</ul>
-					</nav>
-				</header>
+<head>
+  <meta charset="utf-8"/>
+  <script defer src="assets/js/analytics.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>News | Jacob L. Steenwyk</title>
+  <meta name="description" content="Read news coverage of Jacob L. Steenwyk’s work in genomics, evolutionary biology and bioinformatics."/>
+  <meta name="author" content="Jacob L. Steenwyk"/>
+  <link rel="canonical" href="https://jlsteenwyk.com/news.html"/>
+  <meta property="og:site_name" content="Jacob L. Steenwyk"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="News | Jacob L. Steenwyk"/>
+  <meta property="og:description" content="Read news coverage of Jacob L. Steenwyk’s work in genomics, evolutionary biology and bioinformatics."/>
+  <meta property="og:url" content="https://jlsteenwyk.com/news.html"/>
+  <meta property="og:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg"/>
+  <meta property="og:image:alt" content="Portrait of Jacob L. Steenwyk"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="News | Jacob L. Steenwyk"/>
+  <meta name="twitter:description" content="Read news coverage of Jacob L. Steenwyk’s work in genomics, evolutionary biology and bioinformatics."/>
+  <meta name="twitter:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg"/>
+  <meta name="theme-color" content="#faf9f4"/>
+  <link rel="icon" type="image/svg+xml" href="assets/images/portfolio/mark.svg"/>
+  <link rel="preload" href="assets/fonts/portfolio/newsreader.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="assets/fonts/portfolio/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="assets/css/portfolio.css"/>
+  <script defer src="assets/js/portfolio.js"></script>
+</head>
+<body id="Top" class="page-news">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead" id="header">
+  <div class="wrap header-row" id="titleBar">
+    <a href="index.html" class="signature" aria-label="JLS · Jacob L. Steenwyk, home"><img src="assets/images/portfolio/mark.svg" alt="" width="36" height="36"/>JLS</a>
+    <button type="button" class="toggle" aria-controls="navPanel" aria-expanded="false">Menu <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div id="navPanel">
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#content" class="nav-link">About</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="software.html" class="nav-link">Software</a></li>
+          <li><a href="news.html" class="nav-link nav-active" aria-current="page">News</a></li>
+          <li><a href="curriculum_vitae.html" class="nav-link">CV</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link">Contact <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-head wrap">
+  <div><h1>News</h1><p class="lead">Interviews, features and coverage of my research.</p></div>
+  <a class="button" href="contact.html">Media inquiries <svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+</header>
+  <div class="wrap archive" id="content" data-archive="story">
+    <div class="filter-area" hidden>
+    <form class="filters" role="search" aria-label="Filter news">
+      <label class="search-field">
+        <svg class="icon icon-search" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5A7.5 7.5 0 1 0 3 10.5a7.5 7.5 0 0 0 15 0M16 16l5.5 5.5"/></svg>
+        <span class="sr-only">Search headlines and sources</span>
+        <input type="search" name="query" placeholder="Search headlines and sources" autocomplete="off" spellcheck="false"/>
+      </label>
+      <label class="select-field">
+        <span class="sr-only">Year</span>
+        <select name="year"><option value="">All years</option></select>
+      </label>
 
-			<!-- Main -->
-				<div id="main" class="wrapper style1" role="main">
-					<div class="container">
-						<!-- Content -->
-							<section id="content">
-								<header class="major">
-									<h2>News</h2>
-								</header>
-								<h3>2026</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.nature.com/articles/d41586-026-00763-x" class="news-link">Keep calm and be transparent: advice from scientists who retracted their papers.</a>
-										<span class="news-meta"><span class="news-date">Mar 10</span> <span class="news-source">Nature</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://naked-science.ru/article/biology/biologi-prevratili-odnokl" class="news-link">Биологи превратили одноклеточный организм в многоклеточный сразу двумя способами.</a>
-										<span class="news-meta"><span class="news-date">Feb 27</span> <span class="news-source">Naked Science</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://phys.org/news/2026-02-celled-multicellular-pathways.html" class="news-link">Single-celled organism becomes multicellular via three different pathways.</a>
-										<span class="news-meta"><span class="news-date">Feb 26</span> <span class="news-source">Nature</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.nature.com/articles/d41586-026-00292-7" class="news-link">Flexible paths to multicellularity.</a>
-										<span class="news-meta"><span class="news-date">Feb 26</span> <span class="news-source">Phys.org</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.lemonde.fr/sciences/article/2026/02/16/eponges-ou-ctenophores-duel-au-plus-profond-du-vivant-pour-le-titre-de-premier-animal_6666990_1650684.html" class="news-link">Eponges ou cténophores ? Duel au plus profond du vivant pour le titre de premier animal.</a>
-										<span class="news-meta"><span class="news-date">Feb 16</span> <span class="news-source">Le Monde</span></span>
-									</div>
-								</div>
-								
-								<h3>2025</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.unian.ua/science/yaka-tvarina-z-yavilasya-pershoyu-vidpovid-doslidnikiv-13201248.html" class="news-link">Яка тварина зʼявилася першою на світі: вчені, можливо, вирішили багаторічну суперечку.</a>
-										<span class="news-meta"><span class="news-date">Nov 19</span> <span class="news-source">УНIАН</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.berkeley.edu/2025/11/19/did-the-first-animal-look-like-a-sponge-or-a-comb-jelly-the-debate-continues/" class="news-link">Did the first animal look like a sponge or a comb jelly? The debate continues.</a>
-										<span class="news-meta"><span class="news-date">Nov 19</span> <span class="news-source">UC Berkeley News</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.earth.com/news/which-animal-really-came-first-the-debate-may-finally-be-settled/" class="news-link">Which animal really came first? The debate may finally be settled.</a>
-										<span class="news-meta"><span class="news-date">Nov 18</span> <span class="news-source">Earth.com</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://nautil.us/fierce-debate-about-earths-first-animal-heats-up-1247736/" class="news-link">Fierce Debate About Earth’s First Animal Heats Up.</a>
-										<span class="news-meta"><span class="news-date">Nov 14</span> <span class="news-source">Nautilus</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.sciencenet.cn/htmlpaper/2025/11/2025111413629170142574.shtm" class="news-link">综合系统基因组学将海绵定位于动物树的根部.</a>
-										<span class="news-meta"><span class="news-date">Nov 14</span> <span class="news-source">科学网</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.science.org/doi/10.1126/science.aec6305" class="news-link">Sponging away phylogenomic incongruence.</a>
-										<span class="news-meta"><span class="news-date">Nov 13</span> <span class="news-source">Science</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.hhmi.org/news/earliest-animal-ancestor-sponge-vs-comb-jelly" class="news-link">Which Came First: The Sponge or the Comb Jelly? HHMI Scientists Weigh In.</a>
-										<span class="news-meta"><span class="news-date">Nov 13</span> <span class="news-source">HHMI</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://bioengineer.org/which-originated-first-the-sponge-or-the-comb-jelly-insights-from-hhmi-scientists/" class="news-link">Which Originated First: The Sponge or the Comb Jelly? Insights from HHMI Scientists.</a>
-										<span class="news-meta"><span class="news-date">Nov 13</span> <span class="news-source">Bioengineer</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.news-medical.net/news/20250710/AlphaFold2-enables-large-scale-analysis-of-enzyme-evolution.aspx" class="news-link">AlphaFold2 enables large scale analysis of enzyme evolution.</a>
-										<span class="news-meta"><span class="news-date">July 10</span> <span class="news-source">News Medical</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://versorgungsforschung.charite.de/en/metas/en_meldung/artikel/detail/charite_study_analyzes_400_million_years_of_enzyme_evolution" class="news-link">Charité study analyzes 400 million years of enzyme evolution.</a>
-										<span class="news-meta"><span class="news-date">July 9</span> <span class="news-source">Charité Health Services Research</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.tu-dortmund.de/en/newsdetail/study-analyzes-400-million-years-of-enzyme-evolution-54937/" class="news-link">Study Analyzes 400 Million Years of Enzyme Evolution.</a>
-										<span class="news-meta"><span class="news-date">July 8</span> <span class="news-source">TU Dortmund University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://bioengineer.org/metabolisms-impact-on-enzyme-evolution-over-millennia" class="news-link">Metabolism’s Impact on Enzyme Evolution Over Millennia.</a>
-										<span class="news-meta"><span class="news-date">July 6</span> <span class="news-source">Bioengineer.org</span></span>
-									</div>
-								</div>
+    </form>
+    <div class="result-line">
+      <span role="status" data-count></span>
+      <button type="button" data-reset hidden>Clear filters <svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div>
+  <div class="empty-state" hidden>
+    <h2>No matches</h2>
+    <p>Try another search term or choose a different year.</p>
+    <button type="button" class="button" data-reset>Show everything</button>
+  </div>
+    <h2 class="sr-only">News by year</h2>
+    <h3 id="year-2026">2026</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2026">
+        <span class="news-date">Mar 10</span>
+        <a class="news-link" href="https://www.nature.com/articles/d41586-026-00763-x">Keep calm and be transparent: advice from scientists who retracted their papers.</a>
+        <span class="news-by"><span class="news-source">Nature</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2026">
+        <span class="news-date">Feb 27</span>
+        <a class="news-link" href="https://naked-science.ru/article/biology/biologi-prevratili-odnokl">Биологи превратили одноклеточный организм в многоклеточный сразу двумя способами.</a>
+        <span class="news-by"><span class="news-source">Naked Science</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2026">
+        <span class="news-date">Feb 26</span>
+        <a class="news-link" href="https://phys.org/news/2026-02-celled-multicellular-pathways.html">Single-celled organism becomes multicellular via three different pathways.</a>
+        <span class="news-by"><span class="news-source">Nature</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2026">
+        <span class="news-date">Feb 26</span>
+        <a class="news-link" href="https://www.nature.com/articles/d41586-026-00292-7">Flexible paths to multicellularity.</a>
+        <span class="news-by"><span class="news-source">Phys.org</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2026">
+        <span class="news-date">Feb 16</span>
+        <a class="news-link" href="https://www.lemonde.fr/sciences/article/2026/02/16/eponges-ou-ctenophores-duel-au-plus-profond-du-vivant-pour-le-titre-de-premier-animal_6666990_1650684.html">Eponges ou cténophores ? Duel au plus profond du vivant pour le titre de premier animal.</a>
+        <span class="news-by"><span class="news-source">Le Monde</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2025">2025</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 19</span>
+        <a class="news-link" href="https://www.unian.ua/science/yaka-tvarina-z-yavilasya-pershoyu-vidpovid-doslidnikiv-13201248.html">Яка тварина зʼявилася першою на світі: вчені, можливо, вирішили багаторічну суперечку.</a>
+        <span class="news-by"><span class="news-source">УНIАН</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 19</span>
+        <a class="news-link" href="https://news.berkeley.edu/2025/11/19/did-the-first-animal-look-like-a-sponge-or-a-comb-jelly-the-debate-continues/">Did the first animal look like a sponge or a comb jelly? The debate continues.</a>
+        <span class="news-by"><span class="news-source">UC Berkeley News</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 18</span>
+        <a class="news-link" href="https://www.earth.com/news/which-animal-really-came-first-the-debate-may-finally-be-settled/">Which animal really came first? The debate may finally be settled.</a>
+        <span class="news-by"><span class="news-source">Earth.com</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 14</span>
+        <a class="news-link" href="https://nautil.us/fierce-debate-about-earths-first-animal-heats-up-1247736/">Fierce Debate About Earth’s First Animal Heats Up.</a>
+        <span class="news-by"><span class="news-source">Nautilus</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 14</span>
+        <a class="news-link" href="https://news.sciencenet.cn/htmlpaper/2025/11/2025111413629170142574.shtm">综合系统基因组学将海绵定位于动物树的根部.</a>
+        <span class="news-by"><span class="news-source">科学网</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 13</span>
+        <a class="news-link" href="https://www.science.org/doi/10.1126/science.aec6305">Sponging away phylogenomic incongruence.</a>
+        <span class="news-by"><span class="news-source">Science</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 13</span>
+        <a class="news-link" href="https://www.hhmi.org/news/earliest-animal-ancestor-sponge-vs-comb-jelly">Which Came First: The Sponge or the Comb Jelly? HHMI Scientists Weigh In.</a>
+        <span class="news-by"><span class="news-source">HHMI</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">Nov 13</span>
+        <a class="news-link" href="https://bioengineer.org/which-originated-first-the-sponge-or-the-comb-jelly-insights-from-hhmi-scientists/">Which Originated First: The Sponge or the Comb Jelly? Insights from HHMI Scientists.</a>
+        <span class="news-by"><span class="news-source">Bioengineer</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">July 10</span>
+        <a class="news-link" href="https://www.news-medical.net/news/20250710/AlphaFold2-enables-large-scale-analysis-of-enzyme-evolution.aspx">AlphaFold2 enables large scale analysis of enzyme evolution.</a>
+        <span class="news-by"><span class="news-source">News Medical</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">July 9</span>
+        <a class="news-link" href="https://versorgungsforschung.charite.de/en/metas/en_meldung/artikel/detail/charite_study_analyzes_400_million_years_of_enzyme_evolution">Charité study analyzes 400 million years of enzyme evolution.</a>
+        <span class="news-by"><span class="news-source">Charité Health Services Research</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">July 8</span>
+        <a class="news-link" href="https://www.tu-dortmund.de/en/newsdetail/study-analyzes-400-million-years-of-enzyme-evolution-54937/">Study Analyzes 400 Million Years of Enzyme Evolution.</a>
+        <span class="news-by"><span class="news-source">TU Dortmund University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2025">
+        <span class="news-date">July 6</span>
+        <a class="news-link" href="https://bioengineer.org/metabolisms-impact-on-enzyme-evolution-over-millennia">Metabolism’s Impact on Enzyme Evolution Over Millennia.</a>
+        <span class="news-by"><span class="news-source">Bioengineer.org</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2024">2024</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">Nov 20</span>
+        <a class="news-link" href="https://www.miragenews.com/fungal-enzyme-evades-immunity-aids-infection-1360821/">Fungal Enzyme Evades Immunity, Aids Infection.</a>
+        <span class="news-by"><span class="news-source">MirageNews</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">Nov 19</span>
+        <a class="news-link" href="https://www.eurekalert.org/news-releases/1065448">Enzyme produced by pathogenic fungus helps evade immune system and facilitates infection.</a>
+        <span class="news-by"><span class="news-source">EurekAlert</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">May 5</span>
+        <a class="news-link" href="https://todayheadline.co/surprising-patterns-unearthed-study-debunks-traditional-views-on-yeast-evolution/">Surprising Patterns Unearthed – Study Debunks Traditional Views on Yeast Evolution.</a>
+        <span class="news-by"><span class="news-source">Today Headline</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">April 26</span>
+        <a class="news-link" href="https://bioengineer.org/unc-charlotte-bioinformatics-professor-discovers-surprising-evolutionary-pattern-in-landmark-yeast-study/">UNC Charlotte bioinformatics professor discovers surprising evolutionary pattern in landmark yeast study.</a>
+        <span class="news-by"><span class="news-source">Bioengineer</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">April 25</span>
+        <a class="news-link" href="https://www.vanderbilt.edu/evolution/vanderbilt-researchers-flip-the-script-on-yeast-ecological-diversity">Vanderbilt Researchers Flip the Script on Yeast Ecological Diversity</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">April 25</span>
+        <a class="news-link" href="https://www.sciencedaily.com/releases/2024/04/240425161515.htm">These jacks-of-all-trades are masters, too: Yeast study helps answer age-old biology question.</a>
+        <span class="news-by"><span class="news-source">Science Daily</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">March 26</span>
+        <a class="news-link" href="https://www.vanderbilt.edu/evolution/beckman-scholar-charu-balamurugan-unveils-evolutionary-insights-into-penicillium-secondary-metabolites/">Beckman Scholar Charu Balamurugan Unveils Evolutionary Insights into Penicillium Secondary Metabolites.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2024">
+        <span class="news-date">January 1</span>
+        <a class="news-link" href="https://biolchem.bs.jhmi.edu/emerging-scholars-archive/">Jacob L. Steenwyk is an awardee of the Paul T. Englund Emerging Scholars program.</a>
+        <span class="news-by"><span class="news-source">Department of Biological Chemistry at Johns Hopkins School of Medicine</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2023">2023</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2023">
+        <span class="news-date">October 25</span>
+        <a class="news-link" href="https://www.news-medical.net/news/20231025/Fighting-invisible-foes-How-cryptic-fungal-pathogens-threaten-human-health-and-food-security.aspx">Fighting invisible foes: How cryptic fungal pathogens threaten human health and food security.</a>
+        <span class="news-by"><span class="news-source">News-Medical</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2023">
+        <span class="news-date">August 8</span>
+        <a class="news-link" href="https://mcb.berkeley.edu/news-and-events/department-news/postdocs-garshott-and-steenwyk-awarded-life-sciences-research">Postdocs Garshott and Steenwyk awarded Life Sciences Research Foundation fellowships.</a>
+        <span class="news-by"><span class="news-source">University of California, Berkeley</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2023">
+        <span class="news-date">April 7</span>
+        <a class="news-link" href="https://www.vanderbilt.edu/evolution/wp-content/uploads/sites/295/2023/04/ESI-Mag-Spring-2023-1c3.pdf">Evolutionary studies, the magazine.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2022">2022</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">July 27</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2022/07/20/attend-scientist-artists-embracing-duality-virtual-event-on-july-27/">Scientist-Artists: Embracing Duality.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">May 19</span>
+        <a class="news-link" href="images/2022_Steenwyk_Dissertation.pdf">Dissertation, <i>Fungal genome evolution and software for the life sciences</i>, authored by Jacob Steenwyk has been published.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">May 4</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2022/05/04/vanderbilt-researchers-develop-new-evolutionary-approach-for-identifying-proteins-that-functionally-interact/">Vanderbilt researchers develop new evolutionary approach for identifying proteins that functionally interact.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">April 20</span>
+        <a class="news-link" href="https://my.vanderbilt.edu/gradschool-news/2022/04/20/2022-graduate-school-endowed-awards/">Jacob Steenwyk, 2022 Graduate School Endowed Awardee.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">March 24</span>
+        <a class="news-link" href="news_announcements/clipkit_and_latch.html">LatchBio launches the first of many evolutionary bioinformatics workflows to come.</a>
+        <span class="news-by"><span class="news-source">Internal announcement</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">March 22</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2022/03/22/graduate-student-steenwyk-receives-prestigious-2022-harold-m-weintraub-award/">Graduate student Steenwyk receives prestigious 2022 Harold M. Weintraub Award.</a>
+        <span class="news-by"><span class="news-source">Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">March 1</span>
+        <a class="news-link" href="https://www.fredhutch.org/en/news/releases/2022/03/2022-harold-m-weintraub-graduate-student-award.html">Fred Hutch announces 2022 Harold M. Weintraub Graduate Student Award recipients.</a>
+        <span class="news-by"><span class="news-source">Fred Hutchinson Cancer Research Center</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">February 10</span>
+        <a class="news-link" href="images/Steenwyk_Defense_Flyer.jpg">Dissertation Defense: Fungal genome evolution and software for the life sciences</a>
+        <span class="news-by"><span class="news-source">Department of Biological Sciences, Vanderbilt University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2022">
+        <span class="news-date">January 1</span>
+        <a class="news-link" href="images/AiR_2021_JLSteenwyk.pdf">Art with amphibians, algorithms and advocacy</a>
+        <span class="news-by"><span class="news-source">VI4 Artist-in-Residence (AiR) Annual Report</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2021">2021</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2021">
+        <span class="news-date">July 8</span>
+        <a class="news-link" href="https://www.artlab-air.com/post/a-conversation-with-jacob-steenwyk">A Conversation with Jacob Steenwyk</a>
+        <span class="news-by"><span class="news-source">VI4 Artist-in-Residence (AiR) Program Blog</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2021">
+        <span class="news-date">June 23</span>
+        <a class="news-link" href="https://www.artlab-air.com/post/art-with-amphibians-algorithms-and-advocacy">Art with amphibians, algorithms and advocacy</a>
+        <span class="news-by"><span class="news-source">VI4 Artist-in-Residence Program Blog</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2021">
+        <span class="news-date">June 14</span>
+        <a class="news-link" href="https://issuu.com/vubasicsciences/docs/vestigo-winter_2021_accessibility">#FungiColorPalettes is used for making the color scheme of the Vestigo Magazine Winter 2021 cover</a>
+        <span class="news-by"><span class="news-source">Vestigo Magazine</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2021">
+        <span class="news-date">June 12</span>
+        <a class="news-link" href="images/Clark_Biology_Dept_Spring_21_Newsletter.pdf">Alumni Spotlight, Biology Department, Spring 2021</a>
+        <span class="news-by"><span class="news-source">Clark University</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2021">
+        <span class="news-date">February 10</span>
+        <a class="news-link" href="images/Curb_center_2021_news_yeast_cover.png">Curb ArtLab Fellow Jacob L. Steenwyk Recently Published a Special Issue Article on A portrait of budding yeasts</a>
+        <span class="news-by"><span class="news-source">The Curb Center</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2020">2020</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">November 17</span>
+        <a class="news-link" href="https://www.msuscicomm.org/post/announcing-the-catalyst-winners">Announcing the Catalyst Winners</a>
+        <span class="news-by"><span class="news-source">MSU SciComm</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">November 10</span>
+        <a class="news-link" href="https://www.news-medical.net/amp/news/20201110/COVID-19-associated-pulmonary-aspergillosis-caused-by-aspergillus-fumigatus.aspx?__twitter_impression=true">COVID-19-associated pulmonary aspergillosis caused by <i>Aspergillus fumigatus</i></a>
+        <span class="news-by"><span class="news-source">News-Medical</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">October 25</span>
+        <a class="news-link" href="https://www.sacnas.org/2020/10/24/stem-students-recognized-for-their-research-and-presentation-skills-at-2020-sacnas-the-national-diversity-in-stem-conference/">STEM Students Recognized for their Research and Presentation Skills at The National Diversity in STEM Conference</a>
+        <span class="news-by"><span class="news-source">SACNAS</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">August 24</span>
+        <a class="news-link" href="http://genestogenomes.org/early-career-scientist-leadership-spotlight-jacob-l-steenwyk/">Early Career Scientist Leadership Spotlight — Jacob L. Steenwyk.</a>
+        <span class="news-by"><span class="news-source">Genes to Genomes</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">July 17</span>
+        <a class="news-link" href="https://www.eurekalert.org/pub_releases/2020-07/fda-rdh071720.php">Researchers discover hybrid fungus involved in lung infections.</a>
+        <span class="news-by"><span class="news-source">EurekAlert!</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">July 7</span>
+        <a class="news-link" href="http://genestogenomes.org/congratulations-to-the-2020-early-career-scientist-leadership-program-cohort/">Pour la première fois, un hybride entre deux espèces de champignons filamenteux a été identifié.</a>
+        <span class="news-by"><span class="news-source">Futura Santé</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">July 1</span>
+        <a class="news-link" href="http://genestogenomes.org/congratulations-to-the-2020-early-career-scientist-leadership-program-cohort/">Congratulations to the 2020 Early Career Scientist Leadership Program cohort!</a>
+        <span class="news-by"><span class="news-source">Genes to Genomes, Genetics Society of America</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">June 30</span>
+        <a class="news-link" href="https://wp0.vanderbilt.edu/as-news/2020/06/30/biological-sciences-phd-student-science-themed-art/">Biological Sciences Ph.D. Student Finds Creative Outlet in Science-Themed Art.</a>
+        <span class="news-by"><span class="news-source">Arts &amp; Science News at Vanderbilt</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">June 18</span>
+        <a class="news-link" href="http://agencia.fapesp.br/pesquisadores-descobrem-fungo-hibrido-envolvido-em-infeccoes-pulmonares/33426/">Pesquisadores descobrem fungo híbrido envolvido em infecções pulmonares.</a>
+        <span class="news-by"><span class="news-source">Agência FAPESP</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">June 16</span>
+        <a class="news-link" href="images/Steenwyk_and_Lind_etal_CurrBio_NatMicroReviews_Highlights.pdf">When two fungi become one.</a>
+        <span class="news-by"><span class="news-source">Nature Reviews Microbiology Research Highlights</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">June 4</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2020/06/04/new-discovery-shows-infection-of-the-lungs-can-be-caused-by-hybrid-fungi/">New discovery shows infection of the lungs can be caused by hybrid fungi.</a>
+        <span class="news-by"><span class="news-source">Research News at Vanderbilt</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">June 4</span>
+        <a class="news-link" href="https://theconversation.com/a-new-hybrid-fungus-is-found-in-hospitals-and-linked-to-lung-disease-138783">A new hybrid fungus is found in hospitals and linked to lung disease.</a>
+        <span class="news-by"><span class="news-source">The Conversation</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2020">
+        <span class="news-date">May 15</span>
+        <a class="news-link" href="https://omny.fm/shows/the-loh-down-on-science/2005-11-let-it-brie">Let it Brie.</a>
+        <span class="news-by"><span class="news-source">The Loh Down on Science, National Public Radio.</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2019">2019</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">October 15</span>
+        <a class="news-link" href="https://www.nytimes.com/2019/10/15/science/cheese-fungus-mold-camembert.html">This Fungus Mutates. That’s Good News if You Like Cheese.</a>
+        <span class="news-by"><span class="news-source">New York Times</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">September 26</span>
+        <a class="news-link" href="images/Calhoun_et_al_Nature_Reviews_Microbiology_Genome_Watch_2019.pdf">Yeasts and how they came to be.</a>
+        <span class="news-by"><span class="news-source">Nature Reviews Microbiology</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">September 05</span>
+        <a class="news-link" href="http://news.vumc.org/2019/09/05/three-student-adviser-pairs-receive-gilliam-fellowships/">Three student-adviser pairs receive Gilliam Fellowships</a>
+        <span class="news-by"><span class="news-source">VUMC Reporter</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">September 03</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2019/09/03/three-vu-doctoral-students-receive-2019-gilliam-fellowships-to-support-diversity-and-inclusion-in-science/">Three VU doctoral students receive 2019 Gilliam Fellowships to support diversity and inclusion in science.</a>
+        <span class="news-by"><span class="news-source">myVU</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">August 08</span>
+        <a class="news-link" href="https://www.sacnas.org/2019/08/08/members-awarded-hhmi-gilliam-fellowships-to-support-diversity-and-inclusion-in-science/">15 SACNAS members awarded HHMI Gilliam Fellowships to Support Diversity and Inclusion in Science.</a>
+        <span class="news-by"><span class="news-source">SACNAS</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 24</span>
+        <a class="news-link" href="https://youtu.be/sYAjGorhNg0?t=199">Paleo Got It Wrong: We've Loved Carbs for Over 100,000 Years.</a>
+        <span class="news-by"><span class="news-source">SciShow News</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 22</span>
+        <a class="news-link" href="https://www.techtimes.com/articles/243612/20190522/some-types-of-yeast-doing-just-fine-after-losing-anti-mutation-genes.htm">Some Types Of Yeast Doing Just Fine After Losing Anti-Mutation Genes.</a>
+        <span class="news-by"><span class="news-source">TechTimes</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 22</span>
+        <a class="news-link" href="https://cosmosmagazine.com/biology/yeasts-lose-dna-repair-genes-and-thrive">Yeasts lose DNA-repair genes, and thrive.</a>
+        <span class="news-by"><span class="news-source">Cosmos Magazine</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 22</span>
+        <a class="news-link" href="https://www.earth.com/news/dna-repairing-genes-ancient-yeasts/">Without DNA repairing genes, ancient yeasts have accumulated many mutations.</a>
+        <span class="news-by"><span class="news-source">Earth.com</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 22</span>
+        <a class="news-link" href="images/Yeast-species-thrives-despite-losing-DNA-repair-genes-years-ago.pdf">Yeast species thrives, despite losing DNA repair genes years ago.</a>
+        <span class="news-by"><span class="news-source">News-Medical</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 21</span>
+        <a class="news-link" href="https://theconversation.com/an-outlaw-yeast-thrives-with-genetic-chaos-and-could-provide-clues-for-understanding-cancer-growth-117359">An outlaw yeast thrives with genetic chaos – and could provide clues for understanding cancer growth.</a>
+        <span class="news-by"><span class="news-source">The Conversation</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">May 21</span>
+        <a class="news-link" href="https://www.eurekalert.org/pub_releases/2019-05/p-lie051419.php">Life in evolution’s fast lane.</a>
+        <span class="news-by"><span class="news-source">EurekAlert!</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2019">
+        <span class="news-date">January 18</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2019/01/03/artlab-vanderbilt-hosts-opening-reception-jan-18/">ArtLab @ Vanderbilt hosts opening reception.</a>
+        <span class="news-by"><span class="news-source">myVU</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
+    <h3 id="year-2018">2018</h3>
+    <div class="news-timeline" data-section>
+      <div class="news-item" data-record data-year="2018">
+        <span class="news-date">November 8</span>
+        <a class="news-link" href="https://www.eurekalert.org/pub_releases/2018-11/uow-bga110618.php">Broad genome analysis shows yeasts evolving by subtraction.</a>
+        <span class="news-by"><span class="news-source">EurekAlert!</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2018">
+        <span class="news-date">November 8</span>
+        <a class="news-link" href="https://phys.org/news/2018-11-loss-today-budding-yeasts-traits.html">Loss is more: Today's budding yeasts shed traits from their 400-million-year-old ancestor.</a>
+        <span class="news-by"><span class="news-source">EurekAlert!</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+      <div class="news-item" data-record data-year="2018">
+        <span class="news-date">November 8</span>
+        <a class="news-link" href="https://news.vanderbilt.edu/2018/11/08/todays-budding-yeasts-shed-traits-from-their-400-million-year-old-ancestor/">Today’s budding yeasts shed traits from their 400-million-year-old ancestor.</a>
+        <span class="news-by"><span class="news-source">myVU News</span><svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></span>
+      </div>
+    </div>
 
-																<h3>2024</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.miragenews.com/fungal-enzyme-evades-immunity-aids-infection-1360821/" class="news-link">Fungal Enzyme Evades Immunity, Aids Infection.</a>
-										<span class="news-meta"><span class="news-date">Nov 20</span> <span class="news-source">MirageNews</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.eurekalert.org/news-releases/1065448" class="news-link">Enzyme produced by pathogenic fungus helps evade immune system and facilitates infection.</a>
-										<span class="news-meta"><span class="news-date">Nov 19</span> <span class="news-source">EurekAlert</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://todayheadline.co/surprising-patterns-unearthed-study-debunks-traditional-views-on-yeast-evolution/" class="news-link">Surprising Patterns Unearthed – Study Debunks Traditional Views on Yeast Evolution.</a>
-										<span class="news-meta"><span class="news-date">May 5</span> <span class="news-source">Today Headline</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://bioengineer.org/unc-charlotte-bioinformatics-professor-discovers-surprising-evolutionary-pattern-in-landmark-yeast-study/" class="news-link">UNC Charlotte bioinformatics professor discovers surprising evolutionary pattern in landmark yeast study.</a>
-										<span class="news-meta"><span class="news-date">April 26</span> <span class="news-source">Bioengineer</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.vanderbilt.edu/evolution/vanderbilt-researchers-flip-the-script-on-yeast-ecological-diversity" class="news-link">Vanderbilt Researchers Flip the Script on Yeast Ecological Diversity</a>
-										<span class="news-meta"><span class="news-date">April 25</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.sciencedaily.com/releases/2024/04/240425161515.htm" class="news-link">These jacks-of-all-trades are masters, too: Yeast study helps answer age-old biology question.</a>
-										<span class="news-meta"><span class="news-date">April 25</span> <span class="news-source">Science Daily</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.vanderbilt.edu/evolution/beckman-scholar-charu-balamurugan-unveils-evolutionary-insights-into-penicillium-secondary-metabolites/" class="news-link">Beckman Scholar Charu Balamurugan Unveils Evolutionary Insights into Penicillium Secondary Metabolites.</a>
-										<span class="news-meta"><span class="news-date">March 26</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://biolchem.bs.jhmi.edu/emerging-scholars-archive/" class="news-link">Jacob L. Steenwyk is an awardee of the Paul T. Englund Emerging Scholars program.</a>
-										<span class="news-meta"><span class="news-date">January 1</span> <span class="news-source">Department of Biological Chemistry at Johns Hopkins School of Medicine</span></span>
-									</div>
-								</div>
-
-																<h3>2023</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.news-medical.net/news/20231025/Fighting-invisible-foes-How-cryptic-fungal-pathogens-threaten-human-health-and-food-security.aspx" class="news-link">Fighting invisible foes: How cryptic fungal pathogens threaten human health and food security.</a>
-										<span class="news-meta"><span class="news-date">October 25</span> <span class="news-source">News-Medical</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://mcb.berkeley.edu/news-and-events/department-news/postdocs-garshott-and-steenwyk-awarded-life-sciences-research" class="news-link">Postdocs Garshott and Steenwyk awarded Life Sciences Research Foundation fellowships.</a>
-										<span class="news-meta"><span class="news-date">August 8</span> <span class="news-source">University of California, Berkeley</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.vanderbilt.edu/evolution/wp-content/uploads/sites/295/2023/04/ESI-Mag-Spring-2023-1c3.pdf" class="news-link">Evolutionary studies, the magazine.</a>
-										<span class="news-meta"><span class="news-date">April 7</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-								</div>
-
-																<h3>2022</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2022/07/20/attend-scientist-artists-embracing-duality-virtual-event-on-july-27/" class="news-link">Scientist-Artists: Embracing Duality.</a>
-										<span class="news-meta"><span class="news-date">July 27</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/2022_Steenwyk_Dissertation.pdf" class="news-link">Dissertation, <i>Fungal genome evolution and software for the life sciences</i>, authored by Jacob Steenwyk has been published.</a>
-										<span class="news-meta"><span class="news-date">May 19</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2022/05/04/vanderbilt-researchers-develop-new-evolutionary-approach-for-identifying-proteins-that-functionally-interact/" class="news-link">Vanderbilt researchers develop new evolutionary approach for identifying proteins that functionally interact.</a>
-										<span class="news-meta"><span class="news-date">May 4</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://my.vanderbilt.edu/gradschool-news/2022/04/20/2022-graduate-school-endowed-awards/" class="news-link">Jacob Steenwyk, 2022 Graduate School Endowed Awardee.</a>
-										<span class="news-meta"><span class="news-date">April 20</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="news_announcements/clipkit_and_latch.html" class="news-link">LatchBio launches the first of many evolutionary bioinformatics workflows to come.</a>
-										<span class="news-meta"><span class="news-date">March 24</span> <span class="news-source">Internal announcement</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2022/03/22/graduate-student-steenwyk-receives-prestigious-2022-harold-m-weintraub-award/" class="news-link">Graduate student Steenwyk receives prestigious 2022 Harold M. Weintraub Award.</a>
-										<span class="news-meta"><span class="news-date">March 22</span> <span class="news-source">Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.fredhutch.org/en/news/releases/2022/03/2022-harold-m-weintraub-graduate-student-award.html" class="news-link">Fred Hutch announces 2022 Harold M. Weintraub Graduate Student Award recipients.</a>
-										<span class="news-meta"><span class="news-date">March 1</span> <span class="news-source">Fred Hutchinson Cancer Research Center</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Steenwyk_Defense_Flyer.jpg" class="news-link">Dissertation Defense: Fungal genome evolution and software for the life sciences</a>
-										<span class="news-meta"><span class="news-date">February 10</span> <span class="news-source">Department of Biological Sciences, Vanderbilt University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/AiR_2021_JLSteenwyk.pdf" class="news-link">Art with amphibians, algorithms and advocacy</a>
-										<span class="news-meta"><span class="news-date">January 1</span> <span class="news-source">VI4 Artist-in-Residence (AiR) Annual Report</span></span>
-									</div>
-								</div>
-
-																<h3>2021</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.artlab-air.com/post/a-conversation-with-jacob-steenwyk" class="news-link">A Conversation with Jacob Steenwyk</a>
-										<span class="news-meta"><span class="news-date">July 8</span> <span class="news-source">VI4 Artist-in-Residence (AiR) Program Blog</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.artlab-air.com/post/art-with-amphibians-algorithms-and-advocacy" class="news-link">Art with amphibians, algorithms and advocacy</a>
-										<span class="news-meta"><span class="news-date">June 23</span> <span class="news-source">VI4 Artist-in-Residence Program Blog</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://issuu.com/vubasicsciences/docs/vestigo-winter_2021_accessibility" class="news-link">#FungiColorPalettes is used for making the color scheme of the Vestigo Magazine Winter 2021 cover</a>
-										<span class="news-meta"><span class="news-date">June 14</span> <span class="news-source">Vestigo Magazine</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Clark_Biology_Dept_Spring_21_Newsletter.pdf" class="news-link">Alumni Spotlight, Biology Department, Spring 2021</a>
-										<span class="news-meta"><span class="news-date">June 12</span> <span class="news-source">Clark University</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Curb_center_2021_news_yeast_cover.png" class="news-link">Curb ArtLab Fellow Jacob L. Steenwyk Recently Published a Special Issue Article on A portrait of budding yeasts</a>
-										<span class="news-meta"><span class="news-date">February 10</span> <span class="news-source">The Curb Center</span></span>
-									</div>
-								</div>
-
-																<h3>2020</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.msuscicomm.org/post/announcing-the-catalyst-winners" class="news-link">Announcing the Catalyst Winners</a>
-										<span class="news-meta"><span class="news-date">November 17</span> <span class="news-source">MSU SciComm</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.news-medical.net/amp/news/20201110/COVID-19-associated-pulmonary-aspergillosis-caused-by-aspergillus-fumigatus.aspx?__twitter_impression=true" class="news-link">COVID-19-associated pulmonary aspergillosis caused by <i>Aspergillus fumigatus</i></a>
-										<span class="news-meta"><span class="news-date">November 10</span> <span class="news-source">News-Medical</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.sacnas.org/2020/10/24/stem-students-recognized-for-their-research-and-presentation-skills-at-2020-sacnas-the-national-diversity-in-stem-conference/" class="news-link">STEM Students Recognized for their Research and Presentation Skills at The National Diversity in STEM Conference</a>
-										<span class="news-meta"><span class="news-date">October 25</span> <span class="news-source">SACNAS</span></span>
-									</div>
-									<div class="news-item">
-										<a href="http://genestogenomes.org/early-career-scientist-leadership-spotlight-jacob-l-steenwyk/" class="news-link">Early Career Scientist Leadership Spotlight — Jacob L. Steenwyk.</a>
-										<span class="news-meta"><span class="news-date">August 24</span> <span class="news-source">Genes to Genomes</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.eurekalert.org/pub_releases/2020-07/fda-rdh071720.php" class="news-link">Researchers discover hybrid fungus involved in lung infections.</a>
-										<span class="news-meta"><span class="news-date">July 17</span> <span class="news-source">EurekAlert!</span></span>
-									</div>
-									<div class="news-item">
-										<a href="http://genestogenomes.org/congratulations-to-the-2020-early-career-scientist-leadership-program-cohort/" class="news-link">Pour la première fois, un hybride entre deux espèces de champignons filamenteux a été identifié.</a>
-										<span class="news-meta"><span class="news-date">July 7</span> <span class="news-source">Futura Santé</span></span>
-									</div>
-									<div class="news-item">
-										<a href="http://genestogenomes.org/congratulations-to-the-2020-early-career-scientist-leadership-program-cohort/" class="news-link">Congratulations to the 2020 Early Career Scientist Leadership Program cohort!</a>
-										<span class="news-meta"><span class="news-date">July 1</span> <span class="news-source">Genes to Genomes, Genetics Society of America</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://wp0.vanderbilt.edu/as-news/2020/06/30/biological-sciences-phd-student-science-themed-art/" class="news-link">Biological Sciences Ph.D. Student Finds Creative Outlet in Science-Themed Art.</a>
-										<span class="news-meta"><span class="news-date">June 30</span> <span class="news-source">Arts & Science News at Vanderbilt</span></span>
-									</div>
-									<div class="news-item">
-										<a href="http://agencia.fapesp.br/pesquisadores-descobrem-fungo-hibrido-envolvido-em-infeccoes-pulmonares/33426/" class="news-link">Pesquisadores descobrem fungo híbrido envolvido em infecções pulmonares.</a>
-										<span class="news-meta"><span class="news-date">June 18</span> <span class="news-source">Agência FAPESP</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Steenwyk_and_Lind_etal_CurrBio_NatMicroReviews_Highlights.pdf" class="news-link">When two fungi become one.</a>
-										<span class="news-meta"><span class="news-date">June 16</span> <span class="news-source">Nature Reviews Microbiology Research Highlights</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2020/06/04/new-discovery-shows-infection-of-the-lungs-can-be-caused-by-hybrid-fungi/" class="news-link">New discovery shows infection of the lungs can be caused by hybrid fungi.</a>
-										<span class="news-meta"><span class="news-date">June 4</span> <span class="news-source">Research News at Vanderbilt</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://theconversation.com/a-new-hybrid-fungus-is-found-in-hospitals-and-linked-to-lung-disease-138783" class="news-link">A new hybrid fungus is found in hospitals and linked to lung disease.</a>
-										<span class="news-meta"><span class="news-date">June 4</span> <span class="news-source">The Conversation</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://omny.fm/shows/the-loh-down-on-science/2005-11-let-it-brie" class="news-link">Let it Brie.</a>
-										<span class="news-meta"><span class="news-date">May 15</span> <span class="news-source">The Loh Down on Science, National Public Radio.</span></span>
-									</div>
-								</div>
-
-																<h3>2019</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.nytimes.com/2019/10/15/science/cheese-fungus-mold-camembert.html" class="news-link">This Fungus Mutates. That’s Good News if You Like Cheese.</a>
-										<span class="news-meta"><span class="news-date">October 15</span> <span class="news-source">New York Times</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Calhoun_et_al_Nature_Reviews_Microbiology_Genome_Watch_2019.pdf" class="news-link">Yeasts and how they came to be.</a>
-										<span class="news-meta"><span class="news-date">September 26</span> <span class="news-source">Nature Reviews Microbiology</span></span>
-									</div>
-									<div class="news-item">
-										<a href="http://news.vumc.org/2019/09/05/three-student-adviser-pairs-receive-gilliam-fellowships/" class="news-link">Three student-adviser pairs receive Gilliam Fellowships</a>
-										<span class="news-meta"><span class="news-date">September 05</span> <span class="news-source">VUMC Reporter</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2019/09/03/three-vu-doctoral-students-receive-2019-gilliam-fellowships-to-support-diversity-and-inclusion-in-science/" class="news-link">Three VU doctoral students receive 2019 Gilliam Fellowships to support diversity and inclusion in science.</a>
-										<span class="news-meta"><span class="news-date">September 03</span> <span class="news-source">myVU</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.sacnas.org/2019/08/08/members-awarded-hhmi-gilliam-fellowships-to-support-diversity-and-inclusion-in-science/" class="news-link">15 SACNAS members awarded HHMI Gilliam Fellowships to Support Diversity and Inclusion in Science.</a>
-										<span class="news-meta"><span class="news-date">August 08</span> <span class="news-source">SACNAS</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://youtu.be/sYAjGorhNg0?t=199" class="news-link">Paleo Got It Wrong: We've Loved Carbs for Over 100,000 Years.</a>
-										<span class="news-meta"><span class="news-date">May 24</span> <span class="news-source">SciShow News</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.techtimes.com/articles/243612/20190522/some-types-of-yeast-doing-just-fine-after-losing-anti-mutation-genes.htm" class="news-link">Some Types Of Yeast Doing Just Fine After Losing Anti-Mutation Genes.</a>
-										<span class="news-meta"><span class="news-date">May 22</span> <span class="news-source">TechTimes</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://cosmosmagazine.com/biology/yeasts-lose-dna-repair-genes-and-thrive" class="news-link">Yeasts lose DNA-repair genes, and thrive.</a>
-										<span class="news-meta"><span class="news-date">May 22</span> <span class="news-source">Cosmos Magazine</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.earth.com/news/dna-repairing-genes-ancient-yeasts/" class="news-link">Without DNA repairing genes, ancient yeasts have accumulated many mutations.</a>
-										<span class="news-meta"><span class="news-date">May 22</span> <span class="news-source">Earth.com</span></span>
-									</div>
-									<div class="news-item">
-										<a href="images/Yeast-species-thrives-despite-losing-DNA-repair-genes-years-ago.pdf" class="news-link">Yeast species thrives, despite losing DNA repair genes years ago.</a>
-										<span class="news-meta"><span class="news-date">May 22</span> <span class="news-source">News-Medical</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://theconversation.com/an-outlaw-yeast-thrives-with-genetic-chaos-and-could-provide-clues-for-understanding-cancer-growth-117359" class="news-link">An outlaw yeast thrives with genetic chaos – and could provide clues for understanding cancer growth.</a>
-										<span class="news-meta"><span class="news-date">May 21</span> <span class="news-source">The Conversation</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://www.eurekalert.org/pub_releases/2019-05/p-lie051419.php" class="news-link">Life in evolution’s fast lane.</a>
-										<span class="news-meta"><span class="news-date">May 21</span> <span class="news-source">EurekAlert!</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2019/01/03/artlab-vanderbilt-hosts-opening-reception-jan-18/" class="news-link">ArtLab @ Vanderbilt hosts opening reception.</a>
-										<span class="news-meta"><span class="news-date">January 18</span> <span class="news-source">myVU</span></span>
-									</div>
-								</div>
-
-																<h3>2018</h3>
-								<div class="news-timeline">
-									<div class="news-item">
-										<a href="https://www.eurekalert.org/pub_releases/2018-11/uow-bga110618.php" class="news-link">Broad genome analysis shows yeasts evolving by subtraction.</a>
-										<span class="news-meta"><span class="news-date">November 8</span> <span class="news-source">EurekAlert!</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://phys.org/news/2018-11-loss-today-budding-yeasts-traits.html" class="news-link">Loss is more: Today's budding yeasts shed traits from their 400-million-year-old ancestor.</a>
-										<span class="news-meta"><span class="news-date">November 8</span> <span class="news-source">EurekAlert!</span></span>
-									</div>
-									<div class="news-item">
-										<a href="https://news.vanderbilt.edu/2018/11/08/todays-budding-yeasts-shed-traits-from-their-400-million-year-old-ancestor/" class="news-link">Today’s budding yeasts shed traits from their 400-million-year-old ancestor.</a>
-										<span class="news-meta"><span class="news-date">November 8</span> <span class="news-source">myVU News</span></span>
-									</div>
-								</div>
-								
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
-
-								</section>
-							</section>
-					</div>
-				</div>
-			</article>
-
-			<!-- Footer -->
-				<footer id="footer">
-					<ul class="icons">
-						<li><a href="https://twitter.com/jlsteenwyk" class="icon brands alt fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&hl=en" class="icon brands alt fa-google" aria-label="Google"><span class="label">Google</span></a></li>
-						<li><a href="https://www.researchgate.net/profile/Jacob_Steenwyk" class="icon brands alt fa-researchgate" aria-label="ResearchGate"><span class="label">ResearchGate</span></a></li>
-						<li><a href="https://github.com/JLSteenwyk" class="icon brands alt fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/jlsteenwyk/" class="icon brands alt fa-linkedin-in" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
-						<li><a href="contact.html" class="icon solid alt fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; <span class="current-year"></span> Jacob L. Steenwyk</li>
-					</ul>
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-		<script>
-		// Scroll-reveal animation for news items
-		(function() {
-			if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-			var observer = new IntersectionObserver(function(entries) {
-				entries.forEach(function(entry) {
-					if (entry.isIntersecting) {
-						entry.target.classList.add('news-visible');
-						observer.unobserve(entry.target);
-					}
-				});
-			}, { threshold: 0.1 });
-			document.querySelectorAll('.news-item').forEach(function(item) {
-				observer.observe(item);
-			});
-		})();
-		</script>
-
-	</body>
+    <a href="#content" class="return-search" hidden><svg class="icon icon-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg> Back to search</a>
+  </div>
+</main>
+<footer id="footer">
+  <div class="wrap footer-row">
+    <span class="copyright">© <span class="current-year"></span> Jacob L. Steenwyk</span>
+    <nav aria-label="Profiles and contact">
+      <a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/JLSteenwyk">GitHub</a>
+      <a href="https://bsky.app/profile/jlsteenwyk.bsky.social">Bluesky</a>
+      <a href="https://www.linkedin.com/in/jlsteenwyk/">LinkedIn</a>
+      <a href="https://www.researchgate.net/profile/Jacob_Steenwyk">ResearchGate</a>
+      <a href="https://twitter.com/jlsteenwyk">Twitter</a>
+      <a href="contact.html">Email</a>
+    </nav>
+    <a class="back-top" href="#Top">Top <svg class="icon icon-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</footer>
+</body>
 </html>
