@@ -20,7 +20,8 @@ function run(url, options = {}) {
   const document = {
     createElement: name => ({ name }),
     head: { appendChild: element => scripts.push(element) },
-    referrer: 'https://jlsteenwyk.com/search.html?q=private#value'
+    addEventListener() {},
+    referrer: options.referrer ?? 'https://jlsteenwyk.com/search.html?q=private#value'
   };
   const context = { window, document, location: new URL(url), URL, navigator: options };
   vm.runInNewContext(source, context);
@@ -39,7 +40,12 @@ test('GA4 initializes once with a grouped, sanitized page view', () => {
     assert.equal(scripts.length, 1);
     assert.equal(scripts[0].src, 'https://www.googletagmanager.com/gtag/js?id=' + id);
     assert.equal(scripts[0].async, true);
-    assert.deepEqual(commands.map(c => c[0]).join(','), 'js,config');
+    const transition = group !== 'Personal website';
+    assert.equal(commands.map(c => c[0]).join(','), transition ? 'js,config,event' : 'js,config');
+    if (transition) {
+      assert.equal(commands[2][1], 'project_transition');
+      assert.equal(commands[2][2].content_id, 'Personal website → ' + group);
+    }
     assert.equal(commands[1][1], id);
     const config = commands[1][2];
     assert.equal(config.page_location, base + '?utm_source=paper');
@@ -94,4 +100,87 @@ test('all public HTML includes the shared tag once, excluding private pages, Cap
       }
     }
   }
+});
+
+test('project arrivals require two different public groups on this host', () => {
+  const root = 'https://jlsteenwyk.com/';
+  for (const [to, from, expected] of [
+    ['', 'iris/joint.html', 'Iris → Personal website'],
+    ['PhyKIT/', 'ClipKIT/', 'ClipKIT → PhyKIT'],
+    ['iris/joint.html', 'iris/', null], ['index.html', 'resources.html', null],
+    ['iris/', 'capo/', null], ['ClipKIT/', 'portal/dashboard.html', null],
+    ['iris/', 'scientific-visualization-skills/', null]
+  ]) {
+    const { commands } = run(root + to, { referrer: root + from + '?q=private#secret' });
+    const events = commands.filter(c => c[0] === 'event');
+    assert.equal(events.length, expected ? 1 : 0);
+    if (expected) assert.equal(events[0][2].content_id, expected);
+    assert.doesNotMatch(JSON.stringify(commands), /private|secret|portal|capo|scientific-visualization-skills/);
+  }
+  for (const referrer of ['', 'https://example.org/iris/']) {
+    assert.equal(run(root, { referrer }).commands.length, 2);
+  }
+});
+
+function tracked(file) {
+  const { window } = new JSDOM(fs.readFileSync(file, 'utf8'), {
+    url: 'https://jlsteenwyk.com/' + file + '?q=do-not-log#private', runScripts: 'outside-only'
+  });
+  window.eval(source);
+  window.eval(source);
+  // Let analytics observe the click before blocking actual browser navigation.
+  window.addEventListener('click', e => { if (e.target.closest('a')) e.preventDefault(); });
+  return { window, doc: window.document,
+    events: () => window.dataLayer.filter(c => c[0] === 'event').map(c => [c[1], c[2].content_id, c[2].method]) };
+}
+
+test('all 20 directory links, demos, project pages and details have stable tool identifiers', () => {
+  const { window, doc, events } = tracked('software.html');
+  try {
+    for (const a of doc.querySelectorAll('#all-tools a')) a.click();
+    assert.equal(new Set(events().map(e => e[1])).size, 20);
+    const radio = doc.querySelector('#iris input:not(:checked)');
+    radio.click();
+    doc.querySelector('#PhyKIT a.primary').click();
+    const details = doc.querySelector('#BioKIT details');
+    details.open = true;
+    details.dispatchEvent(new window.Event('toggle'));
+    assert.deepEqual([...events()].slice(-3), [
+      ['tool_explore', 'Iris', 'example'], ['tool_explore', 'PhyKIT', 'project_link'],
+      ['tool_explore', 'BioKIT', 'details']
+    ]);
+    assert.equal(events().length, 23);
+    window['ga-disable-' + id] = true;
+    doc.querySelector('#iris a.primary').click();
+    assert.equal(events().length, 23);
+    assert.doesNotMatch(JSON.stringify(window.dataLayer), /do-not-log|private/);
+  } finally { window.close(); }
+});
+
+test('paper analytics only include genuine publication links and summaries, never search terms', () => {
+  const { window, doc, events } = tracked('publications.html');
+  try {
+    const query = doc.querySelector('[name=query]');
+    query.value = 'unreported query';
+    query.dispatchEvent(new window.Event('change', { bubbles: true }));
+    const a = doc.querySelector('#paper-31 .pub-title a');
+    a.search = '?ref=unreported';
+    a.hash = '#secret';
+    a.click();
+    doc.querySelector('.cover[href$="_Yeast.pdf"] img').click();
+    const summary = doc.querySelector('#paper-31 .paper-summary');
+    summary.open = true;
+    summary.dispatchEvent(new window.Event('toggle'));
+    const event = ['paper_pdf_click', '2021_Steenwyk_Yeast.pdf', 'link'];
+    assert.deepEqual([...events()], [event, event, ['paper_summary_open', event[1], 'summary']]);
+    for (const url of ['https://other.org/publication_pdfs/test.pdf','portal/notes.pdf','images/resume.pdf']) {
+      a.href = url;
+      a.click();
+    }
+    a.href = 'publication_pdfs/test.pdf';
+    a.addEventListener('click', e => e.preventDefault());
+    a.click();
+    assert.equal(events().length, 3);
+    assert.doesNotMatch(JSON.stringify(window.dataLayer), /unreported|secret|do-not-log|private/);
+  } finally { window.close(); }
 });

@@ -24,7 +24,7 @@ function read(page, enhance = false) {
 }
 
 const collections = [
-  'arts', 'arts_music', 'arts_poetry', 'arts_visual', 'sciart', 'blog/index', 'genomely',
+  'science-art', 'arts', 'arts_music', 'arts_poetry', 'arts_visual', 'sciart', 'blog/index', 'genomely',
   'news_announcements/clipkit_and_latch', 'evo_goodreads/index', 'evo_goodreads/2021',
   'evo_goodreads/2021_highlights', 'evo_goodreads/2022', 'evo_goodreads/evogoodreads_archive',
   'tutorials/common_tmux_commands_and_explanations_thereof', 'tutorials/phylogenomics_made_easy',
@@ -120,7 +120,8 @@ test('all software entries have named, local logo links to the right project in 
     assert.equal(entries.length, 20);
     assert.ok(doc.querySelector('.page-head .lead').textContent.includes(entries.length + ' tools'));
     assert.deepEqual(links.map(a => a.hash), entries.map(entry => '#' + entry.id));
-    assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 4);
+    assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 3);
+    assert.ok(doc.querySelector('.page-head a[href="#all-tools"]'));
     const sources = new Set();
     for (const [i, link] of links.entries()) {
       const entry = entries[i];
@@ -219,7 +220,7 @@ test('the homepage leads with the yeast artwork and links to the matching cover 
     assert.equal(new Set(panels.map(img => img.src)).size, 1);
     assert.match(panels[0].alt, /budding yeast/);
     assert.ok(panels.slice(1).every(img => img.alt === ''));
-    assert.equal(artwork.querySelector('figcaption a').href,
+    assert.equal(artwork.querySelector('figcaption a[href$=".pdf"]').href,
       papers.window.document.querySelector('#paper-31 .pub-title a').href);
     assert.ok(doc.querySelector('#ai > .iris-figure'));
   } finally { home.window.close(); papers.window.close(); }
@@ -332,4 +333,95 @@ test('news filtering hides the corresponding empty year headings', () => {
     d.querySelector('[data-reset]').click();
     assert.equal(d.querySelectorAll('.news-timeline[hidden]').length, 0);
   } finally { window.close(); }
+});
+
+test('all four examples come before the logo index and have keyboard-selectable views', () => {
+  const dom = read('software');
+  try {
+    const doc = dom.window.document;
+    assert.ok(doc.querySelector('#featured ~ #all-tools'));
+    assert.ok(doc.querySelector('h2#featured-title'));
+    for (const [name, count] of [['iris', 2], ['ClipKIT', 2], ['PhyKIT', 4], ['BioKIT', 2]]) {
+      const demo = doc.querySelector('#' + name + ' figure.demo');
+      const inputs = [...demo.querySelectorAll('fieldset input[type=radio]')];
+      assert.equal(inputs.length, count);
+      assert.equal(new Set(inputs.map(x => x.name)).size, 1);
+      assert.equal(demo.querySelectorAll('input:checked').length, 1);
+      assert.ok(demo.querySelector('legend').textContent);
+      for (const control of inputs) {
+        assert.ok(control.labels.length && demo.querySelector('.view-' + control.value));
+      }
+    }
+    const matrices = [...doc.querySelectorAll('.alignment')];
+    const rows = table => [...table.querySelectorAll('i')].map(x => x.textContent);
+    assert.deepEqual(matrices.map(x => rows(x).length), [48, 20]);
+    const kept = [...matrices[1].querySelectorAll('span')].slice(1).map(s => Number(s.textContent) - 1);
+    assert.deepEqual(kept, [1,4,6,8,11]);
+    assert.deepEqual(rows(matrices[0]).filter((_,i) => kept.includes(i%12)), rows(matrices[1]));
+    for (const assembly of doc.querySelectorAll('.assembly')) {
+      let total = 0;
+      for (const fragment of assembly.querySelectorAll('.pieces span')) {
+        const length = Number(fragment.textContent);
+        if (total < 500 && total + length >= 500) {
+          assert.equal(assembly.querySelector('.n50 strong').textContent, length + ' kb');
+          assert.ok(fragment.classList.contains('crossing'));
+        }
+        total += length;
+      }
+      assert.equal(total, 1000);
+    }
+    const svg = new JSDOM(fs.readFileSync('assets/images/portfolio/petal-dimensions.svg','utf8'), { contentType: 'image/svg+xml' });
+    try {
+      const plot = svg.window.document;
+      const data = fs.readFileSync('assets/images/portfolio/iris.csv', 'utf8').trim().split(/\r?\n/).slice(1);
+      const points = s => [...plot.querySelectorAll(s+' use')].map(m => ['x','y','href'].map(k => m.getAttribute(k)));
+      const labeled = points('#species');
+      assert.equal(labeled.length, 150);
+      assert.deepEqual(labeled, data.map(line => {
+        const [, species, , , length, width] = line.split(',');
+        return [(48 + length * 51).toFixed(1), (196 - width * 62).toFixed(1), '#' + species.split(' ')[1]];
+      }));
+      assert.deepEqual(points('#pooled'), labeled.map(([x,y]) => [x,y,'#plain']));
+    } finally { svg.window.close(); }
+  } finally { dom.window.close(); }
+});
+
+test('Science & Art connects the original illustrations and five cover articles to the portfolio', () => {
+  const art = read('science-art'), library = read('publications'), home = read('index');
+  try {
+    assert.ok(home.window.document.querySelector('.cover-art a[href="science-art.html"]'));
+    const d = art.window.document;
+    assert.equal(d.querySelectorAll('.enlarge img[alt]').length, 5);
+    const covers = doc => [...doc.querySelectorAll('a.cover')].map(a => [a.href, a.querySelector('img').src, a.textContent.trim()]);
+    assert.deepEqual(covers(d), covers(library.window.document));
+    assert.ok(d.querySelector('link[rel=canonical]').href.endsWith('/science-art.html'));
+  } finally { art.window.close(); library.window.close(); home.window.close(); }
+});
+
+test('paper summaries can be read without JavaScript or combined with the existing local filters', () => {
+  const original = read('publications'), dom = read('publications', true);
+  try {
+    const cards = original.window.document.querySelectorAll('article:has(.paper-summary)');
+    assert.equal(cards.length, 13);
+    for (const card of cards) {
+      assert.equal(card.dataset.kind, 'research');
+      assert.ok(card.querySelector('details.paper-summary:not([open]) > summary'));
+      assert.ok(card.querySelector('.paper-summary p').textContent.endsWith('.'));
+    }
+    const {window} = dom, doc = window.document;
+    const {brief, year, pdf, query} = doc.querySelector('.filters').elements;
+    const visible = () => [...doc.querySelectorAll('.pub-card:not([hidden])')];
+    brief.click();
+    assert.equal(visible().length, 13);
+    year.value = '2021';
+    pdf.click();
+    assert.deepEqual(visible().map(c => c.id), ['paper-43','paper-33','paper-32','paper-31']);
+    query.value = 'daughter cell';
+    query.dispatchEvent(new window.Event('input', {bubbles:true}));
+    assert.deepEqual(visible().map(c => c.id), ['paper-31']);
+    doc.querySelector('[data-reset]').click();
+    assert.equal(brief.checked, false);
+    assert.equal(visible().length, 108);
+    assert.equal(window.location.search, '');
+  } finally { original.window.close(); dom.window.close(); }
 });

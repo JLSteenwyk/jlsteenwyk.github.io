@@ -49,7 +49,7 @@
 </header>
 <main id="main" tabindex="-1">
 <header class="page-head wrap">
-  <div><h1>Publications</h1><p class="lead">Papers, preprints and popular science writing.</p></div>
+  <div><h1>Publications</h1><p class="lead">Look for “In brief” to read a one-sentence summary of a selected paper.</p></div>
   <a class="button" href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
 </header>
   <div class="wrap archive" id="content" data-archive="publication">
@@ -57,8 +57,8 @@
     <form class="filters" role="search" aria-label="Filter publications">
       <label class="search-field">
         <svg class="icon icon-search" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10.5A7.5 7.5 0 1 0 3 10.5a7.5 7.5 0 0 0 15 0M16 16l5.5 5.5"/></svg>
-        <span class="sr-only">Search titles, authors, journals or DOIs</span>
-        <input type="search" name="query" placeholder="Title, author, journal or DOI…" autocomplete="off" spellcheck="false"/>
+        <span class="sr-only">Search titles, authors, journals, summaries or DOIs</span>
+        <input type="search" name="query" placeholder="Search papers and summaries…" autocomplete="off" spellcheck="false"/>
       </label>
       <label class="select-field">
         <span class="sr-only">Year</span>
@@ -75,7 +75,10 @@
           <option value="retracted">Retracted</option>
         </select>
       </label>
-      <label class="check-pdf"><input type="checkbox" name="pdf"/> With PDF</label>
+      <div class="availability">
+        <label class="check-pdf"><input type="checkbox" name="pdf"/> With PDF</label>
+        <label class="check-pdf"><input type="checkbox" name="brief"/> With summary</label>
+      </div>
     </form>
     <div class="result-line">
       <span role="status" data-count></span>
@@ -204,6 +207,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="Discovery of additional ancient genome duplications in yeasts. PDF" data-format="PDF" href="publication_pdfs/2026_David_etal_Current_Biology.pdf">Discovery of additional ancient genome duplications in yeasts.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list">David, K.T., L. Horianopoulos, C. Goncalves, <strong>J.L. Steenwyk</strong>, A. Pontes, P. Goncalves, C.T. Hittinger, M. Pennell, &amp; A. Rokas (2026).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 90</span></summary>
+            <p>We found evidence of at least two more ancient whole-genome duplications in budding yeasts, suggesting these events may be more common in fungi than we thought.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2025.12.053.</div><button type="button" class="copy-doi" data-doi-copy="10.1016/j.cub.2025.12.053" aria-label="Copy DOI 10.1016/j.cub.2025.12.053" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1016/j.cub.2025.12.053" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1016/j.cub.2025.12.053" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
         </div>
@@ -266,6 +273,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="ClipKIT in the Browser: Fast Online Trimming of Multiple Sequence Alignments for Phylogenetics. PDF" data-format="PDF" href="publication_pdfs/2025_Steenwyk_etal_Nucleic_Acids_Research.pdf">ClipKIT in the Browser: Fast Online Trimming of Multiple Sequence Alignments for Phylogenetics.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>^, J.T. Loucks, &amp; T.J. Buida III (2025).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 83</span></summary>
+            <p>We brought ClipKIT to the browser so researchers can trim and inspect sequence alignments without installing software.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Nucleic Acids Research</i></strong>. DOI: 10.1093/nar/gkaf325.</div><button type="button" class="copy-doi" data-doi-copy="10.1093/nar/gkaf325" aria-label="Copy DOI 10.1093/nar/gkaf325" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra">Run <a href="https://clipkit.genomelybio.com/">ClipKIT in the browser</a> and leave the computing up to <a href="https://www.genomelybio.com/">us</a>!</div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1093/nar/gkaf325" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1093/nar/gkaf325" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -340,6 +351,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="PhyKIT: A Multitool for Phylogenomics. PDF" data-format="PDF" href="publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf">PhyKIT: A Multitool for Phylogenomics.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>, G.I. Martínez-Redondo, T.J. Buida III, E. Gluck-Thaler, X.-X. Shen, T. Gabaldón, A. Rokas, &amp; R. Fernández (2024).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 75</span></summary>
+            <p>This guide shows how to use PhyKIT to check whether different genes support the same branches of an evolutionary tree.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Current Protocols</i></strong>. DOI: 10.1002/cpz1.70016.</div><button type="button" class="copy-doi" data-doi-copy="10.1002/cpz1.70016" aria-label="Copy DOI 10.1002/cpz1.70016" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://currentprotocols.onlinelibrary.wiley.com/toc/26911299/2024/4/11">Cover Article</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1002/cpz1.70016" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1002/cpz1.70016" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -386,6 +401,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="The Promise and Pitfalls of Synteny in Phylogenomics. PDF" data-format="PDF" href="publication_pdfs/2024_Steenwyk_and_King_PLOS_Biology.pdf">The Promise and Pitfalls of Synteny in Phylogenomics.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong> &amp; N. King (2024).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 70</span></summary>
+            <p>The order of genes along chromosomes can help resolve difficult branches of the tree of life, but interpreting that evidence comes with its own challenges.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3002632.</div><button type="button" class="copy-doi" data-doi-copy="10.1371/journal.pbio.3002632" aria-label="Copy DOI 10.1371/journal.pbio.3002632" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1371/journal.pbio.3002632" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1371/journal.pbio.3002632" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
         </div>
@@ -495,6 +514,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="Incongruence in the phylogenomics era. PDF" data-format="PDF" href="publication_pdfs/2023_Steenwyk_etal_Nature_Reviews_Genetics.pdf">Incongruence in the phylogenomics era.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>, Y. Li, X. Zhou, X.-X. Shen, &amp; A. Rokas (2023).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 58</span></summary>
+            <p>Genes can tell different evolutionary stories because of events such as hybridization or because of errors in the analysis, and this review explains how to tell the two apart.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Nature Reviews Genetics</i></strong>. DOI: 10.1038/s41576-023-00620-x.</div><button type="button" class="copy-doi" data-doi-copy="10.1038/s41576-023-00620-x" aria-label="Copy DOI 10.1038/s41576-023-00620-x" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1038/s41576-023-00620-x" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1038/s41576-023-00620-x" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
         </div>
@@ -567,6 +590,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="OrthoSNAP: a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees. PDF" data-format="PDF" href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf">OrthoSNAP: a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>^, D.C. Goltz, T.J. Buida III, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2022).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 50</span></summary>
+            <p>Across seven datasets, OrthoSNAP recovered 10,704 extra groups of genes that were similarly useful for reconstructing evolutionary relationships.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3001827.</div><button type="button" class="copy-doi" data-doi-copy="10.1371/journal.pbio.3001827" aria-label="Copy DOI 10.1371/journal.pbio.3001827" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://github.com/JLSteenwyk/orthosnap">GitHub</a> <a href="https://jlsteenwyk.com/orthosnap/">Documentation</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1371/journal.pbio.3001827" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1371/journal.pbio.3001827" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -595,6 +622,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="BioKIT: a versatile toolkit for processing and analyzing diverse types of sequence data. PDF" data-format="PDF" href="publication_pdfs/2022_Steenwyk_etal_Genetics.pdf">BioKIT: a versatile toolkit for processing and analyzing diverse types of sequence data.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>^, T.J. Buida III, C. Gonçalves, D.C. Goltz, G.H. Morales, M.E. Mead, A.L. LaBella, C.M. Chavez, J.E. Schmitz, M. Hadjifrangiskou, Y. Li, &amp; A. Rokas^ (2022).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 47</span></summary>
+            <p>We used BioKIT to compare the quality of 901 genome assemblies and to study how fungi use different three-letter DNA codes for the same amino acid.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Genetics</i></strong>. DOI: 10.1093/genetics/iyac079.</div><button type="button" class="copy-doi" data-doi-copy="10.1093/genetics/iyac079" aria-label="Copy DOI 10.1093/genetics/iyac079" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://github.com/JLSteenwyk/BioKIT">GitHub</a> <a href="https://jlsteenwyk.com/BioKIT/">Documentation</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1093/genetics/iyac079" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1093/genetics/iyac079" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -605,6 +636,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="An orthologous gene coevolution network provides insight into eukaryotic cellular and genomic structure and function. PDF" data-format="PDF" href="publication_pdfs/2022_Steenwyk_etal_Science_Advances.pdf">An orthologous gene coevolution network provides insight into eukaryotic cellular and genomic structure and function.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>, <strong>M.A. Phillips</strong>, F. Yang, S.S. Date, T. Graham, J. Berman,  C.T. Hittinger, &amp; A. Rokas (2022).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 46</span></summary>
+            <p>By comparing nearly three million gene pairs across 332 yeast species, we found groups of genes that evolve at similar rates and often work together in the cell.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Science Advances</i></strong>. DOI: 10.1126/sciadv.abn0105.</div><button type="button" class="copy-doi" data-doi-copy="10.1126/sciadv.abn0105" aria-label="Copy DOI 10.1126/sciadv.abn0105" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="images/2022_Steenwyk_etal_Sci_Adv_featured_image.png">Featured Image</a> <a href="https://github.com/JLSteenwyk/budding_yeast_coevolution_network">GitHub</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1126/sciadv.abn0105" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1126/sciadv.abn0105" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -633,6 +668,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="ggpubfigs: colorblind friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures. PDF" data-format="PDF" href="publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf">ggpubfigs: colorblind friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>J.L. Steenwyk</strong>^ &amp; A. Rokas^ (2021).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 43</span></summary>
+            <p>We built ggpubfigs to help researchers create figures with consistent styling and colors that readers with color vision deficiencies can distinguish.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Microbiology Resource Announcements</i></strong>. DOI: 10.1128/MRA.00871-21.</div><button type="button" class="copy-doi" data-doi-copy="10.1128/MRA.00871-21" aria-label="Copy DOI 10.1128/MRA.00871-21" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://github.com/JLSteenwyk/ggpubfigs">GitHub</a> <a href="https://github.com/JLSteenwyk/ggpubfigs">Documentation</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1128/MRA.00871-21" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1128/MRA.00871-21" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -725,6 +764,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data. PDF" data-format="PDF" href="publication_pdfs/2021_Steenwyk_etal_Bioinformatics.pdf">PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>^, T.J. Buida III, A.L. LaBella, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2021).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 33</span></summary>
+            <p>PhyKIT helps researchers spot biases in their data and find genes that may work together by comparing how quickly they evolve.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Bioinformatics</i></strong>. DOI: 10.1093/bioinformatics/btab096.</div><button type="button" class="copy-doi" data-doi-copy="10.1093/bioinformatics/btab096" aria-label="Copy DOI 10.1093/bioinformatics/btab096" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://github.com/JLSteenwyk/PhyKIT">GitHub</a> <a href="https://jlsteenwyk.com/PhyKIT/">Documentation</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1093/bioinformatics/btab096" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1093/bioinformatics/btab096" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -735,6 +778,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="A genome-scale phylogeny of the kingdom Fungi. PDF" data-format="PDF" href="publication_pdfs/2021_Li_etal_Current_Biology.pdf">A genome-scale phylogeny of the kingdom Fungi.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list">Li, Y., <strong>J.L. Steenwyk</strong>, Y. Chang, Y. Wang, T.Y. James, J.E. Stajich, J.W. Spatafora, M. Groenewald, C. Dunn, C.T. Hittinger, X.-X. Shen^, A. Rokas^ (2021).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 32</span></summary>
+            <p>Across 1,644 fungal species, analyses of 290 genes consistently supported 85% of the relationships in our fungal family tree.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2021.01.074.</div><button type="button" class="copy-doi" data-doi-copy="10.1016/j.cub.2021.01.074" aria-label="Copy DOI 10.1016/j.cub.2021.01.074" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://www.cell.com/current-biology/issue?pii=S0960-9822(20)X0009-1#fullCover">Cover Article</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1016/j.cub.2021.01.074" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1016/j.cub.2021.01.074" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -745,6 +792,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="A portrait of budding yeasts: A symbol of the arts, sciences and a whole greater than the sum of its parts. PDF" data-format="PDF" href="publication_pdfs/2021_Steenwyk_Yeast.pdf">A portrait of budding yeasts: A symbol of the arts, sciences and a whole greater than the sum of its parts.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong> (2021).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 31</span></summary>
+            <p>My pop art portraits show the different shapes budding yeasts take and the different places a daughter cell can emerge.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>Yeast</i></strong>. DOI: 10.1002/yea.3518.</div><button type="button" class="copy-doi" data-doi-copy="10.1002/yea.3518" aria-label="Copy DOI 10.1002/yea.3518" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra"><a href="https://onlinelibrary.wiley.com/toc/10970061/2021/38/1">Cover Article</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1002/yea.3518" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1002/yea.3518" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -755,6 +806,10 @@
         <div class="citation">
           <h3 class="pub-title"><a aria-label="ClipKIT: a multiple sequence alignment-trimming software for accurate phylogenomic inference. PDF" data-format="PDF" href="publication_pdfs/2020_Steenwyk_etal_PLOS_Biology.pdf">ClipKIT: a multiple sequence alignment-trimming software for accurate phylogenomic inference.</a></h3>
           <div class="pub-authors"> <span class="pub-author-list"><strong>Steenwyk, J.L.</strong>^, T.J. Buida III, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2020).</span></div>
+          <details class="paper-summary">
+            <summary>In brief<span class="sr-only"> for paper 30</span></summary>
+            <p>In tests spanning nearly 140,000 sequence alignments, ClipKIT kept informative sites and helped researchers infer accurate evolutionary trees in less time.</p>
+          </details>
           <div class="pub-details"><div class="pub-status"><strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3001007.</div><button type="button" class="copy-doi" data-doi-copy="10.1371/journal.pbio.3001007" aria-label="Copy DOI 10.1371/journal.pbio.3001007" hidden><svg class="icon icon-copy" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></svg><span>Copy DOI</span></button></div>
           <div class="pub-extra">Run <a href="https://clipkit.genomelybio.com/">ClipKIT in the browser</a> and leave the computing up to <a href="https://www.genomelybio.com/">us</a>! <a href="https://github.com/JLSteenwyk/ClipKIT">GitHub</a> <a href="https://jlsteenwyk.com/ClipKIT/">Documentation</a></div>
           <div class="pub-badges" hidden><span data-citation-provider="dimensions" data-doi="10.1371/journal.pbio.3001007" data-hide-zero-citations="true" data-style="small_rectangle"></span><div data-badge-popover="right" data-badge-type="4" data-citation-provider="altmetric" data-doi="doi: 10.1371/journal.pbio.3001007" data-hide-less-than="20" data-hide-no-mentions="true"></div></div>
@@ -1107,6 +1162,7 @@
             </a>
           </div>
         </section>
+        <a class="art-index-link" href="science-art.html#covers">Explore Science &amp; Art</a>
         <section class="citation-key">
           <h2>Author notes</h2>
           <p>My name and those of my trainees appear in <b>bold</b>.</p>

@@ -13,14 +13,27 @@ The fonts are local copies of Newsreader and DM Sans with their licenses in asse
 ## Maintaining content
 
 - **Home.** Keep the four homepage software links and the detailed directory consistent. The interactive Iris chart under AI for science and its data sources are documented in [the design guide](DESIGN.md#iris-figure). The interactive figure under Genomics uses a vector drawing of the [published PhyKIT example](https://github.com/JLSteenwyk/PhyKIT/blob/958e31f/docs/data/Steenwyk_etal_mBio_2019_EOG091N44MS.tre) from [Steenwyk et al. (2019)](https://doi.org/10.1128/mBio.00925-19). The diagram preserves the branching pattern. The lengths are illustrative. The full-size view uses the SVG fragment identifiers to highlight groups.
-- **Publications.** Each article has a stable ID, year, type and PDF flag. Keep full author lists in the document, including the initially open details element for long lists. Update the DOI in the visible citation, copy button and citation badges together. The badge providers load only when a reader requests metrics. The search covers names, titles, journals and DOIs without writing the query to the address bar. Keep all five covers stacked in the sidebar with linked author and year captions. On narrow screens, the link by the filters jumps straight to them.
+- **Publications.** Each article has a stable ID, year, type and PDF flag. Keep full author lists in the document, including the initially open details element for long lists. Update the DOI in the visible citation, copy button and citation badges together. The badge providers load only when a reader requests metrics. Selected articles include an optional one-sentence summary in a native disclosure. Check new summaries against the paper. The search covers summaries, names, titles, journals and DOIs without writing the query to the address bar. Keep all five covers stacked in the sidebar with linked author and year captions. On narrow screens, the link by the filters jumps straight to them.
 - **News.** Each year heading immediately precedes its story group. Each news item has a year attribute, date, headline and source.
-- **Software.** Preserve anchor IDs on existing tools. Use the exact published path and capitalization for project links. Feature Iris, ClipKIT, PhyKIT and BioKIT in the same order as on the homepage. Aura is listed under Other tools.
-- **Tool logos.** The grid at the top of Software links to all 20 entries in page order. Keep pypubfigs immediately after ggpubfigs in both the grid and details. The two packages cite the same paper. List integRATE with the collaborations. Keep one link per tool. Give a wordmark the project name as alt text. Leave the alt text empty when the name is already written in the link. The small icons for gokit, selkit and treeml were drawn for this directory. See assets/images/portfolio/tools/NOTICES.txt for project credits and assets/images/portfolio/iris-LICENSE.txt for the Iris mark and figure.
+- **Software.** Preserve anchor IDs on existing tools. Use the exact published path and capitalization for project links. Feature Iris, ClipKIT, PhyKIT and BioKIT in the same order as on the homepage. The [example styles](assets/css/showcase.css) use native radio controls to compare views without a server. Aura is listed under Other tools.
+- **Tool logos.** The logo grid follows the four featured examples and links to all 20 entries in page order. Keep pypubfigs immediately after ggpubfigs in both the grid and details. The two packages cite the same paper. List integRATE with the collaborations. Keep one link per tool. Give a wordmark the project name as alt text. Leave the alt text empty when the name is already written in the link. The small icons for gokit, selkit and treeml were drawn for this directory. See assets/images/portfolio/tools/NOTICES.txt for project credits and assets/images/portfolio/iris-LICENSE.txt for the Iris mark and figure.
 - **CV.** The downloadable PDF and the web highlights have different update schedules. Change the displayed PDF date when the document changes.
 - **Resources and contact.** Recheck external destinations when updating the resource list. Keep download labels and file sizes current. Email addresses in the HTML retain the original bracket notation. The copy controls use the browser clipboard only when clicked.
-- **Writing and art.** The [Resources directory](resources.html#collections) links to the galleries, essays, reviews and newsletter. Keep the original artwork links and article IDs. Genomely uses a local list of six posts with direct links to the newsletter. Add new entries by hand. Music uses native disclosures for the seven SoundCloud players.
+- **Writing and art.** The [Science & Art page](science-art.html) links to the original images and five cover papers. The [Resources directory](resources.html#collections) links to the galleries, essays, reviews and newsletter. Keep the original artwork links and article IDs. Genomely uses a local list of six posts with direct links to the newsletter. Add new entries by hand. Music uses native disclosures for the seven SoundCloud players.
 - **Privacy.** Keep analytics out of the client portal, Capo and instant redirects. Portal previews can be checked with account scripts disabled.
+
+## Interaction analytics
+
+The public GA4 loader groups visits to the portfolio and 14 hosted projects. It uses the [standard content and method fields](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema). Keep the tool map in sync with the 20 directory IDs.
+
+| Event | Content ID | Method |
+| --- | --- | --- |
+| `tool_explore` | Tool name | `example`, `directory`, `project_link`, `github` or `details` |
+| `paper_pdf_click` | Public paper filename | `link` |
+| `paper_summary_open` | Public paper filename | `summary` |
+| `project_transition` | Previous group → destination group | `arrival` |
+
+A transition requires a same-origin referrer from another public content group. Direct visits and same-group navigation do not produce transition events. File clicks record intent to open the paper. Keep them separate from automatic downloads in enhanced measurement. Search fields and link query strings do not supply any interaction parameters.
 
 ## Checks
 
