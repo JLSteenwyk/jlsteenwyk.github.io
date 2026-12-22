@@ -23,7 +23,11 @@
 	const navigation = window.performance?.getEntriesByType?.('navigation')[0];
 	const page = new URL(navigation?.name || location.href);
 	page.hash = '';
-	page.pathname = page.pathname.replace(/\/index\.html$/, '/');
+	// GitHub Pages also serves /software.html at /software. Merge only
+	// proven aliases so distinct pages with a shared canonical stay separate.
+	const canonical = document.querySelector('link[rel="canonical"]')?.href;
+	if (canonical === page.origin + page.pathname + '.html') page.pathname += '.html';
+	page.pathname = page.pathname.replace(/\/index(?:\.html)?$/, '/');
 	for (const key of [...page.searchParams.keys()]) {
 		if (!/^utm_(source|medium|campaign|id|content|term)$/.test(key)) {
 			page.searchParams.delete(key);

@@ -59,7 +59,10 @@ test('publications preserve numbering, full author order, titles, status, bold n
       assert.equal(norm(card.querySelector('.pub-number').textContent + ' ' + card.querySelector('.pub-author-list').textContent), text(old.authors));
       assert.equal(norm(card.querySelector('.pub-title').textContent), text(old.title));
       assert.equal(norm(card.querySelector('.pub-status').textContent), text(old.status));
-      assert.deepEqual([...card.querySelectorAll('a')].map(a => a.getAttribute('href')), old.links);
+      const doi = text(old.status).match(/DOI:\s*(10\.\S+?)\.?$/)?.[1];
+      assert.deepEqual([...card.querySelectorAll('a.doi-link')].map(a => [a.textContent, a.href]),
+        doi ? [[doi, 'https://doi.org/' + doi]] : []);
+      assert.deepEqual([...card.querySelectorAll('a:not(.doi-link)')].map(a => a.getAttribute('href')), old.links);
       assert.deepEqual([...card.querySelectorAll('strong')].map(x => norm(x.textContent)), old.bold);
       assert.deepEqual([...card.querySelectorAll('[data-citation-provider]')].map(x => [x.getAttribute('data-citation-provider'), x.getAttribute('data-doi')]), old.badges);
       if (card.querySelector('.pub-status').textContent.includes('Submitted.')) assert.ok(card.querySelector('.pub-title > u'));

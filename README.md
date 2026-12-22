@@ -22,9 +22,17 @@ The fonts are local copies of Newsreader and DM Sans with their licenses in asse
 - **Writing and art.** The [Science & Art page](science-art.html) links to the original images and five cover papers. The [Resources directory](resources.html#collections) links to the galleries, essays, reviews and newsletter. Keep the original artwork links and article IDs. Genomely uses a local list of six posts with direct links to the newsletter. Add new entries by hand. Music uses native disclosures for the seven SoundCloud players.
 - **Privacy.** Keep analytics out of the client portal, Capo and instant redirects. Portal previews can be checked with account scripts disabled.
 
+## Search and sharing
+
+Keep page titles and descriptions in the HTML. After editing a page, run `npm run discovery` or `node scripts/discovery.cjs` from this directory. Commit the updated HTML and portfolio-sitemap.xml together. The script reads the visible tool descriptions, repositories, paper summaries, DOI links, gallery captions and canonical URLs. It updates social previews and structured data without adding a client-side dependency. The homepage Person record is edited by hand. Keep the profile and website references linked to its ID.
+
+The sitemap index at [sitemap.xml](sitemap.xml) points to the portfolio, the [additional project URLs](projects-sitemap.xml) and seven independently maintained project sitemaps. Update projects-sitemap.xml when clustkit, ggpubfigs, gh-skyline-python, gokit, orthohmm, selkit or treeml add documentation. When a project gains its own sitemap, reference it in the index and remove its entries from the shared file. Preserve case and trailing slashes. Exclude internal search results, duplicate pages, redirects, the portal, templates and mockups. Keep Capo separate from the portfolio.
+
+The 2021 Evo GoodReads highlights and archive currently contain the same nine reviews. If the archive gains its own content, restore its self-referencing canonical link before regenerating metadata. The noindex tags on the mockups and portal must remain readable by crawlers.
+
 ## Interaction analytics
 
-The public GA4 loader groups visits to the portfolio and 14 hosted projects. It uses the [standard content and method fields](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema). Keep the tool map in sync with the 20 directory IDs.
+The public GA4 loader groups visits to the portfolio and 14 hosted projects. It uses the [standard content and method fields](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema). Keep the tool map in sync with the 20 directory IDs. On GitHub Pages, a request such as /software is reported as /software.html when the page declares that exact canonical URL. Directory index pages are reported with a trailing slash. Campaign tags survive both adjustments.
 
 | Event | Content ID | Method |
 | --- | --- | --- |

@@ -18,6 +18,8 @@ function run(url, options = {}) {
   window.self = window;
   window.top = options.embedded ? {} : window;
   const document = {
+    querySelector: selector => selector === 'link[rel="canonical"]' && options.canonical
+      ? { href: options.canonical } : null,
     createElement: name => ({ name }),
     head: { appendChild: element => scripts.push(element) },
     addEventListener() {},
@@ -56,6 +58,27 @@ test('GA4 initializes once with a grouped, sanitized page view', () => {
   }
   assert.equal(run('https://jlsteenwyk.com/iris/index.html').commands[1][2].page_location,
     'https://jlsteenwyk.com/iris/');
+});
+
+test('extensionless aliases share a GA4 page path without losing campaign attribution', () => {
+  const root = 'https://jlsteenwyk.com';
+  for (const [request, canonical, expected] of [
+    ['/software', '/software.html', '/software.html'],
+    ['/publications.html', '/publications.html', '/publications.html'],
+    ['/index', '/', '/'],
+    ['/iris/cns', '/iris/cns.html', '/iris/cns.html'],
+    ['/iris/', '/iris/', '/iris/'],
+    ['/PhyKIT/about/', '/PhyKIT/about/index.html', '/PhyKIT/about/'],
+    ['/aura/docs/read/aura-assets.html', '/aura/skills/aura-assets/', '/aura/docs/read/aura-assets.html'],
+    ['/news', 'https://other.example/news.html', '/news']
+  ]) {
+    const { commands } = run(root + request + '?utm_source=chatgpt.com&q=hidden#fragment', {
+      canonical: new URL(canonical, root).href, referrer: 'https://chatgpt.com/'
+    });
+    assert.equal(commands.length, 2);
+    assert.equal(commands[1][2].page_location, root + expected + '?utm_source=chatgpt.com');
+    assert.equal(commands[1][2].page_referrer, 'https://chatgpt.com/');
+  }
 });
 
 test('campaign attribution survives catalog filters that rewrite the URL before the tag loads', () => {
