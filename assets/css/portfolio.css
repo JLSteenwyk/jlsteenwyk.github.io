@@ -483,6 +483,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .pub-author-details[open] .pub-author-list { display: block; padding-block: .5em .2em; }
 .pub-details { display: flex; gap: .2rem .8rem; flex-wrap: wrap; align-items: baseline; }
 .pub-status { font-size: .93rem; color: var(--muted); }
+.pub-status .doi-link { color: inherit; overflow-wrap: anywhere; text-decoration-color: var(--line); }
+.pub-status .doi-link:hover, .pub-status .doi-link:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
 .pub-status strong { color: var(--body); font-weight: 580; }
 [data-kind="submitted"] .pub-status strong { color: var(--rust); }
 .copy-doi, .copy-email { display: inline-flex; gap: .35em; align-items: center; min-height: 1.75rem; }

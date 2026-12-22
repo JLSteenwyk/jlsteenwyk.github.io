@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build:css": "node scripts/build-css.cjs",
+    "discovery": "node scripts/discovery.cjs",
     "test": "node --test tests/*.test.cjs"
   },
   "devDependencies": {
