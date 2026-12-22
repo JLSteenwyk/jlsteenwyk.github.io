@@ -12,6 +12,9 @@ const id = 'G-5H7WP3X0XX';
 function run(url, options = {}) {
   const scripts = [];
   const window = { 'ga-disable-G-5H7WP3X0XX': options.disabled };
+  if (options.landing) window.performance = {
+    getEntriesByType: type => type === 'navigation' ? [{ name: options.landing }] : []
+  };
   window.self = window;
   window.top = options.embedded ? {} : window;
   const document = {
@@ -47,6 +50,14 @@ test('GA4 initializes once with a grouped, sanitized page view', () => {
   }
   assert.equal(run('https://jlsteenwyk.com/iris/index.html').commands[1][2].page_location,
     'https://jlsteenwyk.com/iris/');
+});
+
+test('campaign attribution survives catalog filters that rewrite the URL before the tag loads', () => {
+  const base = 'https://jlsteenwyk.com/aura/skills/';
+  const { commands } = run(base + '?q=logo', {
+    landing: base + '?utm_source=paper&q=original&utm_medium=print#brief'
+  });
+  assert.equal(commands[1][2].page_location, base + '?utm_source=paper&utm_medium=print');
 });
 
 test('local, private, embedded and opted-out views do not contact Analytics', () => {
