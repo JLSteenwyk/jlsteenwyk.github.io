@@ -18,8 +18,10 @@
 		['treeml', 'treeml']
 	]);
 
-	// Keep paths and campaign attribution. Omit searches, filters and fragments.
-	const page = new URL(location.href);
+	// A filter may have rewritten the address before this async script ran.
+	// Read the landing URL, then omit searches, filters and fragments.
+	const navigation = window.performance?.getEntriesByType?.('navigation')[0];
+	const page = new URL(navigation?.name || location.href);
 	page.hash = '';
 	page.pathname = page.pathname.replace(/\/index\.html$/, '/');
 	for (const key of [...page.searchParams.keys()]) {
