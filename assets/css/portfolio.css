@@ -138,7 +138,7 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .footer-row a { text-decoration: none; color: var(--body); line-height: 2; }
 .footer-row a:hover { text-decoration: underline; color: var(--accent); }
 
-/* A short introduction, one worked example and two parallel indexes. */
+/* The cover artwork uses its original two-by-two layout on small screens. */
 .page-index { --width: 1140px; }
 .hero { padding-block: clamp(2.1rem, 1.55rem + 2.1vw, 3.7rem) clamp(1.7rem, 1.3rem + 1.55vw, 2.85rem); }
 .hero h1 {
@@ -146,17 +146,40 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
   font-weight: 455; line-height: 1.04; letter-spacing: -.038em; word-spacing: .025em;
   margin-left: -.035em;
 }
-.intro { margin-top: .85rem; font-size: clamp(1.05rem, .87rem + .48vw, 1.28rem); line-height: 1.5; letter-spacing: -.014em; }
+.intro { margin-top: .85rem; font-size: clamp(1.05rem, .87rem + .48vw, 1.28rem); line-height: 1.5; letter-spacing: -.014em; text-wrap: balance; }
 
-.iris-figure {
-  display: grid; align-items: center;
-  grid-template-columns: 27% minmax(0, 1fr) 29%; gap: 2.5%;
-  padding-block: clamp(1.65rem, 2.35vw, 2.3rem);
-  border-block: 1px solid var(--ink);
+.yeast-panels { display: block; cursor: zoom-in; }
+.yeast-panels img { display: block; width: 100%; }
+.yeast-panels span { display: none; }
+.yeast-panels span:first-child { display: block; }
+.cover-art figcaption {
+  display: flex; gap: .15rem 1rem; flex-wrap: wrap;
+  align-items: baseline; margin-top: .85rem; color: var(--muted); font-size: .91rem;
 }
-.iris-flower { display: block; cursor: zoom-in; }
+.cover-art cite { font: 500 1.22rem/1.25 var(--serif); letter-spacing: -.018em; color: var(--ink); }
+.cover-art figcaption a { margin-left: auto; white-space: nowrap; }
+@media (min-width: 681px) {
+  /* Each frame shows one quadrant of the same local image, in reading order. */
+  .yeast-panels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .yeast-panels span { display: block; overflow: hidden; aspect-ratio: 10 / 9; }
+  .yeast-panels img { max-width: none; width: 200%; }
+  .yeast-panels span:nth-child(even) img { margin-left: -100%; }
+  .yeast-panels span:nth-child(n+3) img { margin-top: -90%; }
+}
+@media (max-width: 680px) {
+  .cover-art figcaption { font-size: .84rem; }
+  .cover-art cite { flex-basis: 100%; font-size: 1.1rem; }
+}
+
+/* The worked example lives inside the AI research disclosure. */
+.iris-figure {
+  display: grid; align-items: center; gap: 1rem 4%;
+  grid-template-columns: 34% minmax(0, 1fr);
+  padding-bottom: 1.8rem;
+}
+.iris-flower { display: block; cursor: zoom-in; max-width: 21rem; justify-self: center; }
 .iris-flower img { width: 100%; mix-blend-mode: multiply; }
-.iris-graph { color: var(--ink); min-width: 0; font-variant-numeric: tabular-nums; }
+.iris-graph { max-width: 31rem; color: var(--ink); min-width: 0; font-variant-numeric: tabular-nums; }
 .iris-graph svg { display: block; width: 100%; overflow: visible; font: 500 .86rem var(--sans); }
 .iris-marks { color: #174e4c; }
 .iris-key {
@@ -173,8 +196,8 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .iris-graph .multiple, .iris-control { display: none; }
 @supports selector(figure:has(input:checked)) {
   .iris-control {
-    display: var(--control-flow, flex); gap: .55rem; align-items: center; cursor: pointer; width: fit-content;
-    min-height: 2.75rem; margin-top: .65rem; font-weight: 630; font-size: 1rem;
+    display: var(--control-flow, inline-flex); gap: .55rem; align-items: center; cursor: pointer; width: fit-content;
+    min-height: 2.75rem; margin: .3rem 1.5rem 0 0; font-weight: 630; font-size: 1rem;
   }
   .iris-control:hover { color: var(--accent); }
   .iris-control input { width: 1.13rem; height: 1.13rem; margin: 0; cursor: pointer; }
@@ -184,16 +207,20 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
   .iris-figure:has(input:checked) .multiple { display: inline; }
   .iris-key .single::before { background: #697d80; width: .43rem; height: .43rem; }
 }
-.iris-figure figcaption { padding-left: .7rem; }
-.iris-figure h2 { font-size: clamp(2.05rem, 1rem + 1.9vw, 2.65rem); line-height: 1.055; letter-spacing: -.035em; }
-.iris-figure p { font-size: 1.03rem; margin-top: .65rem; max-width: 54ch; line-height: 1.48; }
+.iris-figure figcaption { grid-column: 1/-1; grid-row: 1; }
+.iris-figure h3 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2rem); line-height: 1.15; }
+.iris-figure p { font-size: 1rem; margin-top: .65rem; line-height: 1.48; }
 .iris-link { display: inline-block; padding-block: .32rem; font-size: .96rem; }
-.iris-source { color: var(--muted); }
+.iris-source { color: var(--muted); display: inline-block; margin-left: 1.25rem; }
+.iris-source[open] { display: block; margin: 0; }
 .iris-source summary { list-style: revert; font-size: .88rem; padding-block: .32rem; width: fit-content; }
 .iris-source summary::-webkit-details-marker { display: inline; }
 .iris-source summary:hover { color: var(--accent); }
 .iris-source p { margin-top: .3rem; font-size: .89rem; }
-.highlights { display: grid; grid-template-columns: 43% 1fr; gap: 8%; margin-top: clamp(2rem, 3.3vw, 3rem); }
+.highlights {
+  display: grid; grid-template-columns: 43% 1fr; gap: 8%; margin-top: 2rem;
+  border-top: 1px solid var(--line); padding-top: 2.1rem;
+}
 .highlights .section-line { border-bottom: 1px solid var(--line); padding-bottom: .85rem; gap: .5rem; }
 .highlights .section-line a { font-size: .96rem; }
 .highlights h2, .bio h2 { font-size: clamp(1.95rem, 1.56rem + .88vw, 2.35rem); }
@@ -214,13 +241,14 @@ details[open] > summary .icon-plus { transform: rotate(45deg); }
 .bio nav { margin-top: 1.6rem; display: flex; gap: .65rem 1.35rem; flex-wrap: wrap; }
 .topic { border-block-start: 1px solid var(--line); }
 .topic:last-of-type { border-bottom: 1px solid var(--line); }
-.topic summary {
+.topic > summary {
   display: flex; align-items: center; gap: 1.15rem; padding: 1.4rem 0;
   font: 465 clamp(1.55rem, 2.2vw, 2.125rem)/1.25 var(--serif); color: var(--ink); letter-spacing: -.035em;
 }
 .topic .icon-plus { margin-left: auto; width: 1.4rem; height: 1.4rem; color: var(--accent); }
-.topic summary:hover { color: var(--accent); }
+.topic > summary:hover { color: var(--accent); }
 .topic-inner { display: grid; grid-template-columns: 1fr 36%; gap: 1.75rem; padding: 0 0 2rem; }
+.topic-inner.ai-overview { display: block; }
 .topic-inner p { font-size: 1rem; }
 .topic-inner p.minor { margin-block: 1.25rem .55rem; }
 .topic-inner figure a { display: block; color: var(--muted); text-decoration: none; }
@@ -272,21 +300,12 @@ body:has(dialog[open]) { overflow: hidden; }
 .legend [aria-pressed="true"] { background: var(--wash); border-color: var(--accent); color: var(--ink); font-weight: 650; }
 
 @media (max-width: 1050px) {
-  .iris-figure { grid-template-columns: 36% 1fr; gap: 1rem 5%; }
-  .iris-flower { max-width: 21rem; justify-self: center; }
-  .iris-graph { max-width: 31rem; }
-  .iris-figure figcaption { grid-column: 1/-1; grid-row: 1; padding: 0; }
-  .iris-figure p { max-width: 68ch; }
-  .iris-control { --control-flow: inline-flex; margin: .3rem 1.75rem 0 0; }
-  .iris-source { display: inline-block; margin-left: 1.6rem; }
-  .iris-source[open] { display: block; margin: 0; }
   .highlights { gap: 5%; }
 }
 @media (max-width: 800px) {
   .highlights { grid-template-columns: 1fr; gap: 2.6rem; }
   .featured-tool { min-height: 3.75rem; }
   .iris-graph svg { font-size: .95rem; }
-  .iris-figure { column-gap: 2.5%; grid-template-columns: 34% 1fr; }
   .iris-key { font-size: .83rem; gap: .45rem .8rem; }
   .iris-source { display: block; margin: 0; }
 }
@@ -295,11 +314,9 @@ body:has(dialog[open]) { overflow: hidden; }
   .hero h1 { font-size: clamp(2.28rem, .58rem + 9.3vw, 3.55rem); }
   .hero h1 span { display: block; }
   .intro { max-width: 40ch; text-wrap: pretty; margin-top: .6rem; font-size: 1rem; }
-  .iris-figure { display: flex; flex-direction: column; align-items: stretch; gap: .85rem; padding-block: 1.5rem; }
+  .iris-figure { display: flex; flex-direction: column; align-items: stretch; gap: .85rem; padding-bottom: 1.5rem; }
   .iris-figure figcaption { order: -1; }
   .iris-flower { display: none; }
-  .iris-figure h2 { font-size: clamp(1.9rem, 1.55rem + 1.75vw, 2.25rem); max-width: 23ch; }
-  .iris-figure p { font-size: 1rem; }
   .iris-control { --control-flow: flex; margin: .3rem 0 0; }
   .iris-link, .iris-source { display: inline-block; font-size: .92rem; }
   .iris-source { margin-left: 1rem; }
@@ -360,7 +377,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .figure-count small { font-size: .74rem; }
   .legend button { min-height: 2.75rem; }
   .section-line > .inline-link { font-size: .89rem; }
-  .topic summary { gap: .85rem; padding-block: 1.2rem; }
+  .topic > summary { gap: .85rem; padding-block: 1.2rem; }
   .topic-inner { grid-template-columns: 1fr; }
   .topic-inner figure { width: min(100%, 19rem); }
   .footer-row { font-size: .87rem; }
@@ -771,7 +788,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .iris-figure { break-inside: avoid; }
   .iris-control, .tool-index, .directory .section-line a, .masthead, #footer, .skip, .page-head .button, .cv-download, .jump, .cv-nav, .filters, .return-search,
   .pub-author-details summary, .pub-badges, #sidebar, .copy-doi, .copy-email, .tree-link, .result-line button,
-  .software-card-badges, .software-project-details .icon, .topic summary .icon, .actions { display: none !important; }
+  .software-card-badges, .software-project-details .icon, .topic > summary .icon, .actions { display: none !important; }
   .cv-layout, .library { display: block; }
   .page-head { display: block; padding: 0 0 14pt; }
   .page-head::before { content: 'Jacob L. Steenwyk'; color: var(--muted); font-size: 11pt; display: block; margin-bottom: 8pt; }

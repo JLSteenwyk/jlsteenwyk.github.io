@@ -69,174 +69,17 @@
     <p class="intro">I study how species evolve, test AI on scientific questions, and build open-source software.</p>
   </header>
 
-  <figure class="iris-figure wrap" aria-labelledby="iris-question">
-    <a class="iris-flower" href="assets/images/portfolio/iris-flower.svg" aria-label="Enlarge the iris illustration">
-      <img src="assets/images/portfolio/iris-flower.svg" width="317" height="329" alt="A botanical sketch labels the upright petal and the spreading sepal of an iris."/>
+  <figure class="wrap cover-art">
+    <a class="yeast-panels" href="arts_images/Portrait_of_yeast.jpg" aria-label="View A portrait of budding yeasts at full size">
+      <span><img src="assets/images/optimized/Portrait_of_yeast-55750e80-1280.webp" width="1280" height="1152" fetchpriority="high" alt="Four pop art portraits of budding yeast cells on pink, teal, green and blue backgrounds."/></span>
+      <span><img src="assets/images/optimized/Portrait_of_yeast-55750e80-1280.webp" width="1280" height="1152" alt=""/></span>
+      <span><img src="assets/images/optimized/Portrait_of_yeast-55750e80-1280.webp" width="1280" height="1152" alt=""/></span>
+      <span><img src="assets/images/optimized/Portrait_of_yeast-55750e80-1280.webp" width="1280" height="1152" alt=""/></span>
     </a>
-    <div class="iris-graph" id="iris-graph">
-      <svg viewBox="0 0 424 289" role="img" aria-labelledby="iris-title iris-desc">
-        <title id="iris-title">Petal and sepal lengths of 150 irises</title>
-        <desc id="iris-desc">Each point gives petal length horizontally and sepal length vertically, in centimeters. Of the 123 positions, 99 contain one flower, 21 contain two and 3 contain three.</desc>
-        <defs>
-          <circle id="iris-single" r="2.35" fill="currentColor"/>
-          <circle id="iris-pair" r="1.94" fill="var(--paper)" stroke="#90301e" stroke-width="1.15"/>
-          <rect id="iris-triple" x="-2.5" y="-2.5" width="5" height="5" fill="#322978"/>
-        </defs>
-        <path stroke="#ced7cf" d="M49 17H410 M49 73H410 M49 129H410 M49 185H410 M49 241H410"/>
-        <g fill="currentColor" text-anchor="middle">
-          <text x="35" y="22">8</text><text x="35" y="78">7</text><text x="35" y="134">6</text>
-          <text x="35" y="190">5</text><text x="35" y="246">4</text>
-          <text x="59" y="262">1</text><text x="116" y="262">2</text><text x="173" y="262">3</text>
-          <text x="230" y="262">4</text><text x="287" y="262">5</text><text x="344" y="262">6</text><text x="401" y="262">7</text>
-          <text x="230" y="284">Petal length (cm)</text>
-          <text transform="translate(13 129) rotate(-90)">Sepal length (cm)</text>
-        </g>
-        <!-- iris.csv, in cm. x = 59 + 57(petal - 1), y = 241 - 56(sepal - 4). -->
-        <g class="iris-marks">
-            <!-- 1 flower per position -->
-            <use href="#iris-single" x="59.0" y="207.4"/>
-            <use href="#iris-single" x="64.7" y="224.2"/>
-            <use href="#iris-single" x="70.4" y="185.0"/>
-            <use href="#iris-single" x="70.4" y="140.2"/>
-            <use href="#iris-single" x="76.1" y="213.0"/>
-            <use href="#iris-single" x="76.1" y="201.8"/>
-            <use href="#iris-single" x="76.1" y="185.0"/>
-            <use href="#iris-single" x="76.1" y="162.6"/>
-            <use href="#iris-single" x="76.1" y="157.0"/>
-            <use href="#iris-single" x="81.8" y="218.6"/>
-            <use href="#iris-single" x="81.8" y="173.8"/>
-            <use href="#iris-single" x="81.8" y="157.0"/>
-            <use href="#iris-single" x="87.5" y="207.4"/>
-            <use href="#iris-single" x="87.5" y="185.0"/>
-            <use href="#iris-single" x="87.5" y="168.2"/>
-            <use href="#iris-single" x="87.5" y="145.8"/>
-            <use href="#iris-single" x="93.2" y="201.8"/>
-            <use href="#iris-single" x="93.2" y="179.4"/>
-            <use href="#iris-single" x="98.9" y="179.4"/>
-            <use href="#iris-single" x="98.9" y="145.8"/>
-            <use href="#iris-single" x="110.3" y="196.2"/>
-            <use href="#iris-single" x="110.3" y="179.4"/>
-            <use href="#iris-single" x="173.0" y="179.4"/>
-            <use href="#iris-single" x="190.1" y="190.6"/>
-            <use href="#iris-single" x="190.1" y="185.0"/>
-            <use href="#iris-single" x="201.5" y="185.0"/>
-            <use href="#iris-single" x="201.5" y="145.8"/>
-            <use href="#iris-single" x="207.2" y="151.4"/>
-            <use href="#iris-single" x="212.9" y="157.0"/>
-            <use href="#iris-single" x="218.6" y="157.0"/>
-            <use href="#iris-single" x="224.3" y="173.8"/>
-            <use href="#iris-single" x="224.3" y="151.4"/>
-            <use href="#iris-single" x="224.3" y="140.2"/>
-            <use href="#iris-single" x="230.0" y="140.2"/>
-            <use href="#iris-single" x="230.0" y="129.0"/>
-            <use href="#iris-single" x="230.0" y="123.4"/>
-            <use href="#iris-single" x="235.7" y="151.4"/>
-            <use href="#iris-single" x="235.7" y="145.8"/>
-            <use href="#iris-single" x="235.7" y="140.2"/>
-            <use href="#iris-single" x="241.4" y="151.4"/>
-            <use href="#iris-single" x="241.4" y="134.6"/>
-            <use href="#iris-single" x="247.1" y="117.8"/>
-            <use href="#iris-single" x="247.1" y="106.6"/>
-            <use href="#iris-single" x="252.8" y="157.0"/>
-            <use href="#iris-single" x="252.8" y="112.2"/>
-            <use href="#iris-single" x="252.8" y="95.4"/>
-            <use href="#iris-single" x="252.8" y="89.8"/>
-            <use href="#iris-single" x="258.5" y="190.6"/>
-            <use href="#iris-single" x="258.5" y="162.6"/>
-            <use href="#iris-single" x="258.5" y="151.4"/>
-            <use href="#iris-single" x="258.5" y="145.8"/>
-            <use href="#iris-single" x="258.5" y="117.8"/>
-            <use href="#iris-single" x="258.5" y="106.6"/>
-            <use href="#iris-single" x="264.2" y="123.4"/>
-            <use href="#iris-single" x="264.2" y="101.0"/>
-            <use href="#iris-single" x="264.2" y="95.4"/>
-            <use href="#iris-single" x="269.9" y="112.2"/>
-            <use href="#iris-single" x="269.9" y="89.8"/>
-            <use href="#iris-single" x="269.9" y="73.0"/>
-            <use href="#iris-single" x="275.6" y="134.6"/>
-            <use href="#iris-single" x="275.6" y="129.0"/>
-            <use href="#iris-single" x="275.6" y="117.8"/>
-            <use href="#iris-single" x="275.6" y="84.2"/>
-            <use href="#iris-single" x="281.3" y="151.4"/>
-            <use href="#iris-single" x="281.3" y="123.4"/>
-            <use href="#iris-single" x="281.3" y="78.6"/>
-            <use href="#iris-single" x="287.0" y="145.8"/>
-            <use href="#iris-single" x="287.0" y="129.0"/>
-            <use href="#iris-single" x="287.0" y="112.2"/>
-            <use href="#iris-single" x="287.0" y="89.8"/>
-            <use href="#iris-single" x="292.7" y="134.6"/>
-            <use href="#iris-single" x="292.7" y="129.0"/>
-            <use href="#iris-single" x="292.7" y="112.2"/>
-            <use href="#iris-single" x="292.7" y="101.0"/>
-            <use href="#iris-single" x="292.7" y="78.6"/>
-            <use href="#iris-single" x="298.4" y="101.0"/>
-            <use href="#iris-single" x="298.4" y="89.8"/>
-            <use href="#iris-single" x="309.8" y="117.8"/>
-            <use href="#iris-single" x="309.8" y="78.6"/>
-            <use href="#iris-single" x="315.5" y="106.6"/>
-            <use href="#iris-single" x="315.5" y="101.0"/>
-            <use href="#iris-single" x="315.5" y="84.2"/>
-            <use href="#iris-single" x="321.2" y="123.4"/>
-            <use href="#iris-single" x="321.2" y="89.8"/>
-            <use href="#iris-single" x="326.9" y="78.6"/>
-            <use href="#iris-single" x="332.6" y="101.0"/>
-            <use href="#iris-single" x="332.6" y="89.8"/>
-            <use href="#iris-single" x="332.6" y="61.8"/>
-            <use href="#iris-single" x="338.3" y="84.2"/>
-            <use href="#iris-single" x="338.3" y="67.4"/>
-            <use href="#iris-single" x="344.0" y="112.2"/>
-            <use href="#iris-single" x="344.0" y="61.8"/>
-            <use href="#iris-single" x="349.7" y="61.8"/>
-            <use href="#iris-single" x="349.7" y="50.6"/>
-            <use href="#iris-single" x="349.7" y="33.8"/>
-            <use href="#iris-single" x="361.1" y="56.2"/>
-            <use href="#iris-single" x="366.8" y="22.6"/>
-            <use href="#iris-single" x="378.2" y="39.4"/>
-            <use href="#iris-single" x="395.3" y="33.8"/>
-            <!-- 2 flowers per position -->
-            <g transform="translate(76.1 218.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(81.8 207.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(81.8 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(81.8 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(81.8 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(81.8 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(87.5 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(87.5 173.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(87.5 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(93.2 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(98.9 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(230.0 157.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(241.4 145.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(258.5 129.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(269.9 123.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(281.3 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(304.1 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(321.2 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(321.2 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(326.9 89.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <g transform="translate(383.9 33.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
-            <!-- 3 flowers per position -->
-            <g transform="translate(87.5 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
-            <g transform="translate(93.2 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
-            <g transform="translate(292.7 140.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
-        </g>
-      </svg>
-      <div class="iris-key" aria-hidden="true">
-        <span class="ordinary">123 distinct pairs of lengths</span>
-        <span class="multiple single">99 singles</span>
-        <span class="multiple pair">21 pairs</span>
-        <span class="multiple triple">3 triples</span>
-      </div>
-    </div>
     <figcaption>
-      <h2 id="iris-question">Why do 150 flowers make only 123 dots?</h2>
-      <p>Some irises have identical petal and sepal lengths, so their dots overlap.</p>
-      <label class="iris-control"><input type="checkbox" name="overlaps" aria-controls="iris-graph" aria-describedby="iris-desc"/> Show overlaps</label>
-      <a class="iris-link" href="https://jlsteenwyk.com/iris/joint.html">Explore the data in Iris</a>
-      <details class="iris-source">
-        <summary>Data and credits</summary>
-        <p>R. Fisher (1936), <a href="https://doi.org/10.24432/C56C76">Iris</a>, UCI Machine Learning Repository (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). I grouped the <a href="assets/images/portfolio/iris.csv" download>150 records (CSV)</a> by petal and sepal length. Illustration and reformatted data from <a href="https://github.com/JLSteenwyk/iris">Iris</a> v2.1.0.</p>
-      </details>
+      <cite>A portrait of budding yeasts</cite>
+      <span><i>Yeast</i>, 2021</span>
+      <a href="publication_pdfs/2021_Steenwyk_Yeast.pdf">Cover article (PDF)</a>
     </figcaption>
   </figure>
 
@@ -314,19 +157,184 @@
       </details>
       <details class="topic" id="ai">
         <summary>AI for science <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
-        <div class="topic-inner">
-          <div>
-            <p>I study how well AI answers biology questions and how language models represent uncertainty.</p>
-            <p class="minor">Preprints</p>
-            <div class="topic-papers">
-              <a href="https://arxiv.org/abs/2604.09554">LABBench2 <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
-              <a href="https://www.preprints.org/manuscript/202608.2226">Uncertainty in language models <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+        <div class="topic-inner ai-overview">
+          <p>I study how well AI answers biology questions and how language models represent uncertainty. I also built <a href="https://jlsteenwyk.com/iris/">Iris</a> to help researchers make scientific figures.</p>
+          <p class="minor">Preprints</p>
+          <div class="topic-papers">
+            <a href="https://arxiv.org/abs/2604.09554">LABBench2 <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+            <a href="https://www.preprints.org/manuscript/202608.2226">Uncertainty in language models <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+          </div>
+        </div>
+        <figure class="iris-figure" aria-labelledby="iris-question">
+          <a class="iris-flower" href="assets/images/portfolio/iris-flower.svg" aria-label="Enlarge the iris illustration">
+            <img loading="lazy" src="assets/images/portfolio/iris-flower.svg" width="317" height="329" alt="A botanical sketch labels the upright petal and the spreading sepal of an iris."/>
+          </a>
+          <div class="iris-graph" id="iris-graph">
+            <svg viewBox="0 0 424 289" role="img" aria-labelledby="iris-title iris-desc">
+              <title id="iris-title">Petal and sepal lengths of 150 irises</title>
+              <desc id="iris-desc">Each point gives petal length horizontally and sepal length vertically, in centimeters. Of the 123 positions, 99 contain one flower, 21 contain two and 3 contain three.</desc>
+              <defs>
+                <circle id="iris-single" r="2.35" fill="currentColor"/>
+                <circle id="iris-pair" r="1.94" fill="var(--paper)" stroke="#90301e" stroke-width="1.15"/>
+                <rect id="iris-triple" x="-2.5" y="-2.5" width="5" height="5" fill="#322978"/>
+              </defs>
+              <path stroke="#ced7cf" d="M49 17H410 M49 73H410 M49 129H410 M49 185H410 M49 241H410"/>
+              <g fill="currentColor" text-anchor="middle">
+                <text x="35" y="22">8</text><text x="35" y="78">7</text><text x="35" y="134">6</text>
+                <text x="35" y="190">5</text><text x="35" y="246">4</text>
+                <text x="59" y="262">1</text><text x="116" y="262">2</text><text x="173" y="262">3</text>
+                <text x="230" y="262">4</text><text x="287" y="262">5</text><text x="344" y="262">6</text><text x="401" y="262">7</text>
+                <text x="230" y="284">Petal length (cm)</text>
+                <text transform="translate(13 129) rotate(-90)">Sepal length (cm)</text>
+              </g>
+              <!-- iris.csv, in cm. x = 59 + 57(petal - 1), y = 241 - 56(sepal - 4). -->
+              <g class="iris-marks">
+                  <!-- 1 flower per position -->
+                  <use href="#iris-single" x="59.0" y="207.4"/>
+                  <use href="#iris-single" x="64.7" y="224.2"/>
+                  <use href="#iris-single" x="70.4" y="185.0"/>
+                  <use href="#iris-single" x="70.4" y="140.2"/>
+                  <use href="#iris-single" x="76.1" y="213.0"/>
+                  <use href="#iris-single" x="76.1" y="201.8"/>
+                  <use href="#iris-single" x="76.1" y="185.0"/>
+                  <use href="#iris-single" x="76.1" y="162.6"/>
+                  <use href="#iris-single" x="76.1" y="157.0"/>
+                  <use href="#iris-single" x="81.8" y="218.6"/>
+                  <use href="#iris-single" x="81.8" y="173.8"/>
+                  <use href="#iris-single" x="81.8" y="157.0"/>
+                  <use href="#iris-single" x="87.5" y="207.4"/>
+                  <use href="#iris-single" x="87.5" y="185.0"/>
+                  <use href="#iris-single" x="87.5" y="168.2"/>
+                  <use href="#iris-single" x="87.5" y="145.8"/>
+                  <use href="#iris-single" x="93.2" y="201.8"/>
+                  <use href="#iris-single" x="93.2" y="179.4"/>
+                  <use href="#iris-single" x="98.9" y="179.4"/>
+                  <use href="#iris-single" x="98.9" y="145.8"/>
+                  <use href="#iris-single" x="110.3" y="196.2"/>
+                  <use href="#iris-single" x="110.3" y="179.4"/>
+                  <use href="#iris-single" x="173.0" y="179.4"/>
+                  <use href="#iris-single" x="190.1" y="190.6"/>
+                  <use href="#iris-single" x="190.1" y="185.0"/>
+                  <use href="#iris-single" x="201.5" y="185.0"/>
+                  <use href="#iris-single" x="201.5" y="145.8"/>
+                  <use href="#iris-single" x="207.2" y="151.4"/>
+                  <use href="#iris-single" x="212.9" y="157.0"/>
+                  <use href="#iris-single" x="218.6" y="157.0"/>
+                  <use href="#iris-single" x="224.3" y="173.8"/>
+                  <use href="#iris-single" x="224.3" y="151.4"/>
+                  <use href="#iris-single" x="224.3" y="140.2"/>
+                  <use href="#iris-single" x="230.0" y="140.2"/>
+                  <use href="#iris-single" x="230.0" y="129.0"/>
+                  <use href="#iris-single" x="230.0" y="123.4"/>
+                  <use href="#iris-single" x="235.7" y="151.4"/>
+                  <use href="#iris-single" x="235.7" y="145.8"/>
+                  <use href="#iris-single" x="235.7" y="140.2"/>
+                  <use href="#iris-single" x="241.4" y="151.4"/>
+                  <use href="#iris-single" x="241.4" y="134.6"/>
+                  <use href="#iris-single" x="247.1" y="117.8"/>
+                  <use href="#iris-single" x="247.1" y="106.6"/>
+                  <use href="#iris-single" x="252.8" y="157.0"/>
+                  <use href="#iris-single" x="252.8" y="112.2"/>
+                  <use href="#iris-single" x="252.8" y="95.4"/>
+                  <use href="#iris-single" x="252.8" y="89.8"/>
+                  <use href="#iris-single" x="258.5" y="190.6"/>
+                  <use href="#iris-single" x="258.5" y="162.6"/>
+                  <use href="#iris-single" x="258.5" y="151.4"/>
+                  <use href="#iris-single" x="258.5" y="145.8"/>
+                  <use href="#iris-single" x="258.5" y="117.8"/>
+                  <use href="#iris-single" x="258.5" y="106.6"/>
+                  <use href="#iris-single" x="264.2" y="123.4"/>
+                  <use href="#iris-single" x="264.2" y="101.0"/>
+                  <use href="#iris-single" x="264.2" y="95.4"/>
+                  <use href="#iris-single" x="269.9" y="112.2"/>
+                  <use href="#iris-single" x="269.9" y="89.8"/>
+                  <use href="#iris-single" x="269.9" y="73.0"/>
+                  <use href="#iris-single" x="275.6" y="134.6"/>
+                  <use href="#iris-single" x="275.6" y="129.0"/>
+                  <use href="#iris-single" x="275.6" y="117.8"/>
+                  <use href="#iris-single" x="275.6" y="84.2"/>
+                  <use href="#iris-single" x="281.3" y="151.4"/>
+                  <use href="#iris-single" x="281.3" y="123.4"/>
+                  <use href="#iris-single" x="281.3" y="78.6"/>
+                  <use href="#iris-single" x="287.0" y="145.8"/>
+                  <use href="#iris-single" x="287.0" y="129.0"/>
+                  <use href="#iris-single" x="287.0" y="112.2"/>
+                  <use href="#iris-single" x="287.0" y="89.8"/>
+                  <use href="#iris-single" x="292.7" y="134.6"/>
+                  <use href="#iris-single" x="292.7" y="129.0"/>
+                  <use href="#iris-single" x="292.7" y="112.2"/>
+                  <use href="#iris-single" x="292.7" y="101.0"/>
+                  <use href="#iris-single" x="292.7" y="78.6"/>
+                  <use href="#iris-single" x="298.4" y="101.0"/>
+                  <use href="#iris-single" x="298.4" y="89.8"/>
+                  <use href="#iris-single" x="309.8" y="117.8"/>
+                  <use href="#iris-single" x="309.8" y="78.6"/>
+                  <use href="#iris-single" x="315.5" y="106.6"/>
+                  <use href="#iris-single" x="315.5" y="101.0"/>
+                  <use href="#iris-single" x="315.5" y="84.2"/>
+                  <use href="#iris-single" x="321.2" y="123.4"/>
+                  <use href="#iris-single" x="321.2" y="89.8"/>
+                  <use href="#iris-single" x="326.9" y="78.6"/>
+                  <use href="#iris-single" x="332.6" y="101.0"/>
+                  <use href="#iris-single" x="332.6" y="89.8"/>
+                  <use href="#iris-single" x="332.6" y="61.8"/>
+                  <use href="#iris-single" x="338.3" y="84.2"/>
+                  <use href="#iris-single" x="338.3" y="67.4"/>
+                  <use href="#iris-single" x="344.0" y="112.2"/>
+                  <use href="#iris-single" x="344.0" y="61.8"/>
+                  <use href="#iris-single" x="349.7" y="61.8"/>
+                  <use href="#iris-single" x="349.7" y="50.6"/>
+                  <use href="#iris-single" x="349.7" y="33.8"/>
+                  <use href="#iris-single" x="361.1" y="56.2"/>
+                  <use href="#iris-single" x="366.8" y="22.6"/>
+                  <use href="#iris-single" x="378.2" y="39.4"/>
+                  <use href="#iris-single" x="395.3" y="33.8"/>
+                  <!-- 2 flowers per position -->
+                  <g transform="translate(76.1 218.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(81.8 207.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(81.8 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(81.8 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(81.8 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(81.8 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(87.5 190.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(87.5 173.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(87.5 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(93.2 196.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(98.9 162.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(230.0 157.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(241.4 145.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(258.5 129.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(269.9 123.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(281.3 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(304.1 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(321.2 112.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(321.2 106.6)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(326.9 89.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <g transform="translate(383.9 33.8)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-pair"/></g>
+                  <!-- 3 flowers per position -->
+                  <g transform="translate(87.5 179.4)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+                  <g transform="translate(93.2 185.0)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+                  <g transform="translate(292.7 140.2)"><use class="ordinary" href="#iris-single"/><use class="multiple" href="#iris-triple"/></g>
+              </g>
+            </svg>
+            <div class="iris-key" aria-hidden="true">
+              <span class="ordinary">123 distinct pairs of lengths</span>
+              <span class="multiple single">99 singles</span>
+              <span class="multiple pair">21 pairs</span>
+              <span class="multiple triple">3 triples</span>
             </div>
           </div>
-          <figure>
-            <a href="https://jlsteenwyk.com/iris/"><img alt="Iris flower anatomy alongside plots of petal and sepal measurements." decoding="async" height="413" loading="lazy" src="assets/images/portfolio/iris-study.webp" width="680"/></a><figcaption>AI-assisted visualization with Iris</figcaption>
-          </figure>
-        </div>
+          <figcaption>
+            <h3 id="iris-question">Why do 150 flowers make only 123 dots?</h3>
+            <p>Some irises have identical petal and sepal lengths, so their dots overlap.</p>
+            <label class="iris-control"><input type="checkbox" name="overlaps" aria-controls="iris-graph" aria-describedby="iris-desc"/> Show overlaps</label>
+            <a class="iris-link" href="https://jlsteenwyk.com/iris/joint.html">Explore the data in Iris</a>
+            <details class="iris-source">
+              <summary>Data and credits</summary>
+              <p>R. Fisher (1936), <a href="https://doi.org/10.24432/C56C76">Iris</a>, UCI Machine Learning Repository (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). I grouped the <a href="assets/images/portfolio/iris.csv" download>150 records (CSV)</a> by petal and sepal length. Illustration and reformatted data from <a href="https://github.com/JLSteenwyk/iris">Iris</a> v2.1.0.</p>
+            </details>
+          </figcaption>
+        </figure>
       </details>
       <details class="topic">
         <summary>Open-source tools <svg class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>

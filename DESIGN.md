@@ -6,7 +6,7 @@ The [homepage](index.html) introduces genomics, AI and tool building. A visitor 
 
 - The site is static HTML. Use local assets and relative links so the pages also work from disk. All content pages use [portfolio.css](assets/css/portfolio.css). [Collection styles](assets/css/collections.css) adapt the layout to long articles, galleries and portal screens.
 - Keep the name in the masthead beside the original square pixel portrait. On Contact the larger portrait appears in the profile, so the header uses the site mark. Keep the portrait separate from scientific diagrams.
-- The homepage is up to 1,140 px wide. A short introduction leads into a botanical illustration, a plot and its question. On narrow screens, show the question before the plot and give the axes the full width.
+- The homepage is up to 1,140 px wide. A short introduction leads into [A portrait of budding yeasts](arts_images/Portrait_of_yeast.jpg), the cover art for [Yeast, 2021](publication_pdfs/2021_Steenwyk_Yeast.pdf). Keep the original two-by-two composition on screens up to 680 px wide. On wider screens the four panels run left to right in reading order. Each panel uses the same local WebP. The artwork opens the original image and the caption links to the paper.
 - Put Software and Publications next to each other on wide screens and stack them on phones. Keep the four direct project links in order and link to the full directory from the section heading. Give readers a venue, year and file format or preprint label for each paper.
 - Research topics use native disclosures. The interactive tree belongs in Genomics. Its source paper remains available without JavaScript.
 - Section pages use up to 1,216 px. Keep all 20 software logos aligned and retain the publication search, filters and journal covers. On mobile, preserve the original menu order.
@@ -23,7 +23,7 @@ The variables in the shared stylesheet define the palette. Paper white (#faf9f4)
 
 The [botanical illustration](assets/images/portfolio/iris-flower.svg) and [measurement table](assets/images/portfolio/iris.csv) come from Jacob L. Steenwyk’s [Iris](https://github.com/JLSteenwyk/iris) v2.1.0. The source is R. Fisher (1936), [Iris](https://doi.org/10.24432/C56C76), UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Iris reformatted the corrected table and added row identifiers.
 
-The homepage groups observations by petal and sepal lengths in centimeters. The plot contains 123 positions for 150 flowers. Show overlaps distinguishes 99 singles, 21 pairs and 3 triples. The marks stay at their original coordinates. At a given position, equal lengths do not imply equal widths or species.
+The interactive figure under **My research → AI for science** groups observations by petal and sepal lengths in centimeters. The plot contains 123 positions for 150 flowers. Show overlaps distinguishes 99 singles, 21 pairs and 3 triples. The marks stay at their original coordinates. At a given position, equal lengths do not imply equal widths or species.
 
 The inline SVG is static so the plot displays without a build step, network request or script. The checkbox changes the marks and legend using CSS. In browsers without support for the selector, the base plot, description and CSV remain available. If the data change, update the points, key, text and accessible description together. The portfolio test checks the coordinates and counts against the CSV.
 
