@@ -82,6 +82,7 @@
       <button type="button" data-reset hidden>Clear filters <svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
     </div>
   </div>
+  <a href="#covers-heading" class="covers-jump">Journal covers</a>
   <div class="empty-state" hidden>
     <h2>No matches</h2>
     <p>Try another search term or choose a different year.</p>
@@ -90,7 +91,7 @@
     <div class="library">
       <div class="publication-feed">
         <section id="Published" data-section aria-labelledby="papers-heading">
-          <h2 class="sr-only" id="papers-heading">Research publications</h2>
+          <h2 id="papers-heading">Research publications</h2>
       <article class="pub-card" id="paper-102" data-record data-year="" data-kind="submitted" data-pdf="false">
         <span class="pub-number">102.</span>
         <div class="citation">
@@ -1082,29 +1083,28 @@
       </div>
       <aside id="sidebar" aria-label="Publication details">
         <section class="covers" aria-labelledby="covers-heading">
-          <div class="cover-controls">
-            <h2 id="covers-heading">Journal covers</h2>
-            <div class="cover-steps" hidden>
-              <button type="button" aria-label="Previous cover" data-offset="-1"><svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
-              <button type="button" aria-label="Next cover" data-offset="1"><svg class="icon icon-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
-            </div>
-          </div>
-          <div class="cover-gallery" aria-live="polite">
-        <a class="cover" href="publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf"><img alt="" decoding="async" height="2200" loading="eager" sizes="(max-width: 860px) 200px, 250px" src="assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-640.webp" srcset="assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-320.webp 320w, assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-640.webp 640w, assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-960.webp 960w" width="1700"/>
-          <span><b>Current Protocols</b>Steenwyk et al. 2024 · PDF</span>
-        </a>
-        <a class="cover" href="publication_pdfs/2021_Li_etal_Current_Biology.pdf"><img alt="" decoding="async" height="768" loading="lazy" sizes="(max-width: 860px) 200px, 250px" src="assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-591.webp" srcset="assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-320.webp 320w, assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-591.webp 591w" width="591"/>
-          <span><b>Current Biology</b>Li et al. 2021 · PDF</span>
-        </a>
-        <a class="cover" href="publication_pdfs/2021_Steenwyk_Yeast.pdf"><img alt="" decoding="async" height="860" loading="lazy" sizes="(max-width: 860px) 200px, 250px" src="assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-640.webp" srcset="assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-320.webp 320w, assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-640.webp 640w, assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-650.webp 650w" width="650"/>
-          <span><b>Yeast</b>Steenwyk 2021 · PDF</span>
-        </a>
-        <a class="cover" href="publication_pdfs/2020_Steenwyk_etal_Genetics.pdf"><img alt="" decoding="async" height="1088" loading="lazy" sizes="(max-width: 860px) 200px, 250px" src="assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-640.webp" srcset="assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-320.webp 320w, assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-640.webp 640w, assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-838.webp 838w" width="838"/>
-          <span><b>Genetics</b>Steenwyk et al. 2020 · PDF</span>
-        </a>
-        <a class="cover" href="publication_pdfs/2020_Steenwyk_and_Lind_et_al_Current_Biology.pdf"><img alt="" decoding="async" height="768" loading="lazy" sizes="(max-width: 860px) 200px, 250px" src="assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-591.webp" srcset="assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-320.webp 320w, assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-591.webp 591w" width="591"/>
-          <span><b>Current Biology</b>Steenwyk and Lind et al. 2020 · PDF</span>
-        </a>
+          <h2 id="covers-heading" tabindex="-1">Journal Covers</h2>
+          <div class="cover-gallery">
+            <a class="cover" href="publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf">
+              <img alt="Current Protocols cover, PDF." decoding="async" height="2200" loading="eager" sizes="(max-width: 870px) 240px, (max-width: 1100px) 218px, 250px" src="assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-640.webp" srcset="assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-320.webp 320w, assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-640.webp 640w, assets/images/optimized/Steenwyk_etal_2024_Current_Protocols-ef60f713-960.webp 960w" width="1700"/>
+              <span>Steenwyk <i>et al.</i> 2024</span>
+            </a>
+            <a class="cover" href="publication_pdfs/2021_Li_etal_Current_Biology.pdf">
+              <img alt="Current Biology cover, PDF." decoding="async" height="768" loading="lazy" sizes="(max-width: 870px) 240px, (max-width: 1100px) 218px, 250px" src="assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-591.webp" srcset="assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-320.webp 320w, assets/images/optimized/Li_etal_2021_Current_biology_cover-433b22c0-591.webp 591w" width="591"/>
+              <span>Li <i>et al.</i> 2021</span>
+            </a>
+            <a class="cover" href="publication_pdfs/2021_Steenwyk_Yeast.pdf">
+              <img alt="Yeast cover, PDF." decoding="async" height="860" loading="lazy" sizes="(max-width: 870px) 240px, (max-width: 1100px) 218px, 250px" src="assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-640.webp" srcset="assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-320.webp 320w, assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-640.webp 640w, assets/images/optimized/Steenwyk_2020_Yeast_Cover-deda5bd4-650.webp 650w" width="650"/>
+              <span>Steenwyk 2021</span>
+            </a>
+            <a class="cover" href="publication_pdfs/2020_Steenwyk_etal_Genetics.pdf">
+              <img alt="Genetics cover, PDF." decoding="async" height="1088" loading="lazy" sizes="(max-width: 870px) 240px, (max-width: 1100px) 218px, 250px" src="assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-640.webp" srcset="assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-320.webp 320w, assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-640.webp 640w, assets/images/optimized/Steenwyk_etal_2021_Genetics_Cover-7f855651-838.webp 838w" width="838"/>
+              <span>Steenwyk <i>et al.</i> 2020</span>
+            </a>
+            <a class="cover" href="publication_pdfs/2020_Steenwyk_and_Lind_et_al_Current_Biology.pdf">
+              <img alt="Current Biology cover, PDF." decoding="async" height="768" loading="lazy" sizes="(max-width: 870px) 240px, (max-width: 1100px) 218px, 250px" src="assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-591.webp" srcset="assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-320.webp 320w, assets/images/optimized/Steenwyk_Lind_et_al_2020_Current_biology_Cover-5848ded4-591.webp 591w" width="591"/>
+              <span>Steenwyk and Lind <i>et al.</i> 2020</span>
+            </a>
           </div>
         </section>
         <section class="citation-key">

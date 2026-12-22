@@ -23,10 +23,20 @@ function read(page, enhance = false) {
   return dom;
 }
 
-test('all seven pages have consistent navigation, anchors and local file links', () => {
+const collections = [
+  'arts', 'arts_music', 'arts_poetry', 'arts_visual', 'sciart', 'blog/index', 'genomely',
+  'news_announcements/clipkit_and_latch', 'evo_goodreads/index', 'evo_goodreads/2021',
+  'evo_goodreads/2021_highlights', 'evo_goodreads/2022', 'evo_goodreads/evogoodreads_archive',
+  'tutorials/common_tmux_commands_and_explanations_thereof', 'tutorials/phylogenomics_made_easy',
+  'tutorials/seqs_to_tree', 'tutorials/ub_sensitivity_analysis'
+];
+const portal = ['portal/login', 'portal/admin', 'portal/dashboard', 'portal/page'];
+const capo = ['capo/index', 'capo/privacy', 'capo/terms'];
+
+test('all portfolio pages have consistent navigation, anchors and local files', () => {
   const ids = new Map(), pagesByFile = new Map();
   try {
-    for (const name of pages) {
+    for (const name of [...pages, ...collections, ...portal, ...capo]) {
       const dom = read(name);
       const file = name + '.html';
       pagesByFile.set(file, dom);
@@ -35,26 +45,62 @@ test('all seven pages have consistent navigation, anchors and local file links',
       ids.set(file, new Set(anchors));
       assert.equal(ids.get(file).size, anchors.length, file + ' has duplicate IDs');
       assert.equal(doc.querySelectorAll('h1').length, 1, file);
-      assert.equal(doc.querySelectorAll('#nav a').length, pages.length, file);
-      assert.equal(doc.querySelectorAll('#nav [aria-current="page"]').length, 1, file);
-      assert.ok(doc.querySelector('a.skip[href="#main"]') && doc.querySelector('main#main'));
-      assert.equal(doc.querySelector('link[rel=canonical]').href,
-        'https://jlsteenwyk.com/' + (name === 'index' ? '' : file));
+      assert.ok(doc.querySelector('a.skip[href="#main"]') && doc.querySelector('main#main + footer'), file);
+      if (portal.includes(name)) {
+        assert.match(doc.querySelector('meta[name="robots"]').content, /noindex, nofollow/);
+        assert.equal(doc.querySelector('script[src$="analytics.js"]'), null);
+      }
+      if (capo.includes(name)) {
+        assert.equal(doc.querySelector('script'), null);
+        assert.ok(doc.querySelector('header nav a[href="../index.html"]'));
+      } else {
+        assert.equal(doc.querySelectorAll('#nav a').length, pages.length, file);
+        assert.ok(doc.querySelector('link[href$="css/portfolio.css"]'), file);
+        assert.ok(doc.querySelector('script[src$="js/portfolio.js"]'), file);
+      }
+      if (pages.includes(name)) {
+        assert.equal(doc.querySelectorAll('#nav [aria-current="page"]').length, 1, file);
+        assert.equal(doc.querySelector('link[rel=canonical]').href,
+          'https://jlsteenwyk.com/' + (name === 'index' ? '' : file));
+      }
     }
     for (const [file, dom] of pagesByFile) {
-      for (const a of dom.window.document.querySelectorAll('a[href]')) {
-        const href = a.getAttribute('href');
+      for (const a of dom.window.document.querySelectorAll('a[href], img[src], link[rel=stylesheet], script[src]')) {
+        const href = a.getAttribute('href') || a.getAttribute('src');
         assert.ok(href && !/jsessionid/i.test(href), file);
         if (/^[a-z]+:/i.test(href)) continue;
-        const url = new URL(a.href);
+        const url = new URL(a.href || a.src);
         assert.ok(url.pathname.startsWith('/portfolio/'), href + ' must also work from the local preview');
         const dest = decodeURIComponent(url.pathname.slice('/portfolio/'.length));
         assert.ok(fs.existsSync(dest), file + ' → ' + dest);
         assert.ok(fs.readdirSync(path.dirname(dest)).includes(path.basename(dest)), dest + ' capitalization');
-        if (url.hash && ids.has(dest)) assert.ok(ids.get(dest).has(url.hash.slice(1)), file + ' → ' + href);
+        if (url.hash && ids.has(dest)) {
+          assert.ok(ids.get(dest).has(decodeURIComponent(url.hash.slice(1))), file + ' → ' + href);
+        }
       }
     }
   } finally { pagesByFile.forEach(dom => dom.window.close()); }
+});
+
+test('the five journal covers remain visible in order with linked captions and original PDFs', () => {
+  const dom = read('publications', true);
+  try {
+    const gallery = dom.window.document.querySelector('#sidebar .cover-gallery');
+    assert.equal(gallery.querySelector('button, [hidden], [aria-hidden="true"]'), null);
+    const covers = [...gallery.querySelectorAll('a.cover')];
+    assert.equal(covers.length, 5);
+    assert.equal(gallery.querySelectorAll('span > i').length, 4);
+    assert.deepEqual(covers.map(a => [
+      a.querySelector('span').textContent, path.basename(a.href)
+    ]), [
+      ['Steenwyk et al. 2024', '2024_Steenwyk_etal_CurrentProtocols.pdf'],
+      ['Li et al. 2021', '2021_Li_etal_Current_Biology.pdf'],
+      ['Steenwyk 2021', '2021_Steenwyk_Yeast.pdf'],
+      ['Steenwyk et al. 2020', '2020_Steenwyk_etal_Genetics.pdf'],
+      ['Steenwyk and Lind et al. 2020', '2020_Steenwyk_and_Lind_et_al_Current_Biology.pdf']
+    ]);
+    for (const a of covers) assert.ok(a.querySelector('img[alt]').alt);
+  } finally { dom.window.close(); }
 });
 
 test('the software directory links directly to all monitored projects', () => {
