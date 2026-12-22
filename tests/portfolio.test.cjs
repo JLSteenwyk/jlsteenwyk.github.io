@@ -65,13 +65,14 @@ test('the software directory links directly to all monitored projects', () => {
   } finally { dom.window.close(); }
 });
 
-test('all 18 software entries have named, local logo links to the right project in order', () => {
+test('all software entries have named, local logo links to the right project in order', () => {
   const dom = read('software');
   try {
     const doc = dom.window.document;
     const entries = [...doc.querySelectorAll('.project-grid article, .compact-tools li')];
     const links = [...doc.querySelectorAll('#all-tools > a')];
-    assert.equal(entries.length, 18);
+    assert.equal(entries.length, 20);
+    assert.ok(doc.querySelector('.page-head .lead').textContent.includes(entries.length + ' tools'));
     assert.deepEqual(links.map(a => a.hash), entries.map(entry => '#' + entry.id));
     assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 4);
     const sources = new Set();
@@ -91,6 +92,25 @@ test('all 18 software entries have named, local logo links to the right project 
       sources.add(src);
     }
     assert.equal(sources.size, entries.length);
+  } finally { dom.window.close(); }
+});
+
+test('the plotting packages are paired and integRATE is credited as a collaboration', () => {
+  const dom = read('software');
+  try {
+    const doc = dom.window.document;
+    assert.ok(doc.querySelector('#all-tools a[href="#ggpubfigs"] + a[href="#pypubfigs"]'));
+    assert.ok(doc.querySelector('#bioinformatics #ggpubfigs + #pypubfigs'));
+    assert.ok(doc.querySelector('#collaborations #integrate'));
+    for (const [id, repo, paper] of [
+      ['pypubfigs', 'JLSteenwyk/pypubfigs', '2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf'],
+      ['integrate', 'haleyeidem/integRATE', '2018_Eidem_etal_BMC_Medical_Genomics.pdf']
+    ]) {
+      const article = doc.getElementById(id);
+      assert.ok(article.querySelector('a[href="https://github.com/' + repo + '"]'));
+      assert.ok(article.querySelector('a[href="publication_pdfs/' + paper + '"]'));
+      assert.ok(article.querySelector('details > summary'));
+    }
   } finally { dom.window.close(); }
 });
 

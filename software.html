@@ -47,7 +47,7 @@
 </header>
 <main id="main" tabindex="-1">
 <header class="page-head wrap">
-  <div><h1>Software</h1><p class="lead">Explore 18 tools for scientific visualization, genomics and phylogenetics.</p></div>
+  <div><h1>Software</h1><p class="lead">Explore 20 tools for scientific visualization, genomics and phylogenetics.</p></div>
   <a class="button" href="https://github.com/JLSteenwyk">GitHub <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
 </header>
   <div class="wrap directory" id="content">
@@ -86,7 +86,11 @@
       </a>
       <a href="#ggpubfigs">
         <span class="tool-brand"><img class="software-card-logo" src="assets/images/optimized/ggpubfigs_logo-cf8be5c0-600.webp" width="600" height="195" alt="ggpubfigs"/></span>
-        <span class="tool-purpose">Figure styling</span>
+        <span class="tool-purpose">Figure styling in R</span>
+      </a>
+      <a href="#pypubfigs">
+        <span class="tool-brand"><img class="software-card-logo" src="assets/images/portfolio/tools/pypubfigs.webp" width="600" height="195" alt="pypubfigs"/></span>
+        <span class="tool-purpose">Figure styling in Python</span>
       </a>
       <a href="#clustkit">
         <span class="tool-brand"><img class="software-card-logo" src="assets/images/portfolio/tools/clustkit.png" width="1200" height="675" alt="ClustKIT"/></span>
@@ -123,6 +127,10 @@
       <a href="#lvbrs">
         <span class="tool-brand"><img class="software-card-logo" src="software_images_cols/lvbrs_logo.png" width="1182" height="591" alt="LVBRS"/></span>
         <span class="tool-purpose">RNA sequencing</span>
+      </a>
+      <a href="#integrate">
+        <span class="tool-brand"><img class="software-card-logo" src="assets/images/portfolio/tools/integrate.png" width="460" height="151" alt="integRATE"/></span>
+        <span class="tool-purpose">Data integration</span>
       </a>
     </nav>
     <section id="featured">
@@ -201,6 +209,19 @@
         <div class="software-card-buttons"><a aria-label="ggpubfigs · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/ggpubfigs/">Documentation</a> <a aria-label="ggpubfigs · Publication PDF" class="cta-button primary" href="publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf">Publication PDF</a> <a aria-label="ggpubfigs · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/ggpubfigs">Source Code</a> </div>
         <details class="software-project-details"> <summary aria-label="ggpubfigs project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><p class="software-card-context"> Creating publication ready figures can increases figure accessibility and improve science communication. Here, I present ggpubfigs, an R package with customized themes and colorblind friendly color palettes to help create publication (or presentation) ready figures. Please contact me if you would like to contribute a theme or color palette! </p> <div class="software-card-badges"> <a href="https://github.com/jlsteenwyk/ggpubfigs/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/ggpubfigs"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://journals.asm.org/doi/10.1128/MRA.00871-21"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1128/MRA.00871-21.svg"/></a> </div> </details>
       </article>
+      <article id="pypubfigs" tabindex="-1">
+        <h3>pypubfigs</h3>
+        <p class="software-card-desc">pypubfigs brings the themes and colorblind-friendly palettes of ggpubfigs to Python. It works with Matplotlib and seaborn so researchers can use consistent colors and styling across figures in a paper or presentation.</p>
+        <div class="software-card-buttons">
+          <a class="cta-button primary" href="https://pypi.org/project/pypubfigs/" aria-label="pypubfigs · Documentation">Documentation</a>
+          <a class="cta-button secondary" href="publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf" aria-label="pypubfigs · ggpubfigs paper (PDF)">ggpubfigs paper (PDF)</a>
+          <a class="cta-button tertiary" href="https://github.com/JLSteenwyk/pypubfigs" aria-label="pypubfigs · Source Code">Source Code</a>
+        </div>
+        <details class="software-project-details">
+          <summary aria-label="pypubfigs project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary>
+          <p class="software-card-context">The package includes discrete palettes for categories and continuous palettes for numeric values. The project recommends citing the original ggpubfigs paper by Steenwyk and Rokas (2021).</p>
+        </details>
+      </article>
       </div>
     </section>
     <section id="more-software">
@@ -241,6 +262,19 @@
         <p class="software-card-desc">LVBRS, the Latch Verified Bulk RNA-Seq toolkit, runs bulk RNA-sequencing workflows in the cloud. It takes raw reads through analysis, differential expression, and functional enrichment, helping researchers focus on biological interpretation while the platform handles processing and data management.</p>
         <div class="software-card-buttons"> <a aria-label="LVBRS · Publication PDF" class="cta-button primary" href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1">Publication PDF</a> </div>
         <details class="software-project-details"> <summary aria-label="LVBRS project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><p class="software-card-context"> Led by <a href="https://latch.bio/">LatchBio</a>. Analysis of Bulk RNA-Seq data, differential expression analysis, and functional enrichment requires processing and handling diverse data types. The LVBRS toolkit (the Latch Verified Bulk RNA-Seq toolkit) conducts end-to-end analysis, differential expression, and functional enrichment analysis from raw reads from Bulk RNA-Sequencing experiments using a cloud-based framework. LVBRS enables researchers to focus on interpretation of biological data, not processing, file handling, data management, and resource allocation. </p> <div class="software-card-badges"> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1101/2022.11.10.516016.svg"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> </div> </details>
+      </article>
+      <article id="integrate" tabindex="-1">
+        <h3>integRATE</h3>
+        <p class="software-card-desc">integRATE is an R package that combines evidence from studies that measure different things. It puts results on a common scale so researchers can rank candidate genes across multiple datasets.</p>
+        <div class="software-card-buttons">
+          <a class="cta-button primary" href="https://github.com/haleyeidem/integRATE/blob/master/README.md" aria-label="integRATE · Documentation">Documentation</a>
+          <a class="cta-button secondary" href="publication_pdfs/2018_Eidem_etal_BMC_Medical_Genomics.pdf" aria-label="integRATE · Publication PDF">Publication PDF</a>
+          <a class="cta-button tertiary" href="https://github.com/haleyeidem/integRATE" aria-label="integRATE · Source Code">Source Code</a>
+        </div>
+        <details class="software-project-details">
+          <summary aria-label="integRATE project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary>
+          <p class="software-card-context">Eidem and colleagues introduced integRATE in a 2018 study of preterm birth. The framework uses desirability scores to compare findings across studies, even when the original measurements use different units.</p>
+        </details>
       </article>
       </div>
     </section>
