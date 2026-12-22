@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 0 584 588" role="img" aria-label="Aura · Swatch fan">
+<defs><mask id="pin"><path d="M0 0H600V600H0Z" fill="white"/><circle cx="174" cy="426" r="37" fill="black"/><path transform="translate(174 426) rotate(6.333333333333332)" d="M0 -139V-395" stroke="black" stroke-linecap="round" stroke-width="38"/><path transform="translate(174 426) rotate(45)" d="M0 -139V-395" stroke="black" stroke-linecap="round" stroke-width="38"/><path transform="translate(174 426) rotate(83.66666666666667)" d="M0 -139V-395" stroke="black" stroke-linecap="round" stroke-width="38"/></mask></defs><g mask="url(#pin)">
+<g transform="translate(174 426) rotate(103.00)"><path fill="#241e32" d="M-80 0V-332q0 -18 18 -18h124q18 0 18 18V0a80 80 0 0 1 -160 0Z"/></g>
+<g transform="translate(174 426) rotate(64.33)"><path fill="#241e32" d="M-80 0V-332q0 -18 18 -18h124q18 0 18 18V0a80 80 0 0 1 -160 0Z"/></g>
+<g transform="translate(174 426) rotate(25.67)"><path fill="#241e32" d="M-80 0V-332q0 -18 18 -18h124q18 0 18 18V0a80 80 0 0 1 -160 0Z"/></g>
+<g transform="translate(174 426) rotate(-13.00)"><path fill="#241e32" d="M-80 0V-332q0 -18 18 -18h124q18 0 18 18V0a80 80 0 0 1 -160 0Z"/></g></g>
+</svg>

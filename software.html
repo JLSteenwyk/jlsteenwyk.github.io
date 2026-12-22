@@ -1,422 +1,192 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-	<head>
-	<style>
-		.TextWrapRight{float:right; margin: 10px;}
-	</style>
-	<style>
-		.TextWrapLeft{float:left; margin: 10px;}
-	</style>
-
-		<title>Software | Jacob L. Steenwyk</title>
-		<meta charset="utf-8" />
-		<script defer src="assets/js/analytics.js"></script>
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<!-- Sparkit theme fonts: Geist (display + body), Geist Mono (labels) -->
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" />
-		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="assets/css/main.min.css" />
-		<link rel="icon" href="images/website_flavicon_network.png">
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-
-	</head>
-	<body class="sparkit-theme is-preload page-software">
-		<article id="Top">
-			<div id="page-wrapper">
-			<!-- Header -->
-				<header id="header">
-					<nav id="nav">
-						<ul>
-							<li><a href="index.html#content" class="nav-link">About</a></li>
-							<!-- <li><a href="blog/index.html#content" style="color: white">Blog</a></li> -->
-							<li><a href="publications.html" class="nav-link">Publications</a></li>
-							<li><a href="news.html" class="nav-link">News</a></li>
-							<!-- <li>
-								<a href="arts.html" class="nav-link">Arts</a>
-								<ul>
-									<li><a href="sciart.html" class="nav-link">SciArt Shop</a></li>
-									<li><a href="arts_visual.html" class="nav-link">Visual</a></li>
-									<li><a href="arts_music.html" class="nav-link">Music</a></li>
-									<li><a href="arts_poetry.html" class="nav-link">Poetry</a></li>
-								</ul>
-							</li> -->
-							<li><a href="software.html" class="nav-link">Software</a></li>
-							<li><a href="curriculum_vitae.html" class="nav-link">CV</a></li>
-							<!-- <li><a href="evo_goodreads/index.html" alt="index.html" style="color: white">Evo GoodReads</a>
-								<ul>
-									<li><a href="evo_goodreads/evogoodreads_archive.html" style="color: white">2021 archive</a></li>
-								</ul>
-							</li> -->
-							<!-- <li>
-								<a href="genomely.html" class="nav-link">Genomely
-								<ul>
-									<li><a href="genomely.html" style="color: white">What is Genomely?</a></li>
-									<li><a href="https://genomelybio.com" target="_blank" style="color: white">Home</a></li>
-									<li><a href="https://genomely.substack.com" target="_blank" style="color: white">Blog</a></li>
-									<li><a href="https://clipkit.genomelybio.com/#/" target="_blank" style="color: white">ClipKIT browser</a></li>
-								</ul>
-							</li> -->
-							<li><a href="resources.html" class="nav-link">Resources</a></li>
-							<li><a href="contact.html" class="nav-link">Contact</a></li>
-						</ul>
-					</nav>
-				</header>
-
-			<!-- Main -->
-				<div id="main" class="wrapper style1" role="main">
-					<div class="container">
-						<!-- Content -->
-						<section id="content">
-							<header class="major">
-								<h2>Software</h2>
-							</header>
-
-							<div class="software-grid">
-								<div class="software-card" id="ClipKIT">
-									<img srcset="assets/images/optimized/clipkit_logo-282974c6-200.webp 200w, assets/images/optimized/clipkit_logo-282974c6-400.webp 400w, assets/images/optimized/clipkit_logo-282974c6-600.webp 600w" sizes="200px" loading="eager" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/clipkit_logo-282974c6-600.webp" alt="ClipKIT logo">
-									<p class="software-card-desc">ClipKIT trims multiple sequence alignments for phylogenetic analysis by retaining sites with phylogenetic signal. It supports workflows for preparing alignments before tree inference and is available as a command-line tool or through a browser interface.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/ClipKIT/">Documentation</a>
-										<a class="cta-button secondary" href="publication_pdfs/2020_Steenwyk_etal_PLOS_Biology.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/ClipKIT">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Since the early 1990’s, there has been one predominant guiding light for multiple sequence alignment trimming -
-										the removal of phylogenetically uncertain sites defined as those that are highly divergent; however, the
-										efficacy of this approach has been called into question. ClipKIT implements an alternative strategy wherein
-										sites with phylogenetic certainty are retained and others are removed. Our benchmarking analyses show that
-										ClipKIT is a reliable and top performing software.
-										<br /><br />
-										Run <a href="https://clipkit.genomelybio.com/">ClipKIT in the browser</a> and leave the computing up to <a href="https://www.genomelybio.com/">us</a>!
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/ClipKIT/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/ClipKIT/ci.yml?branch=master" alt="Build"></a>
-										<a href="https://codecov.io/gh/jlsteenwyk/clipkit"><img loading="lazy" decoding="async" src="https://codecov.io/gh/jlsteenwyk/clipkit/branch/master/graph/badge.svg?token=0J49I6441V" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/clipkit/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/clipkit" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/clipkit"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/clipkit?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/clipkit/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/clipkit" alt="Python Version"></a>
-										<a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001007"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001007.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="PhyKIT">
-									<img srcset="assets/images/optimized/phykit_logo-be197090-200.webp 200w, assets/images/optimized/phykit_logo-be197090-400.webp 400w, assets/images/optimized/phykit_logo-be197090-600.webp 600w" sizes="200px" loading="eager" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/phykit_logo-be197090-600.webp" alt="PhyKIT logo">
-									<p class="software-card-desc">PhyKIT is a command-line toolkit for working with multiple sequence alignments and phylogenetic trees. Its functions summarize alignment and tree properties, evaluate phylogenetic information, investigate evolutionary events, and support downstream analyses of gene function.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/PhyKIT/">Documentation</a>
-										<a class="cta-button secondary" href="publication_pdfs/2021_Steenwyk_etal_Bioinformatics.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/PhyKIT">Source Code</a>
-
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Diverse disciplines in biology process and analyze multiple sequence alignments (MSAs) and phylogenetic trees
-										to evaluate their information content, infer evolutionary events and processes, and predict gene function.
-										However, automated processing of MSAs and trees remains a challenge due to the lack of a unified toolkit.
-										To fill this gap, we introduce PhyKIT, a Swiss-army knife-like toolkit for processing and analyzing
-										multiple sequence alignments and phylogenetic trees.
-									</p>
-									<p class="software-extra-links"><a href="https://jlsteenwyk.com/publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf">Protocols manuscript</a></p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/PhyKIT/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/PhyKIT/ci.yml?branch=master" alt="Build"></a>
-										<a href="https://codecov.io/gh/jlsteenwyk/phykit"><img loading="lazy" decoding="async" src="https://codecov.io/gh/jlsteenwyk/phykit/branch/master/graph/badge.svg?token=0J49I6441V" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/phykit/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/phykit" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/phykit"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/phykit?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/phykit/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/phykit" alt="Python Version"></a>
-										<a href="https://academic.oup.com/bioinformatics/article-abstract/37/16/2325/6131675?redirectedFrom=fulltext"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1093/bioinformatics/btab096.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="BioKIT">
-									<img srcset="assets/images/optimized/biokit_logo-0f42d4f9-200.webp 200w, assets/images/optimized/biokit_logo-0f42d4f9-400.webp 400w, assets/images/optimized/biokit_logo-0f42d4f9-600.webp 600w" sizes="200px" loading="eager" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/biokit_logo-0f42d4f9-600.webp" alt="BioKIT logo">
-									<p class="software-card-desc">BioKIT brings common bioinformatic analyses into a single toolkit. It supports genome assembly quality assessment, alignment summaries, synonymous codon usage, and codon optimization, helping researchers build reproducible workflows without maintaining a separate program for each analysis.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/BioKIT/">Documentation</a>
-										<a class="cta-button secondary" href="publication_pdfs/2022_Steenwyk_etal_Genetics.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/BioKIT">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Bioinformatic workflows often rely on individual software to conduct single analyses, which makes maintaining
-										workflows cumbersome and threatens reproducibility. To address this obstacle, we introduce BioKIT, a versatile
-										toolkit that conducts diverse processing and analysis functions such as genome assembly quality assessment,
-										alignment summary statistics, relative synonymous codon usage, codon optimization estimation, and more.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/BioKIT/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/BioKIT/ci.yml?branch=main" alt="Build"></a>
-										<a href="https://codecov.io/gh/JLSteenwyk/BioKIT"><img loading="lazy" decoding="async" src="https://codecov.io/gh/JLSteenwyk/BioKIT/branch/main/graph/badge.svg?token=5X9C6YAVIG" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/biokit/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/biokit" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/jlsteenwyk-biokit"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/jlsteenwyk-biokit?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/jlsteenwyk-biokit/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/jlsteenwyk-biokit" alt="Python Version"></a>
-										<a href="https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyac079/6583183?login=true"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1093/genetics/iyac079.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="orthohmm">
-									<img srcset="assets/images/optimized/orthohmm_full_logo-35a5e1b4-200.webp 200w, assets/images/optimized/orthohmm_full_logo-35a5e1b4-400.webp 400w, assets/images/optimized/orthohmm_full_logo-35a5e1b4-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/orthohmm_full_logo-35a5e1b4-600.webp" alt="OrthoHMM logo">
-									<p class="software-card-desc">OrthoHMM infers orthologous gene groups for comparative genomics and phylogenomics using Hidden Markov Models parameterized from substitution matrices. Its approach models sequence evolution to identify homologous relationships among proteins, including sequences from distantly related organisms.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/orthohmm/">Documentation</a>
-										<a class="cta-button secondary" href="https://www.biorxiv.org/content/10.1101/2024.12.07.627370">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthohmm">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Orthologous gene groups provide a foundation for comparative genomics and phylogenomics, but sequence divergence
-										can complicate their identification across distantly related organisms. OrthoHMM infers these groups using
-										Hidden Markov Models parameterized from substitution matrices. This approach models sequence evolution to
-										identify homologous relationships among protein sequences and organize genes into orthologous groups for
-										downstream evolutionary analyses.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/orthohmm/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthohmm/ci.yml?branch=main" alt="Build"></a>
-										<a href="https://codecov.io/gh/JLSteenwyk/orthohmm"><img loading="lazy" decoding="async" src="https://codecov.io/gh/JLSteenwyk/orthohmm/graph/badge.svg?token=YEXCJN8D4E" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/orthohmm/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/orthohmm" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/orthohmm"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/orthohmm?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/orthohmm/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/orthohmm" alt="Python Version"></a>
-										<a href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001827.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="orthosnap">
-									<img srcset="assets/images/optimized/orthosnap_full_logo-6f72810e-200.webp 200w, assets/images/optimized/orthosnap_full_logo-6f72810e-400.webp 400w, assets/images/optimized/orthosnap_full_logo-6f72810e-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/orthosnap_full_logo-6f72810e-600.webp" alt="OrthoSNAP logo">
-									<p class="software-card-desc">OrthoSNAP identifies single-copy orthologous subgroups within larger gene families using a phylogenetically informed splitting and pruning procedure. These subgroups, called SNAP-OGs, provide molecular markers for phylogenomics, studies of positive selection, and other analyses of molecular evolution.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/orthosnap/">Documentation</a>
-										<a class="cta-button secondary" href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthosnap">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Molecular evolution studies such as phylogenomics and surveys of positive selection often strictly rely on
-										single-copy orthologous genes (SC-OGs). To increase the number of molecular markers for use in molecular
-										evolution studies, OrthoSNAP identifies subgroups of SC-OGs nested within larger gene families using a
-										phylogenetically informed framework. The resulting SC-OGs are termed SNAP-OGs because they have been identified
-										using a <u>s</u>plitti<u>n</u>g <u>a</u>nd <u>p</u>runing procedure.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/orthosnap/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthosnap/ci.yml?branch=master" alt="Build"></a>
-										<a href="https://codecov.io/gh/JLSteenwyk/orthosnap"><img loading="lazy" decoding="async" src="https://codecov.io/gh/JLSteenwyk/orthosnap/branch/master/graph/badge.svg?token=FX66FUET0L" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/orthosnap/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/orthosnap" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/orthosnap"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/orthosnap?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/orthosnap/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/orthosnap" alt="Python Version"></a>
-										<a href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001827.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="orthofisher">
-									<img srcset="assets/images/optimized/orthofisher_full_logo-6e9aae83-200.webp 200w, assets/images/optimized/orthofisher_full_logo-6e9aae83-400.webp 400w, assets/images/optimized/orthofisher_full_logo-6e9aae83-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/orthofisher_full_logo-6e9aae83-600.webp" alt="orthofisher logo">
-									<p class="software-card-desc">orthofisher searches proteomes for a predetermined set of orthologs using HMMsearch. It classifies genes as single-copy, multi-copy, or absent and produces sequence files and copy-number summaries for phylogenetic analysis and comparisons of gene families across genomes.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/orthofisher/">Documentation</a>
-										<a class="cta-button secondary" href="publication_pdfs/2021_Steenwyk_and_Rokas_G3.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthofisher">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										orthofisher conducts automated HMMsearches among a set of proteomes using a predetermined set of orthologs.
-										Sequence similarity searches classify results as multi-copy, single-copy, or absent in a given genome. For
-										the purposes of phylogenomics/phylogenetics, multi-fasta files are generated for all sequences as well as
-										those that are single-copy; for gene family copy number determination, easily parsed output files contain
-										absolute copy number of hits from the sequence similarity search.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/JLSteenwyk/orthofisher/actions"><img loading="lazy" decoding="async" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthofisher/ci.yml?branch=main" alt="Build"></a>
-										<a href="https://codecov.io/gh/jlsteenwyk/orthofisher"><img loading="lazy" decoding="async" src="https://codecov.io/gh/JLSteenwyk/orthofisher/branch/main/graph/badge.svg?token=7LYMLHDL9D" alt="Coverage"></a>
-										<a href="https://github.com/jlsteenwyk/orthofisher/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/orthofisher" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/orthofisher"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/orthofisher?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/orthofisher/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/orthofisher" alt="Python Version"></a>
-										<a href="https://academic.oup.com/g3journal/article/11/9/jkab250/6321954"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1093/g3journal/jkab250.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="treehouse">
-									<img srcset="assets/images/optimized/treehouse_logo-15e13ea3-200.webp 200w, assets/images/optimized/treehouse_logo-15e13ea3-400.webp 400w, assets/images/optimized/treehouse_logo-15e13ea3-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="625" height="275" class="software-card-logo" src="assets/images/optimized/treehouse_logo-15e13ea3-600.webp" alt="treehouse logo">
-									<p class="software-card-desc">treehouse is a graphical application for extracting subtrees from large phylogenies. Supply a list of tip names and a tree of interest, or choose a tree from its database, then download the resulting subtree as a PDF or Newick file.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="publication_pdfs/2019_Steenwyk_and_Rokas_BMC_Research_Notes.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/treehouse">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Sometimes phylogenies are so large it is challenging to determine the relationships among a subset of taxa. To
-										remedy this issue, <i>treehouse</i>, a user friendly GUI app, allows users to obtain subtrees from larger
-										phylogenies. To obtain subtrees, upload a list of tip names in the desired subtree from an inputted phylogeny
-										or a phylogeny from the <i>treehouse</i> database. Thereafter, users can download a pdf or newick file of the
-										subtree of interest.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/jlsteenwyk/treehouse/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/treehouse" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-019-4577-5"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1186/s13104-019-4577-5.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="ggpubfigs">
-									<img srcset="assets/images/optimized/ggpubfigs_logo-cf8be5c0-200.webp 200w, assets/images/optimized/ggpubfigs_logo-cf8be5c0-400.webp 400w, assets/images/optimized/ggpubfigs_logo-cf8be5c0-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1538" height="500" class="software-card-logo" src="assets/images/optimized/ggpubfigs_logo-cf8be5c0-600.webp" alt="ggpubfigs logo">
-									<p class="software-card-desc">ggpubfigs is an R package for preparing figures for publications and presentations. It provides customized themes and colorblind-friendly palettes to support accessible scientific communication, and welcomes contributions of additional themes and palettes from the research community.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/JLSteenwyk/ggpubfigs">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Creating publication ready figures can increases figure accessibility and improve science communication. Here,
-										I present ggpubfigs, an R package with customized themes and colorblind friendly color palettes to help create
-										publication (or presentation) ready figures. Please contact me if you would like to contribute a theme or color
-										palette!
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/jlsteenwyk/ggpubfigs/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/jlsteenwyk/ggpubfigs" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://journals.asm.org/doi/10.1128/MRA.00871-21"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1128/MRA.00871-21.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-							</div>
-
-							<center><h2>Software development led by other teams</h2></center>
-
-							<div class="software-grid">
-								<div class="software-card" id="orthoflow">
-									<img srcset="assets/images/optimized/orthoflow_logo-c419d864-200.webp 200w, assets/images/optimized/orthoflow_logo-c419d864-284.webp 284w" sizes="200px" loading="lazy" decoding="async" width="284" height="142" class="software-card-logo" src="assets/images/optimized/orthoflow_logo-c419d864-284.webp" alt="Orthoflow logo">
-									<p class="software-card-desc">Orthoflow runs end-to-end phylogenomic analyses from multiple input formats with a single command. It supports supermatrix and supertree approaches, bringing workflow execution, programming, and data handling together for researchers conducting phylogenetic analyses.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://rbturnbull.github.io/orthoflow/">Documentation</a>
-										<a class="cta-button secondary" href="https://www.researchsquare.com/article/rs-3699210/v1">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://github.com/rbturnbull/orthoflow">Source Code</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Led by <a href="https://hverbruggen.github.io/">Heroen Verbruggen</a>. The development, maintenance, and execution of phylogenomic workflows is challenging, requiring
-										programming, data management skills, and familiarity with changing best practices. We introduce Orthoflow, a software
-										wherein a single command automatically conducts end-to-end phylogenomic analysis using supermatrix
-										and supertree methods from multiple input data formats. Orthoflow increases the accessibility of
-										researchers to conduct rigorous phylogenomic analysis flexibly.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://github.com/rbturnbull/orthoflow/actions/workflows/docs.yml/badge.svg"><img loading="lazy" decoding="async" src="https://github.com/rbturnbull/orthoflow/actions/workflows/docs.yml/badge.svg" alt="Docs"></a>
-										<a href="https://github.com/rbturnbull/orthoflow/graphs/contributors"><img loading="lazy" decoding="async" src="https://img.shields.io/github/contributors/rbturnbull/orthoflow" alt="Contributors"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-										<a href="https://pepy.tech/badge/orthoflow"><img loading="lazy" decoding="async" src="https://static.pepy.tech/personalized-badge/orthoflow?period=total&units=international_system&left_color=grey&right_color=blue&left_text=PyPi%20Downloads" alt="Downloads"></a>
-										<a href="https://www.apache.org/licenses/LICENSE-2.0"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License"></a>
-										<a href="https://pypi.org/project/orthoflow/"><img loading="lazy" decoding="async" src="https://img.shields.io/pypi/pyversions/orthoflow" alt="Python Version"></a>
-										<a href="https://www.researchsquare.com/article/rs-3699210/v1"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.21203/rs.3.rs-3699210.svg" alt="DOI"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="solu">
-									<img srcset="assets/images/optimized/solu_logo-1dfcd5ab-200.webp 200w, assets/images/optimized/solu_logo-1dfcd5ab-400.webp 400w, assets/images/optimized/solu_logo-1dfcd5ab-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/solu_logo-1dfcd5ab-600.webp" alt="Solu logo">
-									<p class="software-card-desc">Solu is a cloud-based platform for real-time genomic surveillance. It integrates new sequencing data, detects encoded antimicrobial resistance genes, and supports continuous monitoring through workflows designed around healthcare providers’ infrastructure, expertise, and data-security needs.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://jlsteenwyk.com/publication_pdfs/2025_Saratto_etal_BMC_Bioinformatics.pdf">Publication PDF</a>
-										<a class="cta-button tertiary" href="https://www.solugenomics.com/">Platform</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Led by <a href="https://www.solugenomics.com/">Solu Genomics</a>. Solu is a cloud-based platform for real-time genomic surveillance,
-										addressing challenges in infrastructure, expertise, and data security. Designed for continuous integration of new sequencing data,
-										it ensures user-friendly and privacy-focused operations, meeting healthcare providers’ needs. Solu’s also detects encoded
-										antimicrobial resistance genes.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://www.biorxiv.org/content/10.1101/2024.05.30.596434v2"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1101/2024.05.30.596434.svg" alt="DOI"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-									</div>
-									</details>
-								</div>
-
-								<div class="software-card" id="lvbrs">
-									<img srcset="assets/images/optimized/lvbrs_logo-317fc0d2-200.webp 200w, assets/images/optimized/lvbrs_logo-317fc0d2-400.webp 400w, assets/images/optimized/lvbrs_logo-317fc0d2-600.webp 600w" sizes="200px" loading="lazy" decoding="async" width="1182" height="591" class="software-card-logo" src="assets/images/optimized/lvbrs_logo-317fc0d2-600.webp" alt="LVBRS logo">
-									<p class="software-card-desc">LVBRS, the Latch Verified Bulk RNA-Seq toolkit, runs bulk RNA-sequencing workflows in the cloud. It takes raw reads through analysis, differential expression, and functional enrichment, helping researchers focus on biological interpretation while the platform handles processing and data management.</p>
-									<div class="software-card-buttons">
-										<a class="cta-button primary" href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1">Publication PDF</a>
-									</div>
-									<details class="software-project-details">
-									<summary>Project details</summary>
-									<p class="software-card-context">
-										Led by <a href="https://latch.bio/">LatchBio</a>. Analysis of Bulk RNA-Seq data, differential expression analysis, and functional enrichment requires processing
-										and handling diverse data types. The LVBRS toolkit (the Latch Verified Bulk RNA-Seq toolkit) conducts end-to-end
-										analysis, differential expression, and functional enrichment analysis from raw reads from Bulk RNA-Sequencing
-										experiments using a cloud-based framework. LVBRS enables researchers to focus on interpretation of biological
-										data, not processing, file handling, data management, and resource allocation.
-									</p>
-									<div class="software-card-badges">
-										<a href="https://lbesson.mit-license.org/"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-										<a href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1"><img loading="lazy" decoding="async" src="https://zenodo.org/badge/DOI/10.1101/2022.11.10.516016.svg" alt="DOI"></a>
-										<a href="https://bsky.app/profile/jlsteenwyk.bsky.social" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&logoColor=fff" alt="Bluesky"></a>
-									</div>
-									</details>
-								</div>
-							</div>
-
-						</section>
-						</div>
-						<br />
-						<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
-				</div>
-			</article>
-			<br />
-			<!-- Footer -->
-				<footer id="footer">
-					<ul class="icons">
-						<li><a href="https://twitter.com/jlsteenwyk" class="icon brands alt fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&hl=en" class="icon brands alt fa-google" aria-label="Google"><span class="label">Google</span></a></li>
-						<li><a href="https://www.researchgate.net/profile/Jacob_Steenwyk" class="icon brands alt fa-researchgate" aria-label="ResearchGate"><span class="label">ResearchGate</span></a></li>
-						<li><a href="https://github.com/JLSteenwyk" class="icon brands alt fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/jlsteenwyk/" class="icon brands alt fa-linkedin-in" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
-						<li><a href="contact.html" class="icon solid alt fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; <span class="current-year"></span> Jacob L. Steenwyk</li>
-					</ul>
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+<head>
+  <meta charset="utf-8"/>
+  <script defer src="assets/js/analytics.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Software | Jacob L. Steenwyk</title>
+  <meta name="description" content="Explore scientific software and design tools by Jacob L. Steenwyk, including Iris, Aura, ClipKIT and PhyKIT. Find documentation, source code and publications."/>
+  <meta name="author" content="Jacob L. Steenwyk"/>
+  <link rel="canonical" href="https://jlsteenwyk.com/software.html"/>
+  <meta property="og:site_name" content="Jacob L. Steenwyk"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Software | Jacob L. Steenwyk"/>
+  <meta property="og:description" content="Explore scientific software and design tools by Jacob L. Steenwyk, including Iris, Aura, ClipKIT and PhyKIT. Find documentation, source code and publications."/>
+  <meta property="og:url" content="https://jlsteenwyk.com/software.html"/>
+  <meta property="og:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg"/>
+  <meta property="og:image:alt" content="Portrait of Jacob L. Steenwyk"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Software | Jacob L. Steenwyk"/>
+  <meta name="twitter:description" content="Explore scientific software and design tools by Jacob L. Steenwyk, including Iris, Aura, ClipKIT and PhyKIT. Find documentation, source code and publications."/>
+  <meta name="twitter:image" content="https://jlsteenwyk.com/images/Jacob_Steenwyk.jpg"/>
+  <meta name="theme-color" content="#faf9f4"/>
+  <link rel="icon" type="image/svg+xml" href="assets/images/portfolio/mark.svg"/>
+  <link rel="preload" href="assets/fonts/portfolio/newsreader.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="assets/fonts/portfolio/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="assets/css/portfolio.css"/>
+  <script defer src="assets/js/portfolio.js"></script>
+</head>
+<body id="Top" class="page-software">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead" id="header">
+  <div class="wrap header-row" id="titleBar">
+    <a href="index.html" class="signature" aria-label="JLS · Jacob L. Steenwyk, home"><img src="assets/images/portfolio/mark.svg" alt="" width="36" height="36"/>JLS</a>
+    <button type="button" class="toggle" aria-controls="navPanel" aria-expanded="false">Menu <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div id="navPanel">
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html#content" class="nav-link">About</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="software.html" class="nav-link nav-active" aria-current="page">Software</a></li>
+          <li><a href="news.html" class="nav-link">News</a></li>
+          <li><a href="curriculum_vitae.html" class="nav-link">CV</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link">Contact <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<header class="page-head wrap">
+  <div><h1>Software</h1><p class="lead">Open-source tools for research and design.</p></div>
+  <a class="button" href="https://github.com/JLSteenwyk">GitHub <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+</header>
+  <div class="wrap directory" id="content">
+    <nav aria-label="Software categories" class="jump"><a class="inline-link" href="#design">Design tools <svg class="icon icon-down" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      <a class="inline-link" href="#bioinformatics">Bioinformatics <svg class="icon icon-down" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      <a class="inline-link" href="#more-software">Other tools <svg class="icon icon-down" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      <a class="inline-link" href="#collaborations">Collaborations <svg class="icon icon-down" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></nav>
+    <section id="design">
+      <h2 class="sr-only">Design tools</h2>
+      <div class="project-grid">
+      <article class="design-tool" id="iris">
+        <h3><img class="product-mark" src="assets/images/portfolio/iris.svg" width="60" height="60" alt=""/> Iris</h3>
+        <a class="example" href="https://jlsteenwyk.com/iris/" aria-label="Explore Iris">
+          <img src="assets/images/portfolio/iris-study.webp" srcset="assets/images/portfolio/iris-study.webp 680w, assets/images/portfolio/iris-study-large.webp 1640w" sizes="(max-width: 740px) 82vw, (max-width: 1400px) 41vw, 540px" width="680" height="413" alt="Iris flower anatomy alongside plots of petal and sepal measurements."/>
+        </a>
+        <p>Create scientific figures, illustrations and graphical abstracts with editable Python and R examples.</p>
+        <div class="software-card-buttons">
+          <a class="primary" href="https://jlsteenwyk.com/iris/">Explore Iris <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+          <a class="secondary" href="https://github.com/JLSteenwyk/iris">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+        </div>
+      </article>
+      <article class="design-tool" id="aura">
+        <h3><img class="product-mark" src="assets/images/portfolio/aura.svg" width="60" height="60" alt=""/> Aura</h3>
+        <a class="example" href="https://jlsteenwyk.com/aura/" aria-label="Explore Aura">
+          <img src="assets/images/portfolio/aura-foldline.webp" width="1120" height="630" alt="Foldline’s visual identity on a booklet, flower card and ticket."/>
+        </a>
+        <p>Explore visual directions for a brand, compare them side by side and build an editable guide to its identity.</p>
+        <div class="software-card-buttons">
+          <a class="primary" href="https://jlsteenwyk.com/aura/">Explore Aura <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+          <a class="secondary" href="https://github.com/JLSteenwyk/aura">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section id="bioinformatics">
+      <h2>Bioinformatics</h2>
+      <div class="project-grid">
+      <article class="software-card" id="ClipKIT">
+        <h3>ClipKIT</h3>
+        <p class="software-card-desc">ClipKIT trims multiple sequence alignments for phylogenetic analysis by retaining sites with phylogenetic signal. It supports workflows for preparing alignments before tree inference and is available as a command-line tool or through a browser interface.</p>
+        <div class="software-card-buttons"> <a aria-label="ClipKIT · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/ClipKIT/">Documentation</a> <a aria-label="ClipKIT · Publication PDF" class="cta-button secondary" href="publication_pdfs/2020_Steenwyk_etal_PLOS_Biology.pdf">Publication PDF</a> <a aria-label="ClipKIT · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/ClipKIT">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="ClipKIT project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="ClipKIT logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/clipkit_logo-282974c6-600.webp" srcset="assets/images/optimized/clipkit_logo-282974c6-200.webp 200w, assets/images/optimized/clipkit_logo-282974c6-400.webp 400w, assets/images/optimized/clipkit_logo-282974c6-600.webp 600w" width="1182"/> <p class="software-card-context"> Since the early 1990’s, there has been one predominant guiding light for multiple sequence alignment trimming - the removal of phylogenetically uncertain sites defined as those that are highly divergent; however, the efficacy of this approach has been called into question. ClipKIT implements an alternative strategy wherein sites with phylogenetic certainty are retained and others are removed. Our benchmarking analyses show that ClipKIT is a reliable and top performing software. <br/><br/> Run <a href="https://clipkit.genomelybio.com/">ClipKIT in the browser</a> and leave the computing up to <a href="https://www.genomelybio.com/">us</a>! </p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/ClipKIT/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/ClipKIT/ci.yml?branch=master"/></a> <a href="https://codecov.io/gh/jlsteenwyk/clipkit"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/jlsteenwyk/clipkit/branch/master/graph/badge.svg?token=0J49I6441V"/></a> <a href="https://github.com/jlsteenwyk/clipkit/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/clipkit"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/clipkit"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/clipkit?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/clipkit/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/clipkit"/></a> <a href="https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001007"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001007.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="PhyKIT">
+        <h3>PhyKIT</h3>
+        <p class="software-card-desc">PhyKIT is a command-line toolkit for working with multiple sequence alignments and phylogenetic trees. Its functions summarize alignment and tree properties, evaluate phylogenetic information, investigate evolutionary events, and support downstream analyses of gene function.</p>
+        <div class="software-card-buttons"> <a aria-label="PhyKIT · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/PhyKIT/">Documentation</a> <a aria-label="PhyKIT · Publication PDF" class="cta-button secondary" href="publication_pdfs/2021_Steenwyk_etal_Bioinformatics.pdf">Publication PDF</a> <a aria-label="PhyKIT · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/PhyKIT">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="PhyKIT project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="PhyKIT logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/phykit_logo-be197090-600.webp" srcset="assets/images/optimized/phykit_logo-be197090-200.webp 200w, assets/images/optimized/phykit_logo-be197090-400.webp 400w, assets/images/optimized/phykit_logo-be197090-600.webp 600w" width="1182"/> <p class="software-card-context"> Diverse disciplines in biology process and analyze multiple sequence alignments (MSAs) and phylogenetic trees to evaluate their information content, infer evolutionary events and processes, and predict gene function. However, automated processing of MSAs and trees remains a challenge due to the lack of a unified toolkit. To fill this gap, we introduce PhyKIT, a Swiss-army knife-like toolkit for processing and analyzing multiple sequence alignments and phylogenetic trees. </p> <p class="software-extra-links"><a href="https://jlsteenwyk.com/publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf">Protocols manuscript</a></p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/PhyKIT/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/PhyKIT/ci.yml?branch=master"/></a> <a href="https://codecov.io/gh/jlsteenwyk/phykit"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/jlsteenwyk/phykit/branch/master/graph/badge.svg?token=0J49I6441V"/></a> <a href="https://github.com/jlsteenwyk/phykit/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/phykit"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/phykit"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/phykit?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/phykit/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/phykit"/></a> <a href="https://academic.oup.com/bioinformatics/article-abstract/37/16/2325/6131675?redirectedFrom=fulltext"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1093/bioinformatics/btab096.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="BioKIT">
+        <h3>BioKIT</h3>
+        <p class="software-card-desc">BioKIT brings common bioinformatic analyses into a single toolkit. It supports genome assembly quality assessment, alignment summaries, synonymous codon usage, and codon optimization, helping researchers build reproducible workflows without maintaining a separate program for each analysis.</p>
+        <div class="software-card-buttons"> <a aria-label="BioKIT · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/BioKIT/">Documentation</a> <a aria-label="BioKIT · Publication PDF" class="cta-button secondary" href="publication_pdfs/2022_Steenwyk_etal_Genetics.pdf">Publication PDF</a> <a aria-label="BioKIT · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/BioKIT">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="BioKIT project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="BioKIT logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/biokit_logo-0f42d4f9-600.webp" srcset="assets/images/optimized/biokit_logo-0f42d4f9-200.webp 200w, assets/images/optimized/biokit_logo-0f42d4f9-400.webp 400w, assets/images/optimized/biokit_logo-0f42d4f9-600.webp 600w" width="1182"/> <p class="software-card-context"> Bioinformatic workflows often rely on individual software to conduct single analyses, which makes maintaining workflows cumbersome and threatens reproducibility. To address this obstacle, we introduce BioKIT, a versatile toolkit that conducts diverse processing and analysis functions such as genome assembly quality assessment, alignment summary statistics, relative synonymous codon usage, codon optimization estimation, and more. </p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/BioKIT/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/BioKIT/ci.yml?branch=main"/></a> <a href="https://codecov.io/gh/JLSteenwyk/BioKIT"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/JLSteenwyk/BioKIT/branch/main/graph/badge.svg?token=5X9C6YAVIG"/></a> <a href="https://github.com/jlsteenwyk/biokit/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/biokit"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/jlsteenwyk-biokit"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/jlsteenwyk-biokit?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/jlsteenwyk-biokit/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/jlsteenwyk-biokit"/></a> <a href="https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyac079/6583183?login=true"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1093/genetics/iyac079.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="orthohmm">
+        <h3>OrthoHMM</h3>
+        <p class="software-card-desc">OrthoHMM infers orthologous gene groups for comparative genomics and phylogenomics using Hidden Markov Models parameterized from substitution matrices. Its approach models sequence evolution to identify homologous relationships among proteins, including sequences from distantly related organisms.</p>
+        <div class="software-card-buttons"> <a aria-label="OrthoHMM · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/orthohmm/">Documentation</a> <a aria-label="OrthoHMM · Publication PDF" class="cta-button secondary" href="https://www.biorxiv.org/content/10.1101/2024.12.07.627370">Publication PDF</a> <a aria-label="OrthoHMM · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthohmm">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="OrthoHMM project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="OrthoHMM logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/orthohmm_full_logo-35a5e1b4-600.webp" srcset="assets/images/optimized/orthohmm_full_logo-35a5e1b4-200.webp 200w, assets/images/optimized/orthohmm_full_logo-35a5e1b4-400.webp 400w, assets/images/optimized/orthohmm_full_logo-35a5e1b4-600.webp 600w" width="1182"/> <p class="software-card-context"> Orthologous gene groups provide a foundation for comparative genomics and phylogenomics, but sequence divergence can complicate their identification across distantly related organisms. OrthoHMM infers these groups using Hidden Markov Models parameterized from substitution matrices. This approach models sequence evolution to identify homologous relationships among protein sequences and organize genes into orthologous groups for downstream evolutionary analyses. </p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/orthohmm/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthohmm/ci.yml?branch=main"/></a> <a href="https://codecov.io/gh/JLSteenwyk/orthohmm"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/JLSteenwyk/orthohmm/graph/badge.svg?token=YEXCJN8D4E"/></a> <a href="https://github.com/jlsteenwyk/orthohmm/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/orthohmm"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/orthohmm"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/orthohmm?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/orthohmm/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/orthohmm"/></a> <a href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001827.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="orthosnap">
+        <h3>OrthoSNAP</h3>
+        <p class="software-card-desc">OrthoSNAP identifies single-copy orthologous subgroups within larger gene families using a phylogenetically informed splitting and pruning procedure. These subgroups, called SNAP-OGs, provide molecular markers for phylogenomics, studies of positive selection, and other analyses of molecular evolution.</p>
+        <div class="software-card-buttons"> <a aria-label="OrthoSNAP · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/orthosnap/">Documentation</a> <a aria-label="OrthoSNAP · Publication PDF" class="cta-button secondary" href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf">Publication PDF</a> <a aria-label="OrthoSNAP · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthosnap">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="OrthoSNAP project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="OrthoSNAP logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/orthosnap_full_logo-6f72810e-600.webp" srcset="assets/images/optimized/orthosnap_full_logo-6f72810e-200.webp 200w, assets/images/optimized/orthosnap_full_logo-6f72810e-400.webp 400w, assets/images/optimized/orthosnap_full_logo-6f72810e-600.webp 600w" width="1182"/> <p class="software-card-context"> Molecular evolution studies such as phylogenomics and surveys of positive selection often strictly rely on single-copy orthologous genes (SC-OGs). To increase the number of molecular markers for use in molecular evolution studies, OrthoSNAP identifies subgroups of SC-OGs nested within larger gene families using a phylogenetically informed framework. The resulting SC-OGs are termed SNAP-OGs because they have been identified using a <u>s</u>plitti<u>n</u>g <u>a</u>nd <u>p</u>runing procedure. </p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/orthosnap/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthosnap/ci.yml?branch=master"/></a> <a href="https://codecov.io/gh/JLSteenwyk/orthosnap"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/JLSteenwyk/orthosnap/branch/master/graph/badge.svg?token=FX66FUET0L"/></a> <a href="https://github.com/jlsteenwyk/orthosnap/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/orthosnap"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/orthosnap"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/orthosnap?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/orthosnap/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/orthosnap"/></a> <a href="publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1371/journal.pbio.3001827.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="orthofisher">
+        <h3>orthofisher</h3>
+        <p class="software-card-desc">orthofisher searches proteomes for a predetermined set of orthologs using HMMsearch. It classifies genes as single-copy, multi-copy, or absent and produces sequence files and copy-number summaries for phylogenetic analysis and comparisons of gene families across genomes.</p>
+        <div class="software-card-buttons"> <a aria-label="orthofisher · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/orthofisher/">Documentation</a> <a aria-label="orthofisher · Publication PDF" class="cta-button secondary" href="publication_pdfs/2021_Steenwyk_and_Rokas_G3.pdf">Publication PDF</a> <a aria-label="orthofisher · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/orthofisher">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="orthofisher project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="orthofisher logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/orthofisher_full_logo-6e9aae83-600.webp" srcset="assets/images/optimized/orthofisher_full_logo-6e9aae83-200.webp 200w, assets/images/optimized/orthofisher_full_logo-6e9aae83-400.webp 400w, assets/images/optimized/orthofisher_full_logo-6e9aae83-600.webp 600w" width="1182"/> <p class="software-card-context"> orthofisher conducts automated HMMsearches among a set of proteomes using a predetermined set of orthologs. Sequence similarity searches classify results as multi-copy, single-copy, or absent in a given genome. For the purposes of phylogenomics/phylogenetics, multi-fasta files are generated for all sequences as well as those that are single-copy; for gene family copy number determination, easily parsed output files contain absolute copy number of hits from the sequence similarity search. </p> <div class="software-card-badges"> <a href="https://github.com/JLSteenwyk/orthofisher/actions"><img alt="Build" decoding="async" loading="lazy" src="https://img.shields.io/github/actions/workflow/status/JLSteenwyk/orthofisher/ci.yml?branch=main"/></a> <a href="https://codecov.io/gh/jlsteenwyk/orthofisher"><img alt="Coverage" decoding="async" loading="lazy" src="https://codecov.io/gh/JLSteenwyk/orthofisher/branch/main/graph/badge.svg?token=7LYMLHDL9D"/></a> <a href="https://github.com/jlsteenwyk/orthofisher/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/orthofisher"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/orthofisher"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/orthofisher?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://pypi.org/project/orthofisher/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/orthofisher"/></a> <a href="https://academic.oup.com/g3journal/article/11/9/jkab250/6321954"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1093/g3journal/jkab250.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="treehouse">
+        <h3>treehouse</h3>
+        <p class="software-card-desc">treehouse is a graphical application for extracting subtrees from large phylogenies. Supply a list of tip names and a tree of interest, or choose a tree from its database, then download the resulting subtree as a PDF or Newick file.</p>
+        <div class="software-card-buttons"> <a aria-label="treehouse · Publication PDF" class="cta-button primary" href="publication_pdfs/2019_Steenwyk_and_Rokas_BMC_Research_Notes.pdf">Publication PDF</a> <a aria-label="treehouse · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/treehouse">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="treehouse project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="treehouse logo" class="software-card-logo" decoding="async" height="275" loading="lazy" sizes="155px" src="assets/images/optimized/treehouse_logo-15e13ea3-600.webp" srcset="assets/images/optimized/treehouse_logo-15e13ea3-200.webp 200w, assets/images/optimized/treehouse_logo-15e13ea3-400.webp 400w, assets/images/optimized/treehouse_logo-15e13ea3-600.webp 600w" width="625"/> <p class="software-card-context"> Sometimes phylogenies are so large it is challenging to determine the relationships among a subset of taxa. To remedy this issue, <i>treehouse</i>, a user friendly GUI app, allows users to obtain subtrees from larger phylogenies. To obtain subtrees, upload a list of tip names in the desired subtree from an inputted phylogeny or a phylogeny from the <i>treehouse</i> database. Thereafter, users can download a pdf or newick file of the subtree of interest. </p> <div class="software-card-badges"> <a href="https://github.com/jlsteenwyk/treehouse/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/treehouse"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://bmcresnotes.biomedcentral.com/articles/10.1186/s13104-019-4577-5"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1186/s13104-019-4577-5.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="ggpubfigs">
+        <h3>ggpubfigs</h3>
+        <p class="software-card-desc">ggpubfigs is an R package for preparing figures for publications and presentations. It provides customized themes and colorblind-friendly palettes to support accessible scientific communication, and welcomes contributions of additional themes and palettes from the research community.</p>
+        <div class="software-card-buttons"><a aria-label="ggpubfigs · Documentation" class="cta-button primary" href="https://jlsteenwyk.com/ggpubfigs/">Documentation</a> <a aria-label="ggpubfigs · Publication PDF" class="cta-button primary" href="publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf">Publication PDF</a> <a aria-label="ggpubfigs · Source Code" class="cta-button tertiary" href="https://github.com/JLSteenwyk/ggpubfigs">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="ggpubfigs project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="ggpubfigs logo" class="software-card-logo" decoding="async" height="500" loading="lazy" sizes="155px" src="assets/images/optimized/ggpubfigs_logo-cf8be5c0-600.webp" srcset="assets/images/optimized/ggpubfigs_logo-cf8be5c0-200.webp 200w, assets/images/optimized/ggpubfigs_logo-cf8be5c0-400.webp 400w, assets/images/optimized/ggpubfigs_logo-cf8be5c0-600.webp 600w" width="1538"/> <p class="software-card-context"> Creating publication ready figures can increases figure accessibility and improve science communication. Here, I present ggpubfigs, an R package with customized themes and colorblind friendly color palettes to help create publication (or presentation) ready figures. Please contact me if you would like to contribute a theme or color palette! </p> <div class="software-card-badges"> <a href="https://github.com/jlsteenwyk/ggpubfigs/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/jlsteenwyk/ggpubfigs"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://journals.asm.org/doi/10.1128/MRA.00871-21"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1128/MRA.00871-21.svg"/></a> </div> </details>
+      </article>
+      </div>
+    </section>
+    <section id="more-software">
+      <h2>Other tools</h2>
+      <ul class="compact-tools">
+      <li id="clustkit"><b>ClustKIT</b><span>Protein sequence clustering</span><a class="inline-link" href="https://jlsteenwyk.com/clustkit/" aria-label="ClustKIT documentation">Documentation <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a><a class="inline-link" href="https://github.com/JLSteenwyk/clustkit" aria-label="ClustKIT source code">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+      <li id="gokit"><b>gokit</b><span>Gene Ontology enrichment</span><a class="inline-link" href="https://jlsteenwyk.com/gokit/" aria-label="gokit documentation">Documentation <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a><a class="inline-link" href="https://github.com/JLSteenwyk/gokit" aria-label="gokit source code">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+      <li id="selkit"><b>selkit</b><span>Selection analysis in Python</span><a class="inline-link" href="https://jlsteenwyk.com/selkit/" aria-label="selkit documentation">Documentation <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a><a class="inline-link" href="https://github.com/JLSteenwyk/selkit" aria-label="selkit source code">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+      <li id="treeml"><b>treeml</b><span>Machine learning with phylogenies</span><a class="inline-link" href="https://jlsteenwyk.com/treeml/" aria-label="treeml documentation">Documentation <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a><a class="inline-link" href="https://github.com/JLSteenwyk/treeml" aria-label="treeml source code">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+      <li id="gh-skyline-python"><b>gh-skyline-python</b><span>3D models of GitHub contributions</span><a class="inline-link" href="https://jlsteenwyk.com/gh-skyline-python/" aria-label="gh-skyline-python documentation">Documentation <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a><a class="inline-link" href="https://github.com/JLSteenwyk/gh-skyline-python" aria-label="gh-skyline-python source code">Source code <svg class="icon icon-out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 18.5l13-13m-11 0h11v11"/></svg></a></li>
+      </ul>
+    </section>
+    <section id="collaborations">
+      <h2>Collaborations</h2>
+      <p class="section-note">Software development led by other teams.</p>
+      <div class="project-grid">
+      <article class="software-card" id="orthoflow">
+        <h3>Orthoflow</h3>
+        <p class="software-card-desc">Orthoflow runs end-to-end phylogenomic analyses from multiple input formats with a single command. It supports supermatrix and supertree approaches, bringing workflow execution, programming, and data handling together for researchers conducting phylogenetic analyses.</p>
+        <div class="software-card-buttons"> <a aria-label="Orthoflow · Documentation" class="cta-button primary" href="https://rbturnbull.github.io/orthoflow/">Documentation</a> <a aria-label="Orthoflow · Publication PDF" class="cta-button secondary" href="https://www.researchsquare.com/article/rs-3699210/v1">Publication PDF</a> <a aria-label="Orthoflow · Source Code" class="cta-button tertiary" href="https://github.com/rbturnbull/orthoflow">Source Code</a> </div>
+        <details class="software-project-details"> <summary aria-label="Orthoflow project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="Orthoflow logo" class="software-card-logo" decoding="async" height="142" loading="lazy" sizes="155px" src="assets/images/optimized/orthoflow_logo-c419d864-284.webp" srcset="assets/images/optimized/orthoflow_logo-c419d864-200.webp 200w, assets/images/optimized/orthoflow_logo-c419d864-284.webp 284w" width="284"/> <p class="software-card-context"> Led by <a href="https://hverbruggen.github.io/">Heroen Verbruggen</a>. The development, maintenance, and execution of phylogenomic workflows is challenging, requiring programming, data management skills, and familiarity with changing best practices. We introduce Orthoflow, a software wherein a single command automatically conducts end-to-end phylogenomic analysis using supermatrix and supertree methods from multiple input data formats. Orthoflow increases the accessibility of researchers to conduct rigorous phylogenomic analysis flexibly. </p> <div class="software-card-badges"> <a href="https://github.com/rbturnbull/orthoflow/actions/workflows/docs.yml/badge.svg"><img alt="Docs" decoding="async" loading="lazy" src="https://github.com/rbturnbull/orthoflow/actions/workflows/docs.yml/badge.svg"/></a> <a href="https://github.com/rbturnbull/orthoflow/graphs/contributors"><img alt="Contributors" decoding="async" loading="lazy" src="https://img.shields.io/github/contributors/rbturnbull/orthoflow"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> <a href="https://pepy.tech/badge/orthoflow"><img alt="Downloads" decoding="async" loading="lazy" src="https://static.pepy.tech/personalized-badge/orthoflow?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=PyPi%20Downloads"/></a> <a href="https://www.apache.org/licenses/LICENSE-2.0"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"/></a> <a href="https://pypi.org/project/orthoflow/"><img alt="Python Version" decoding="async" loading="lazy" src="https://img.shields.io/pypi/pyversions/orthoflow"/></a> <a href="https://www.researchsquare.com/article/rs-3699210/v1"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.21203/rs.3.rs-3699210.svg"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="solu">
+        <h3>Solu</h3>
+        <p class="software-card-desc">Solu is a cloud-based platform for real-time genomic surveillance. It integrates new sequencing data, detects encoded antimicrobial resistance genes, and supports continuous monitoring through workflows designed around healthcare providers’ infrastructure, expertise, and data-security needs.</p>
+        <div class="software-card-buttons"> <a aria-label="Solu · Publication PDF" class="cta-button primary" href="https://jlsteenwyk.com/publication_pdfs/2025_Saratto_etal_BMC_Bioinformatics.pdf">Publication PDF</a> <a aria-label="Solu · Platform" class="cta-button tertiary" href="https://www.solugenomics.com/">Platform</a> </div>
+        <details class="software-project-details"> <summary aria-label="Solu project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="Solu logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/solu_logo-1dfcd5ab-600.webp" srcset="assets/images/optimized/solu_logo-1dfcd5ab-200.webp 200w, assets/images/optimized/solu_logo-1dfcd5ab-400.webp 400w, assets/images/optimized/solu_logo-1dfcd5ab-600.webp 600w" width="1182"/> <p class="software-card-context"> Led by <a href="https://www.solugenomics.com/">Solu Genomics</a>. Solu is a cloud-based platform for real-time genomic surveillance, addressing challenges in infrastructure, expertise, and data security. Designed for continuous integration of new sequencing data, it ensures user-friendly and privacy-focused operations, meeting healthcare providers’ needs. Solu’s also detects encoded antimicrobial resistance genes. </p> <div class="software-card-badges"> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://www.biorxiv.org/content/10.1101/2024.05.30.596434v2"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1101/2024.05.30.596434.svg"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> </div> </details>
+      </article>
+      <article class="software-card" id="lvbrs">
+        <h3>LVBRS</h3>
+        <p class="software-card-desc">LVBRS, the Latch Verified Bulk RNA-Seq toolkit, runs bulk RNA-sequencing workflows in the cloud. It takes raw reads through analysis, differential expression, and functional enrichment, helping researchers focus on biological interpretation while the platform handles processing and data management.</p>
+        <div class="software-card-buttons"> <a aria-label="LVBRS · Publication PDF" class="cta-button primary" href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1">Publication PDF</a> </div>
+        <details class="software-project-details"> <summary aria-label="LVBRS project details">Project details<svg aria-hidden="true" class="icon icon-plus" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M12 4v16M4 12h16"></path></svg></summary><img alt="LVBRS logo" class="software-card-logo" decoding="async" height="591" loading="lazy" sizes="155px" src="assets/images/optimized/lvbrs_logo-317fc0d2-600.webp" srcset="assets/images/optimized/lvbrs_logo-317fc0d2-200.webp 200w, assets/images/optimized/lvbrs_logo-317fc0d2-400.webp 400w, assets/images/optimized/lvbrs_logo-317fc0d2-600.webp 600w" width="1182"/> <p class="software-card-context"> Led by <a href="https://latch.bio/">LatchBio</a>. Analysis of Bulk RNA-Seq data, differential expression analysis, and functional enrichment requires processing and handling diverse data types. The LVBRS toolkit (the Latch Verified Bulk RNA-Seq toolkit) conducts end-to-end analysis, differential expression, and functional enrichment analysis from raw reads from Bulk RNA-Sequencing experiments using a cloud-based framework. LVBRS enables researchers to focus on interpretation of biological data, not processing, file handling, data management, and resource allocation. </p> <div class="software-card-badges"> <a href="https://lbesson.mit-license.org/"><img alt="License" decoding="async" loading="lazy" src="https://img.shields.io/badge/License-MIT-blue.svg"/></a> <a href="https://www.biorxiv.org/content/10.1101/2022.11.10.516016v1"><img alt="DOI" decoding="async" loading="lazy" src="https://zenodo.org/badge/DOI/10.1101/2022.11.10.516016.svg"/></a> <a href="https://bsky.app/profile/jlsteenwyk.bsky.social" rel="noopener noreferrer" target="_blank"><img alt="Bluesky" decoding="async" loading="lazy" src="https://img.shields.io/badge/Bluesky-0285FF?logo=bluesky&amp;logoColor=fff"/></a> </div> </details>
+      </article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer">
+  <div class="wrap footer-row">
+    <span class="copyright">© <span class="current-year"></span> Jacob L. Steenwyk</span>
+    <nav aria-label="Profiles and contact">
+      <a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/JLSteenwyk">GitHub</a>
+      <a href="https://bsky.app/profile/jlsteenwyk.bsky.social">Bluesky</a>
+      <a href="https://www.linkedin.com/in/jlsteenwyk/">LinkedIn</a>
+      <a href="https://www.researchgate.net/profile/Jacob_Steenwyk">ResearchGate</a>
+      <a href="https://twitter.com/jlsteenwyk">Twitter</a>
+      <a href="contact.html">Email</a>
+    </nav>
+    <a class="back-top" href="#Top">Top <svg class="icon icon-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</footer>
+</body>
 </html>

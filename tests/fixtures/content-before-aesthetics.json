@@ -191,6 +191,7 @@
         "https://bsky.app/profile/jlsteenwyk.bsky.social",
         "https://github.com/JLSteenwyk/ggpubfigs",
         "https://github.com/jlsteenwyk/ggpubfigs/graphs/contributors",
+        "https://jlsteenwyk.com/ggpubfigs/",
         "https://journals.asm.org/doi/10.1128/MRA.00871-21",
         "https://lbesson.mit-license.org/",
         "publication_pdfs/2021_Steenwyk_and_Rokas_Microbiology_Resource_Announcements.pdf"
@@ -387,7 +388,7 @@
     {
       "authors": "95. van Rhijn, N., E. Gan, P. Hepo-oja, X. Wang, J. Li, S. Duggan, D. Firer, L. Alsharqi, H. Gifford, <strong>J.L. Steenwyk</strong>, A.P. Brackin, A. Abdolrasouli, A.M. Borman, C.A. Cuomo, M.C. Fisher, D. Armstrong-James, R.A. Farrer, J. Usher, &amp; J. Rhodes (2026).",
       "title": "<a href=\"https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1\">The Antarctic marine microplastics reveals environmental persistence and rapid evolution of <i>Candida auris</i>.</a>",
-      "status": "<strong><i>bioRxiv.</i></strong>. DOI: 10.64898/2026.03.13.711634.",
+      "status": "<strong><i>bioRxiv.</i></strong> DOI: 10.64898/2026.03.13.711634.",
       "links": [
         "https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1"
       ],
@@ -409,7 +410,7 @@
     {
       "authors": "94. Li, N., <strong>J.L. Steenwyk</strong>, S. O’Donnell, E. Gluck-Thaler, S.M. Kane, D.M. Geiser, &amp; F.N. Martin (2026).",
       "title": "<a href=\"publication_pdfs/2026_Li_etal_BMC_Genomics.pdf\">Assembling telomere-to-telomere genomes of <i>Fusarium oxysporum</i> f. sp. <i>lactucae</i> provides a roadmap for studying genome and phenotype evolution.</a>",
-      "status": "<strong><i>BMC Genomics</i></strong>. DOI: 10.21203/rs.3.rs-8100147.<br>",
+      "status": "<strong><i>BMC Genomics</i></strong>. DOI: 10.1186/s12864-026-12744-5.<br>",
       "links": [
         "publication_pdfs/2026_Li_etal_BMC_Genomics.pdf"
       ],
@@ -420,11 +421,11 @@
       "badges": [
         [
           "dimensions",
-          "10.21203/rs.3.rs-8100147"
+          "10.1186/s12864-026-12744-5"
         ],
         [
           "altmetric",
-          "doi: 10.21203/rs.3.rs-8100147"
+          "doi: 10.1186/s12864-026-12744-5"
         ]
       ]
     },
@@ -453,10 +454,10 @@
     },
     {
       "authors": "92. Ros-Rocher, N., J. Reyes-Rivera, U. Horo, C. Combredet, Y. Foroughijabbari, B.T. Larson, M.C. Coyle, E.A.T. Houtepen, M.J.A. Vermeij, N. King, <strong>J.L. Steenwyk</strong>, &amp; T. Brunet (2026).",
-      "title": "<a href=\"publication_pdfs/2026_Ros-Rocher_etal_Nature.pdf\">Clonal-aggregative multicellularity entrained by salinity in one of the closest relatives of animals.</a>",
+      "title": "<a href=\"publication_pdfs/2026_%20Ros-Rocher_and_Reyes-Rivera_etal_Nature.pdf\">Clonal-aggregative multicellularity tuned by salinity in a choanoflagellate.</a>",
       "status": "<strong><i>Nature</i></strong>. DOI: 10.1038/s41586-026-10137-y.<br>",
       "links": [
-        "publication_pdfs/2026_Ros-Rocher_etal_Nature.pdf",
+        "publication_pdfs/2026_%20Ros-Rocher_and_Reyes-Rivera_etal_Nature.pdf",
         "https://www.nature.com/articles/d41586-026-00292-7"
       ],
       "bold": [
@@ -870,10 +871,10 @@
     },
     {
       "authors": "73. Pinzan, C.F., C. Valero, P.A. de Castro, J. Luiz da Silva, K. Earle, H. Liu, M.A.C. Horta, O. Kniemeyer, T. Krüger, A. Pschibul, D.N. Cömert, T. Heinekamp, A.A. Brakhage, <strong>J.L. Steenwyk</strong>, M.E. Mead, N. Hermsdorf, S.G. Filler, N.G. da Rosa-Garzon, E. Delbaje, M.J. Bromley, H. Cabral, C. Diehl, C.B. Angeli, G. Palmisano, A.S. Ibrahim, D.C. Rinker, T.J.C. Sauters, K. Steffen, A. Gumilang, A. Rokas^, S. Gago^, &amp; T.F. dos Reis^, G.H. Goldman^ (2024).",
-      "title": "<a href=\"/publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf\"><i>Aspergillus fumigatus</i> conidial surface-associated proteome reveals factors for fungal evasion and host immunity modulation.</a>",
+      "title": "<a href=\"publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf\"><i>Aspergillus fumigatus</i> conidial surface-associated proteome reveals factors for fungal evasion and host immunity modulation.</a>",
       "status": "<strong><i>Nature Microbiology</i></strong>. DOI: 10.1038/s41564-024-01782-y.",
       "links": [
-        "/publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf"
+        "publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf"
       ],
       "bold": [
         "J.L. Steenwyk",
@@ -892,10 +893,10 @@
     },
     {
       "authors": "72. Zhang, W., Y. Fan, W. Deng, Y. Chen, S. Wang, S. Kang, <strong>J.L. Steenwyk</strong>, M. Xiang, &amp; X. Liu (2024).",
-      "title": "<a href=\"/publication_pdfs/2024_Zhang_etal_mBio.pdf\">Characterization of Genome-wide Phylogenetic Conflict Uncovers Evolutionary Modes of Carnivorous Fungi.</a>",
+      "title": "<a href=\"publication_pdfs/2024_Zhang_etal_mBio.pdf\">Characterization of Genome-wide Phylogenetic Conflict Uncovers Evolutionary Modes of Carnivorous Fungi.</a>",
       "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mbio.02133-24.",
       "links": [
-        "/publication_pdfs/2024_Zhang_etal_mBio.pdf"
+        "publication_pdfs/2024_Zhang_etal_mBio.pdf"
       ],
       "bold": [
         "J.L. Steenwyk",
@@ -1918,11 +1919,11 @@
       "badges": [
         [
           "dimensions",
-          "10.1101/2020.06.28.176479"
+          "10.1128/MRA.00856-20"
         ],
         [
           "altmetric",
-          "doi: 10.1101/2020.06.28.176479"
+          "doi: 10.1128/MRA.00856-20"
         ]
       ]
     },
@@ -2344,11 +2345,11 @@
       "badges": [
         [
           "dimensions",
-          "10.3389/fmicb.2019.00285"
+          "10.1128/mSphere.00018-19"
         ],
         [
           "altmetric",
-          "doi: 10.3389/fmicb.2019.00285"
+          "doi: 10.1128/mSphere.00018-19"
         ]
       ]
     },
