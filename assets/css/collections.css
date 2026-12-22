@@ -189,3 +189,33 @@
   .post-list p { margin-top: .5rem; }
   .tutorial pre { padding: .85rem; }
 }
+
+/* Science & Art */
+.science-art .collection-head { padding-bottom: 1rem; }
+.art-jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.7rem; font-size: .96rem; padding-bottom: 1.5rem; }
+.art-jumps a { padding-block: .32rem; }
+.plate, .art-spread { padding-block: clamp(2rem, 5vw, 4.8rem); border-top: 1px solid var(--line); }
+.plate { display: grid; grid-template-columns: 57% 1fr; align-items: center; gap: 7%; }
+.plate > figure { grid-area: 1/1; }
+.plate.reverse { grid-template-columns: 1fr 52%; }
+.plate.reverse > figure { grid-area: 1/2; }
+.plate-copy p, .art-spread p { max-width: 59ch; margin-top: 1rem; line-height: 1.7; }
+.plate-copy > a, .art-spread > a { display: inline-block; margin-top: 1.55rem; }
+.enlarge { display: block; cursor: zoom-in; }
+.enlarge img { display: block; width: 100%; }
+.science-art figcaption { font-size: .91rem; color: var(--muted); margin-top: .7rem; }
+.animal-pair, .issue-shelf { display: grid; gap: 2rem 2.5%; grid-template-columns: repeat(2, minmax(0,1fr)); margin-top: 2rem; }
+.issue-shelf { grid-template-columns: repeat(5,minmax(0,1fr)); align-items: start; }
+.issue-shelf .cover { width: 100%; font-size: .97rem; }
+.issue-shelf .cover span { margin-top: .4rem; }
+@media (max-width: 870px) {
+  .issue-shelf { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 780px) {
+  .plate, .plate.reverse { display: flex; flex-direction: column; align-items: stretch; gap: 1.5rem; }
+  .art-jumps { gap: .25rem 1.2rem; }
+}
+@media (max-width: 620px) {
+  .animal-pair { grid-template-columns: 1fr; }
+  .issue-shelf { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 5%; }
+}

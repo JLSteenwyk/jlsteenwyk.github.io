@@ -27,6 +27,19 @@ The interactive figure under **My research → AI for science** groups observati
 
 The inline SVG is static so the plot displays without a build step, network request or script. The checkbox changes the marks and legend using CSS. In browsers without support for the selector, the base plot, description and CSV remain available. If the data change, update the points, key, text and accessible description together. The portfolio test checks the coordinates and counts against the CSV.
 
+## Software examples
+
+The Software page presents four examples before the logo directory. Each control group uses native radios. Keep the heading, graphic, caption, description, project links and optional project details in the same reading order on desktop and mobile.
+
+- Iris plots petal length and width in centimeters from the same 150 records linked above. The two views in [petal-dimensions.svg](assets/images/portfolio/petal-dimensions.svg) use identical positions. The second view includes species labels and distinct markers. The tests compare every position to the CSV.
+- ClipKIT illustrates one trimming strategy on a fixed four-row simulated alignment. Original column numbers stay visible in both views.
+- PhyKIT uses [the same 90-tip tree](assets/images/portfolio/fungi.svg) as the Genomics dialog. The four views show all tips, two genera and the remaining species.
+- BioKIT compares two simulated assemblies with the same total length. Each shows the N50 fragment and its position in the sorted assembly.
+
+## Science & Art
+
+Use the gallery originals, including their original aspect ratios, for the stories on [Science & Art](science-art.html). Keep the five issue covers linked to the same PDFs as the Publications sidebar. The artwork at the top of the homepage opens the original image. Its caption links to the art page and to the article in *Yeast*.
+
 ## Review
 
 Run the repository tests. Check small screens and zoom, keyboard focus, a no-script visit, the menu and both chart states. Inspect the figure in grayscale. Preserve stable links, local-only search terms and existing analytics exclusions. See the [maintenance notes](README.md) for archive and software conventions.
