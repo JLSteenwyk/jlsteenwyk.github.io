@@ -120,8 +120,8 @@ test('all software entries have named, local logo links to the right project in 
     assert.equal(entries.length, 20);
     assert.ok(doc.querySelector('.page-head .lead').textContent.includes(entries.length + ' tools'));
     assert.deepEqual(links.map(a => a.hash), entries.map(entry => '#' + entry.id));
-    assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 3);
-    assert.ok(doc.querySelector('.page-head a[href="#all-tools"]'));
+    assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 4);
+    assert.ok(doc.querySelector('.directory > #all-tools:first-child'));
     const sources = new Set();
     for (const [i, link] of links.entries()) {
       const entry = entries[i];
@@ -335,14 +335,15 @@ test('news filtering hides the corresponding empty year headings', () => {
   } finally { window.close(); }
 });
 
-test('all four examples come before the logo index and have keyboard-selectable views', () => {
+test('the logo index leads and all four interactive examples open on request', () => {
   const dom = read('software');
   try {
     const doc = dom.window.document;
-    assert.ok(doc.querySelector('#featured ~ #all-tools'));
+    assert.ok(doc.querySelector('#all-tools + #featured'));
     assert.ok(doc.querySelector('h2#featured-title'));
     for (const [name, count] of [['iris', 2], ['ClipKIT', 2], ['PhyKIT', 4], ['BioKIT', 2]]) {
       const demo = doc.querySelector('#' + name + ' figure.demo');
+      assert.ok(demo.closest('details.software-project-details:not([open])'), name);
       const inputs = [...demo.querySelectorAll('fieldset input[type=radio]')];
       assert.equal(inputs.length, count);
       assert.equal(new Set(inputs.map(x => x.name)).size, 1);

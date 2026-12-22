@@ -1,14 +1,5 @@
 /* The examples use native radio groups. The default view stays readable without :has(). */
-#featured, #featured .project-grid { margin-top: 0; }
-#featured article { min-width: 0; padding-top: 1.45rem; }
-#featured h3 { margin-bottom: .5rem; }
-@supports (grid-template-rows: subgrid) {
-  @media (min-width: 741px) {
-    #featured article { grid-row: span 5; }
-  }
-}
-.directory-title { margin: var(--section) 0 1.7rem; }
-.tool-index { scroll-margin-top: .8rem; }
+#featured article { min-width: 0; }
 .demo { min-width: 0; margin: 0 0 1rem; }
 .demo fieldset { border: 0; min-width: 0; display: none; flex-wrap: wrap; gap: .1rem 1.35rem; }
 .demo label { position: relative; cursor: pointer; }
@@ -32,10 +23,8 @@
   display: grid; align-items: center; justify-items: center; margin-block: .8rem;
   min-height: 12.5rem; width: 100%; aspect-ratio: 436/240; container-type: inline-size;
 }
-.demo figcaption { font-size: .95rem; line-height: 1.5; min-height: 4.5em; color: var(--body); max-width: 61ch; }
+.demo figcaption { font-size: .95rem; line-height: 1.5; color: var(--body); max-width: 61ch; }
 .demo img { display: block; width: 100%; }
-#featured .software-card-desc { font-size: .96rem; line-height: 1.58; color: var(--muted); }
-#featured .software-card-buttons { margin-top: .65rem; }
 .alignment {
   display: grid; grid-template-columns: 1.6rem repeat(var(--sites), minmax(0,1fr));
   gap: 3px; max-width: min(100%, calc(3rem + var(--sites) * 9.5cqw)); margin: auto;
@@ -68,7 +57,6 @@
 }
 @media (max-width: 740px) {
   .demo-visual { max-width: 32rem; margin: .5rem auto .9rem; }
-  .demo figcaption { min-height: 0; }
 }
 @media (max-width: 400px) {
   .demo fieldset { column-gap: .7rem; }
