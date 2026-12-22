@@ -134,7 +134,11 @@ test('the profile leads with research and keeps former affiliations out of curre
   const home = read('index'), contact = read('contact', true), cv = read('curriculum_vitae');
   try {
     const doc = home.window.document, reach = contact.window.document;
-    assert.match(doc.querySelector('h1').textContent, /genome evolution/i);
+    assert.match(doc.querySelector('h1').textContent, /genomics, AI & tool building/i);
+    const topics = [...doc.querySelectorAll('.topic summary')].map(el => el.textContent.replace(/^\d+/, '').trim());
+    assert.deepEqual(topics, ['Genomics', 'AI for science', 'Open-source tools']);
+    assert.equal(doc.querySelectorAll('.topic[open]').length, 0);
+    assert.match(doc.querySelector('.pick[href="https://arxiv.org/abs/2604.09554"]').textContent, /LABBench2.*Preprint/s);
     assert.doesNotMatch(doc.querySelector('h1').textContent, /Steenwyk/);
     for (const page of [doc, reach]) assert.doesNotMatch(page.documentElement.outerHTML, /berkeley/i);
     const person = JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
