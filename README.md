@@ -6,13 +6,13 @@ The seven primary pages use assets/css/portfolio.css and assets/js/portfolio.js.
 
 ## Layout and type
 
-The content column is at most 1,216 px wide. The homepage introduces genomics, AI and tool building alongside the pixel portrait from images/17225603.jpeg. The Contact page and social previews use the same square image. The name sits in the shared masthead. At 740 px and below, the portrait follows the introduction. At 870 px and below, the menu becomes a disclosure. Without JavaScript the links remain in view.
+The content column is at most 1,216 px wide. The homepage introduces genomics, AI and tool building with an interactive example from Iris. The masthead uses the original square portrait from images/17225603.jpeg. On Contact the portrait appears in the profile, so the masthead uses the small site mark. At 870 px and below, the menu becomes a disclosure. Without JavaScript the links remain in view.
 
 The fonts are local copies of Newsreader and DM Sans with their licenses in assets/fonts/portfolio. Use the variables at the top of the stylesheet for typography, spacing and color. Preserve underlines in body text, visible keyboard focus, zoom and reduced-motion behavior.
 
 ## Maintaining content
 
-- **Home.** Keep the four links under Selected software and the detailed directory consistent. The interactive figure under Genomics uses a vector drawing of the [published PhyKIT example](https://github.com/JLSteenwyk/PhyKIT/blob/958e31f/docs/data/Steenwyk_etal_mBio_2019_EOG091N44MS.tre) from [Steenwyk et al. (2019)](https://doi.org/10.1128/mBio.00925-19). The diagram preserves the branching pattern. The lengths are illustrative. The full-size view uses the SVG fragment identifiers to highlight groups.
+- **Home.** Keep the four homepage software links and the detailed directory consistent. The Iris chart and its data sources are documented in [the design guide](DESIGN.md#iris-figure). The interactive figure under Genomics uses a vector drawing of the [published PhyKIT example](https://github.com/JLSteenwyk/PhyKIT/blob/958e31f/docs/data/Steenwyk_etal_mBio_2019_EOG091N44MS.tre) from [Steenwyk et al. (2019)](https://doi.org/10.1128/mBio.00925-19). The diagram preserves the branching pattern. The lengths are illustrative. The full-size view uses the SVG fragment identifiers to highlight groups.
 - **Publications.** Each article has a stable ID, year, type and PDF flag. Keep full author lists in the document, including the initially open details element for long lists. Update the DOI in the visible citation, copy button and citation badges together. The badge providers load only when a reader requests metrics. The search covers names, titles, journals and DOIs without writing the query to the address bar.
 - **News.** Each year heading immediately precedes its story group. Each news item has a year attribute, date, headline and source.
 - **Software.** Preserve anchor IDs on existing tools. Use the exact published path and capitalization for project links. Feature Iris, ClipKIT, PhyKIT and BioKIT in the same order as on the homepage. Aura is listed under Other tools.
@@ -26,4 +26,4 @@ Run `npm ci` with the repository lockfile, then `npm test`. The regression tests
 
 Include assets/js/analytics.js once in the head of a new public portfolio page. The script runs only on jlsteenwyk.com. Do not tag redirects, the portal, Capo or editors with a local-only content security policy. Preserve stable paths and named anchors when editing or reordering sections.
 
-The earlier design notes are in [DESIGN.md](DESIGN.md). The original template’s notice is in [README.txt](README.txt).
+[DESIGN.md](DESIGN.md) covers the current portfolio. The [archived theme notes](docs/archive/biophilic-theme.md) describe the earlier design. The original template’s notice is in [README.txt](README.txt).

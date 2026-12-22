@@ -1,206 +1,30 @@
-# Biophilic Theme — Design System Documentation
+# Jacob L. Steenwyk’s portfolio
 
-## Overview
+The [homepage](index.html) introduces genomics, AI and tool building. A visitor should be able to try one example, read a paper and find a tool directly. Use the researcher’s own work for illustrations. Give figures enough room for their labels and put the explanation beside the evidence.
 
-The **Biophilic** theme is a "Nature-Tech Hybrid" aesthetic that pairs modern tech clarity with calming natural cues.
+## Layout
 
----
+- The site is static HTML. Use local assets and relative links so the pages also work from disk. The seven main pages share [portfolio.css](assets/css/portfolio.css).
+- Keep the name in the masthead beside the original square pixel portrait. On Contact the larger portrait appears in the profile, so the header uses the site mark. Keep the portrait separate from scientific diagrams.
+- The homepage is up to 1,140 px wide. A short introduction leads into a botanical illustration, a plot and its question. On narrow screens, show the question before the plot and give the axes the full width.
+- Put Software and Publications next to each other on wide screens and stack them on phones. Keep the four direct project links in order and link to the full directory from the section heading. Give readers a venue, year and file format or preprint label for each paper.
+- Research topics use native disclosures. The interactive tree belongs in Genomics. Its source paper remains available without JavaScript.
+- Section pages use up to 1,216 px. Keep all 20 software logos aligned and retain the publication search, filters and journal covers. On mobile, preserve the original menu order.
 
-## 1. Color Palette (Design Tokens)
+## Type and color
 
-| Token | Hex | Usage |
-|---|---|---|
-| **Base background** | `#f6f4f0` | Page bg — warm off-white / fog |
-| **Surface** | `#ffffff` | Cards, inputs, panels |
-| **Subtle surface** | `#efeee9` | Footer, secondary bg |
-| **Text primary** | `#2c3029` | Body copy (deep charcoal/ink) |
-| **Text secondary** | `#3a3d37` | Paragraphs, body text |
-| **Heading ink** | `#1e2b1a` | Headings — darkest green-ink |
-| **Moss green** | `#4a6741` | Primary accent — buttons, links hover, borders |
-| **Forest green** | `#3d7a56` | Gradient endpoint for primary actions |
-| **Glacier blue** | `#3a6b80` | Secondary accent — links, ocean cue |
-| **Muted green** | `#6b7c5e` | Tertiary buttons |
-| **Muted text** | `#6b7264` | Copyright, captions |
+Use the local Newsreader family for headings, paper titles and the signature. DM Sans carries prose, controls, navigation and chart labels. The serif headline introduces the research interests in one line where space allows. On phones break before the ampersand. Set paper titles at 1.3 line height or greater and give longer prose room to breathe.
 
-### WCAG Contrast Ratios (AA minimum = 4.5:1)
+The variables in the shared stylesheet define the palette. Paper white (#faf9f4) ties the figure plate to the rest of the page. Use deep green (#172e2d) for headings, #364946 for reading text, #576764 for secondary information and #006458 for links and controls. Reserve plot colors for measured distinctions. Use shape or text to carry the same meaning.
 
-- `#2c3029` on `#f6f4f0` → **10.2:1** (passes AAA)
-- `#3a3d37` on `#f6f4f0` → **7.8:1** (passes AAA)
-- `#4a6741` on `#f6f4f0` → **5.1:1** (passes AA)
-- `#3a6b80` on `#f6f4f0` → **4.7:1** (passes AA)
-- `#ffffff` on `#4a6741` → **5.1:1** (passes AA — button text)
+## Iris figure
 
----
+The [botanical illustration](assets/images/portfolio/iris-flower.svg) and [measurement table](assets/images/portfolio/iris.csv) come from Jacob L. Steenwyk’s [Iris](https://github.com/JLSteenwyk/iris) v2.1.0. The source is R. Fisher (1936), [Iris](https://doi.org/10.24432/C56C76), UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Iris reformatted the corrected table and added row identifiers.
 
-## 2. Typography
+The homepage groups observations by petal and sepal lengths in centimeters. The plot contains 123 positions for 150 flowers. Show overlaps distinguishes 99 singles, 21 pairs and 3 triples. The marks stay at their original coordinates. At a given position, equal lengths do not imply equal widths or species.
 
-### Font Pairing
+The inline SVG is static so the plot displays without a build step, network request or script. The checkbox changes the marks and legend using CSS. In browsers without support for the selector, the base plot, description and CSV remain available. If the data change, update the points, key, text and accessible description together. The portfolio test checks the coordinates and counts against the CSV.
 
-| Role | Font | Weight | Notes |
-|---|---|---|---|
-| **Headings** | Libre Baskerville | 700 (bold), 400 italic | Modern serif — editorial warmth |
-| **Body / UI** | Source Sans 3 | 400, 500, 600, 700 | Clean, highly legible sans-serif |
-| **Code** | JetBrains Mono / Fira Code | 400 | Monospace for code blocks |
+## Review
 
-### Type Scale
-
-| Element | Size | Line-height | Max-width |
-|---|---|---|---|
-| `h2` | 2.2em | 1.3 | — |
-| `h3` | 1.6em | 1.3 | — |
-| Body `p` | 1.05em | 1.75 | 72ch (hero lead) |
-| Hero tagline | 1.4em | inherit | — |
-
-### Rules
-
-- Generous `line-height: 1.75` for body text (readability)
-- `letter-spacing: -0.01em` on headings (editorial tightness)
-- Hero lead constrained to `max-width: 72ch` for readability
-- Heading underlines use a leaf-vein gradient (`#4a6741` → `#3a6b80` → transparent)
-
----
-
-## 3. Shape Language & Layout
-
-### Radii
-
-| Element | Radius |
-|---|---|
-| Cards / wrappers | `20px` |
-| Buttons (CTA) | `20px` |
-| Inputs | `10px` |
-| Portrait frame | `24px` (outer), `20px` (inner img) |
-| Images | `12–14px` |
-| Dropdowns | `12px` |
-| Publication pills | `16–20px` |
-| Theme selector | `18px` |
-
-### Shadows
-
-- **Ambient:** `0 8px 32px rgba(44,48,41,0.06)` — cards
-- **Elevated:** `0 16px 48px rgba(44,48,41,0.08)` — hero panels
-- **Hover lift:** `0 12px 36px rgba(44,48,41,0.14)` — interactive
-- **Button:** `0 8px 24px rgba(74,103,65,0.25)` — primary CTA
-
-### Organic Forms
-
-- Subtle paper-grain texture overlay via SVG fractal noise (`opacity: 0.028`)
-- Faint radial-gradient "nature wash" blobs in bg (green + blue, `opacity: 0.035`)
-- Rounded corners throughout (no sharp boxes)
-- HR dividers: gradient `transparent → moss → glacier → transparent`
-
----
-
-## 4. Component Usage
-
-### Buttons
-
-```html
-<!-- Primary (moss green) -->
-<a class="cta-button primary" href="#">View Publications</a>
-
-<!-- Secondary (glacier blue) -->
-<a class="cta-button secondary" href="#">Explore</a>
-
-<!-- Tertiary (muted green) -->
-<a class="cta-button tertiary" href="#">Software</a>
-
-<!-- Ghost / Quaternary (outline-like on light bg) -->
-<a class="cta-button quaternary" href="#">Learn More</a>
-```
-
-### Cards
-
-Content wrappers use `.wrapper` class — in biophilic theme they get:
-- Semi-transparent white bg (`rgba(255,255,255,0.55)`)
-- `backdrop-filter: blur(8px)` for subtle frosted effect
-- 1px border in `rgba(74,103,65,0.08)`
-- `border-radius: 20px`
-
-### Navigation
-
-- Header uses frosted `rgba(246,244,240,0.88)` with `backdrop-filter: blur(16px)`
-- Nav links are uppercase `Source Sans 3` with animated underline on hover
-- Underline uses gradient: moss green → glacier blue
-
-### Footer
-
-- Solid `#efeee9` background with subtle border-top
-- Social icons: white circles with green accent, invert on hover
-
-### Links
-
-- Default: `#3a6b80` (glacier blue) with subtle bottom border
-- Hover: transitions to `#4a6741` (moss green)
-- Focus: `2px solid #4a6741` outline with `3px` offset
-
----
-
-## 5. Motion Rules
-
-### Interactions
-
-| Interaction | Duration | Easing | Property |
-|---|---|---|---|
-| Button hover lift | 250ms | `ease` | `transform, box-shadow` |
-| Link color change | 250ms | `ease` | `color, border-color` |
-| Card hover | 300ms | `ease` | `transform, box-shadow` |
-| Image hover scale | 300ms | `ease` | `transform` |
-| Nav underline | 300ms | `ease` | `width` |
-
-### Scroll Reveal
-
-- `.wrapper`, `.feature-highlight`, `.publication-item` use `biophilic-fadeUp` animation
-- `0.6s ease-out` — subtle 24px upward slide with fade
-
-### Reduced Motion
-
-All animations are disabled when `prefers-reduced-motion: reduce`:
-
-```css
-@media (prefers-reduced-motion: reduce) {
-  body.biophilic-theme .wrapper,
-  body.biophilic-theme .feature-highlight,
-  body.biophilic-theme .publication-item {
-    animation: none;
-  }
-}
-```
-
-The site also has a global reduced-motion rule that kills all `animation-duration` and `transition-duration`.
-
----
-
-## 6. Before / After — Major Visual Changes
-
-| Element | Before (Glassmorphism default) | After (Biophilic) |
-|---|---|---|
-| **Background** | Dark gradient with animated color shift | Warm off-white `#f6f4f0` with faint grain |
-| **Text color** | White / light on dark | Dark charcoal `#2c3029` on light |
-| **Headings font** | Space Grotesk (geometric sans) | Libre Baskerville (editorial serif) |
-| **Body font** | Inter | Source Sans 3 |
-| **Accent colors** | Purple/pink gradient, electric blue | Moss green `#4a6741`, glacier blue `#3a6b80` |
-| **Header** | Dark frosted glass with blur | Light frosted parchment with blur |
-| **Cards/Wrappers** | Dark translucent glass panels | Light translucent panels with organic radii |
-| **Buttons** | Glass effect with ripple animation | Solid moss/glacier gradients with lift |
-| **Links** | Electric blue `#9ae6ff` with glow | Glacier blue with subtle underline |
-| **Footer** | Dark glass with glowing icons | Warm parchment with green icon circles |
-| **Shadows** | Heavy blue-purple glass shadows | Soft earth-toned ambient shadows |
-| **Motion** | Floating orbs, gradient shift, heavy animations | Subtle fade-up, hover lifts only |
-| **Texture** | Clean gradient background | Faint paper grain + nature color washes |
-| **Overall feel** | Futuristic, vibrant, high-energy | Calm, editorial, grounded, restorative |
-
-### Layout Adjustments
-
-- No layout or IA changes — same grid, same sections, same routes
-- Hero aurora ribbons hidden (replaced by nature-gradient banner bg)
-- Border radii slightly adjusted for organic feel (20px cards vs 24–26px glass)
-- Typography has more generous line-height (1.75 vs 1.6)
-
----
-
-## 7. Theme Activation
-
-Select **"Biophilic"** from the theme dropdown in the footer. The choice persists via `localStorage` under key `jlsteenwyk-theme`.
-
-Body class applied: `biophilic-theme`
+Run the repository tests. Check small screens and zoom, keyboard focus, a no-script visit, the menu and both chart states. Inspect the figure in grayscale. Preserve stable links, local-only search terms and existing analytics exclusions. See the [maintenance notes](README.md) for archive and software conventions.
