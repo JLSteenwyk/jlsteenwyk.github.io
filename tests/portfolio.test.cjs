@@ -181,7 +181,7 @@ test('the profile leads with research and keeps former affiliations out of curre
   try {
     const doc = home.window.document, reach = contact.window.document;
     assert.match(doc.querySelector('h1').textContent, /genomics, AI & tool building/i);
-    const topics = [...doc.querySelectorAll('.topic summary')].map(el => el.textContent.trim());
+    const topics = [...doc.querySelectorAll('.topic > summary')].map(el => el.textContent.trim());
     assert.deepEqual(topics, ['Genomics', 'AI for science', 'Open-source tools']);
     assert.equal(doc.querySelectorAll('.topic[open]').length, 0);
     assert.match(doc.querySelector('.pick[href="https://arxiv.org/abs/2604.09554"]').textContent, /LABBench2.*Preprint/s);
@@ -205,6 +205,24 @@ test('the profile leads with research and keeps former affiliations out of curre
       if (/Berkeley/.test(entry.textContent)) assert.doesNotMatch(entry.textContent, /Since|Present/i);
     }
   } finally { home.window.close(); contact.window.close(); cv.window.close(); }
+});
+
+test('the homepage leads with the yeast artwork and links to the matching cover paper', () => {
+  const home = read('index'), papers = read('publications');
+  try {
+    const doc = home.window.document;
+    const artwork = doc.querySelector('main > .hero + .cover-art');
+    assert.ok(artwork.nextElementSibling.matches('.highlights'));
+    assert.equal(artwork.querySelector('.yeast-panels').getAttribute('href'), 'arts_images/Portrait_of_yeast.jpg');
+    const panels = [...artwork.querySelectorAll('img')];
+    assert.equal(panels.length, 4);
+    assert.equal(new Set(panels.map(img => img.src)).size, 1);
+    assert.match(panels[0].alt, /budding yeast/);
+    assert.ok(panels.slice(1).every(img => img.alt === ''));
+    assert.equal(artwork.querySelector('figcaption a').href,
+      papers.window.document.querySelector('#paper-31 .pub-title a').href);
+    assert.ok(doc.querySelector('#ai > .iris-figure'));
+  } finally { home.window.close(); papers.window.close(); }
 });
 
 test('the homepage shows all 150 Iris observations at their measured positions, including duplicates', () => {
