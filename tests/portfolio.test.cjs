@@ -65,19 +65,26 @@ test('the software directory links directly to all monitored projects', () => {
   } finally { dom.window.close(); }
 });
 
-test('software entries display a local logo with a readable name outside the details', () => {
+test('all 18 software entries have named, local logo links to the right project in order', () => {
   const dom = read('software');
   try {
-    const entries = dom.window.document.querySelectorAll('.project-grid article, .compact-tools li');
+    const doc = dom.window.document;
+    const entries = [...doc.querySelectorAll('.project-grid article, .compact-tools li')];
+    const links = [...doc.querySelectorAll('#all-tools > a')];
     assert.equal(entries.length, 18);
+    assert.deepEqual(links.map(a => a.hash), entries.map(entry => '#' + entry.id));
+    assert.equal(doc.querySelectorAll('.directory section a[href="#all-tools"]').length, 4);
     const sources = new Set();
-    for (const entry of entries) {
-      const title = entry.querySelector('h3, b');
-      const logo = title.querySelector('img.software-card-logo');
-      assert.ok(logo && !logo.closest('details'), entry.id);
-      assert.equal(entry.querySelectorAll('.software-card-logo').length, 1);
-      assert.equal(title.textContent.trim().toLowerCase(), entry.id.toLowerCase());
-      assert.equal(logo.getAttribute('alt'), '', 'The text already names ' + entry.id);
+    for (const [i, link] of links.entries()) {
+      const entry = entries[i];
+      const name = entry.querySelector('h3, b').textContent.trim();
+      const logo = link.querySelector('.tool-brand img.software-card-logo');
+      assert.equal(link.querySelectorAll('img').length, 1);
+      assert.ok(logo && !link.closest('details, [hidden]'), entry.id);
+      assert.equal(entry.getAttribute('tabindex'), '-1');
+      assert.equal(name.toLowerCase(), entry.id.toLowerCase());
+      assert.equal(logo.alt || link.textContent.trim().split(/\s/)[0], name);
+      assert.ok(link.querySelector('.tool-purpose').textContent.trim());
       const src = logo.getAttribute('src');
       assert.match(src, /^(assets\/images|software_images_cols)\//);
       assert.ok(fs.existsSync(src) && logo.width > 0 && logo.height > 0, src);

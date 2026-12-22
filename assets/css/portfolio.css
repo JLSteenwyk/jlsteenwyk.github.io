@@ -514,37 +514,82 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
 }
 
 /* Shared section links and software directory */
+.page-software .page-head { padding-block: clamp(2.25rem, 4vw, 4rem) clamp(1.6rem, 2.65vw, 2.7rem); }
 .page-software .lead { max-width: 64ch; }
+
+/* Each tool has one centered logo box and one caption line. */
+.tool-index {
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: 1fr;
+  gap: 1px; background: var(--faint); border-block: 1px solid var(--line);
+}
+.tool-index a {
+  display: grid; grid-template-rows: 3.6rem auto; justify-items: center; gap: .68rem;
+  padding: 1.35rem .4rem 1.4rem; background: var(--paper); color: var(--muted); text-align: center;
+  text-decoration: none; line-height: 1.35; font-size: clamp(.78rem, 1vw, .91rem);
+}
+.tool-brand {
+  display: flex; align-items: center; justify-content: center; gap: .42rem;
+  width: 100%; min-width: 0; font: 675 1.45rem/1 var(--sans); letter-spacing: -.045em; color: #171c1d;
+}
+.software-card-logo { width: var(--logo-width, 7.45rem); max-width: 90%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.tool-brand span { flex: none; }
+.tool-index a:focus-visible { z-index: 1; outline-offset: -3px; }
+.tool-index a:is(:hover, :focus-visible) { background: var(--wash); color: var(--accent); }
+.tool-index a:is(:hover, :focus-visible) .tool-purpose { text-decoration: underline; text-underline-offset: .22em; }
+
+/* Compensate for whitespace in the original artwork while preserving its aspect ratio. */
+.tool-index [href="#iris"] .tool-brand { font: 510 2.22rem/1 var(--serif); letter-spacing: -.05em; gap: .65rem; }
+.tool-index [href="#iris"] .tool-brand span { padding-top: .17em; }
+.tool-index [href="#iris"] img { width: 2.75rem; mix-blend-mode: normal; }
+.tool-index [href="#ClipKIT"] { --logo-width: 8.05rem; }
+.tool-index [href="#BioKIT"] { --logo-width: 6.95rem; }
+.tool-index [href="#orthohmm"] { --logo-width: 9.15rem; }
+.tool-index [href="#orthosnap"] { --logo-width: 8.1rem; }
+.tool-index [href="#orthofisher"] img, .tool-index [href="#treehouse"] img {
+  width: 8.4rem; aspect-ratio: 2.6; object-fit: cover; object-position: center 63%;
+}
+.tool-index [href="#clustkit"] { --logo-width: 6.4rem; }
+.tool-index [href="#gokit"] img, .tool-index [href="#selkit"] img, .tool-index [href="#treeml"] img,
+.tool-index [href="#aura"] img { width: 2rem; }
+.tool-index [href="#gh-skyline-python"] img { width: 3.25rem; border-radius: var(--round); }
+.tool-index [href="#orthoflow"] { --logo-width: 7.15rem; }
+.tool-index [href="#solu"] { --logo-width: 6.5rem; }
+.tool-index [href="#lvbrs"] img { width: 9.2rem; max-width: 100%; aspect-ratio: 2.8; object-fit: cover; object-position: bottom; }
+@media (max-width: 940px) {
+  .tool-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tool-index a { padding-block: 1rem; font-size: .845rem; gap: .55rem; }
+}
+@media (max-width: 870px) {
+  .page-software .page-head { display: grid; grid-template-columns: 1fr auto; gap: .25rem .7rem; align-items: center; }
+  .page-software .page-head > div { display: contents; }
+  .page-software .page-head .button { grid-column: 2; grid-row: 1; }
+  .page-software .lead { grid-column: 1/-1; }
+}
+@media (max-width: 559px) {
+  .tool-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tool-index a { grid-template-rows: 3.25rem auto; padding-block: .85rem; gap: .5rem; font-size: clamp(.73rem, 3.35vw, .85rem); }
+  .page-software .lead { font-size: 1.04rem; }
+}
+
 .jump { display: flex; align-items: center; gap: .2rem 2.25rem; flex-wrap: wrap; border-block: 1px solid var(--line); padding: .75rem 0; }
 .jump a { padding-block: .7rem; }
 .jump .icon { width: 1em; }
 .directory { padding-bottom: var(--section); }
 .directory > section { margin-top: clamp(2.4rem, 4.1vw, 4rem); scroll-margin-top: 1rem; }
-.directory > section > h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
+.directory > section > h2, .directory .section-line h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
 .directory .section-note { margin-top: .6rem; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2.65rem 4.5%; margin-top: 1.6rem; }
 #iris .example { display: block; background: white; border: 1px solid var(--line); padding: 1rem; margin-top: .7rem; }
 #iris .example img { width: 100%; }
 .software-card-desc { max-width: 60ch; }
 .project-grid article { border-top: 1px solid var(--line); padding-top: 2rem; scroll-margin: 1.5rem; }
-.project-grid h3 { display: flex; align-items: center; gap: .85rem; min-height: 3.65rem; margin-bottom: 1rem; font-size: 2.05rem; }
-.software-card-logo { display: block; flex: none; width: 10.5rem; mix-blend-mode: multiply; }
-/* The artwork for these wordmarks includes extra space around the lettering. */
-#orthohmm .software-card-logo { width: 13rem; }
-#orthofisher .software-card-logo, #treehouse .software-card-logo { width: 11.25rem; margin: -1rem 0; }
-#orthoflow .software-card-logo { width: 9.75rem; margin-left: -.55rem; }
-#solu .software-card-logo { width: 9rem; margin-left: -.42rem; }
-#lvbrs .software-card-logo { width: 11.25rem; margin: -1.9rem 0 -.45rem -1.25rem; }
-#featured, #featured .project-grid { margin-top: 0; }
-#featured .project-grid { row-gap: 1.6rem; }
-#featured article:first-child { border-top: 0; }
-#featured h3 { min-height: 4rem; font-size: 2.95rem; color: #111; }
-#featured .software-card-logo { width: 11.5rem; }
-#iris .software-card-logo { width: 3.7rem; margin-top: -.12em; mix-blend-mode: normal; }
-@media (min-width: 741px) {
-  #featured article:nth-child(2) { border-top: 0; }
-  @supports (grid-template-rows: subgrid) {
-    #featured article { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+.project-grid h3 { margin-bottom: .85rem; font-size: 2.05rem; }
+#featured h3 { font-size: 2.25rem; }
+.project-grid article:target, .compact-tools li:target { border-top-color: var(--accent); box-shadow: inset 0 2px var(--accent); }
+.project-grid article:target h3, .compact-tools li:target b { color: var(--accent); }
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 741px) {
+    .project-grid article { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
   }
 }
 .software-card-buttons { margin-top: 1.1rem; display: flex; align-items: center; gap: .2rem 1.45rem; flex-wrap: wrap; }
@@ -571,10 +616,7 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
   display: grid; grid-template-columns: minmax(15rem, 1.15fr) 2fr auto auto; gap: clamp(1rem,3.25vw,3.5rem); align-items: center;
   border-top: 1px solid var(--line); padding-block: 1rem; scroll-margin: 1.5rem;
 }
-.compact-tools b { display: flex; gap: .8rem; align-items: center; color: var(--ink); font-size: 1.12rem; }
-.compact-tools .software-card-logo { width: 2.35rem; mix-blend-mode: normal; }
-#clustkit .software-card-logo { width: 8.3rem; mix-blend-mode: multiply; }
-#gh-skyline-python .software-card-logo { width: 2.8rem; border-radius: var(--round); }
+.compact-tools b { color: var(--ink); font-size: 1.12rem; }
 .compact-tools .inline-link { font-size: .92rem; }
 @media (max-width: 940px) {
   .compact-tools li { grid-template-columns: minmax(0,1fr) auto auto; gap: .5rem 1rem; }
@@ -587,9 +629,7 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
   .project-grid { grid-template-columns: minmax(0,1fr); }
   .jump { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
   .jump a { font-size: .92rem; }
-  #featured h3 { min-height: 3.5rem; font-size: 2.55rem; }
-  #featured .software-card-logo { width: 10.25rem; }
-  #iris .software-card-logo { width: 3.25rem; }
+  #featured h3 { font-size: 2rem; }
   .software-card-buttons { column-gap: 1rem; }
   .software-card-buttons a { font-size: .91rem; min-height: 2.4rem; }
   .compact-tools li { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
@@ -691,7 +731,7 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
 @media print {
   :root { --paper: #fff; --ink: #161616; --body: #222; --accent: #222; --muted: #444; --gutter: 0px; }
   body { font-size: 10.5pt; }
-  .masthead, #footer, .skip, .page-head .button, .cv-download, .jump, .cv-nav, .filters, .return-search,
+  .tool-index, .directory .section-line a, .masthead, #footer, .skip, .page-head .button, .cv-download, .jump, .cv-nav, .filters, .return-search,
   .pub-author-details summary, .pub-badges, #sidebar, .copy-doi, .copy-email, .tree-link, .result-line button,
   .software-card-badges, .software-project-details .icon, .topic summary .icon, .actions { display: none !important; }
   .cv-layout, .library { display: block; }
