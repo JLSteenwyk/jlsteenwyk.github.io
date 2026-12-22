@@ -4,12 +4,14 @@ The [homepage](index.html) introduces genomics, AI and tool building. A visitor 
 
 ## Layout
 
-- The site is static HTML. Use local assets and relative links so the pages also work from disk. The seven main pages share [portfolio.css](assets/css/portfolio.css).
+- The site is static HTML. Use local assets and relative links so the pages also work from disk. All content pages use [portfolio.css](assets/css/portfolio.css). [Collection styles](assets/css/collections.css) adapt the layout to long articles, galleries and portal screens.
 - Keep the name in the masthead beside the original square pixel portrait. On Contact the larger portrait appears in the profile, so the header uses the site mark. Keep the portrait separate from scientific diagrams.
 - The homepage is up to 1,140 px wide. A short introduction leads into a botanical illustration, a plot and its question. On narrow screens, show the question before the plot and give the axes the full width.
 - Put Software and Publications next to each other on wide screens and stack them on phones. Keep the four direct project links in order and link to the full directory from the section heading. Give readers a venue, year and file format or preprint label for each paper.
 - Research topics use native disclosures. The interactive tree belongs in Genomics. Its source paper remains available without JavaScript.
 - Section pages use up to 1,216 px. Keep all 20 software logos aligned and retain the publication search, filters and journal covers. On mobile, preserve the original menu order.
+- Keep the five journal covers in one column beside the archive. Line up the heading with Research publications. Show the entire image at its original aspect ratio with a linked author and year beneath it. Use the original italic style for *et al.* On small screens place the column below the articles with a direct link from the search area.
+- Long articles have a contents list alongside the text. On smaller screens the list moves above the text. Art opens at its original size, and poems retain their line breaks.
 
 ## Type and color
 

@@ -8,8 +8,8 @@ test('visual arts keeps the gallery outside navigation and the footer after cont
   try {
     const d = dom.window.document;
     assert.equal(d.querySelector('#nav #content'), null);
-    assert.ok(d.querySelector('#page-wrapper > article#Top #main #content'));
-    assert.ok(d.querySelector('#page-wrapper > article + footer#footer'));
+    assert.ok(d.querySelector('body#Top > main#main > .collection-layout > article#content'));
+    assert.ok(d.querySelector('body#Top > main#main + footer#footer'));
     assert.equal(d.querySelectorAll('#content img').length, 23);
     assert.equal(d.querySelectorAll('#nav a').length, 7);
     for (const link of d.querySelectorAll('a[href^="#"]')) {

@@ -46,14 +46,27 @@ for (const file of ['index.html', 'publications.html', 'software.html', 'news.ht
   });
 }
 
-test('desktop dropdown menus retain submenu contents', () => {
-  const dom = page('tutorials/seqs_to_tree.html', 1365), { window } = dom;
+test('desktop readers can reach the tutorial steps and the Genomely links', () => {
+  const tutorial = page('tutorials/seqs_to_tree.html', 1365).window;
+  const resources = page('resources.html', 1365).window;
+  const genomely = page('genomely.html', 1365).window;
   try {
-    assert.ok(window.document.querySelector('ul.dropotron'));
-    const items = [...window.document.querySelectorAll('ul.dropotron a')];
-    assert.ok(items.length > 0);
-    assert.ok(items.every(a => a.getAttribute('href')));
-  } finally { window.close(); }
+    const d = tutorial.document;
+    assert.equal(d.querySelectorAll('#nav a').length, 7);
+    assert.ok(d.querySelector('#nav a[href="../resources.html"]'));
+    const steps = d.querySelectorAll('.contents a[href^="#Step"]');
+    assert.ok(steps.length > 1);
+    for (const link of steps) assert.ok(d.getElementById(link.hash.slice(1)));
+    assert.ok(resources.document.querySelector('#collections a[href="genomely.html"]'));
+    const hosts = [...genomely.document.querySelectorAll('main a')].map(a => a.hostname);
+    for (const host of ['www.genomelybio.com', 'clipkit.genomelybio.com', 'genomely.substack.com']) {
+      assert.ok(hosts.includes(host), host);
+    }
+  } finally {
+    tutorial.close();
+    resources.close();
+    genomely.close();
+  }
 });
 
 test('anchor scrolling remains bound on the homepage', () => {

@@ -160,22 +160,6 @@
     expandedForPrint = [];
   });
 
-  const gallery = $('.cover-gallery');
-  if (gallery) {
-    const covers = $$('.cover', gallery);
-    let current = 0;
-    function show(index) {
-      current = (index + covers.length) % covers.length;
-      covers.forEach((cover, i) => { cover.hidden = i !== current; });
-    }
-    const control = $('.cover-steps');
-    $$('button', control).forEach(button => button.addEventListener('click', () => {
-      show(current + Number(button.dataset.offset));
-    }));
-    show(0);
-    control.hidden = false;
-  }
-
   // Citation badges use external providers. Only fetch them on request.
   const metrics = $('.metrics');
   if (metrics) {

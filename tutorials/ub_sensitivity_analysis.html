@@ -1,257 +1,251 @@
-<!DOCTYPE HTML>
-<html>
-	<style>
-		.TextWrapRight{float:right; margin: 10px;}
-	</style>
-	<style>
-		.TextWrapLeft{float:left; margin: 10px;}
-	</style>
-	<head>
-		<title>J.L. Steenwyk</title>
-		<meta charset="utf-8" />
-		<script defer src="../assets/js/analytics.js"></script>
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="../assets/css/main.min.css" />
-		<link rel="icon" href="../images/website_flavicon_network.png">
-		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="sparkit-theme is-preload">
-		<meta name="keywords" content="steenwyk, bioinformatics, science, biology, evolution,
-		evolutionary biology, genomics, transcriptomics, phylogenetics, phylogenomics, microbiology,
-		fungi, microbes, art, journals, nature, cell, genetics, filamentous fungi, budding yeast,
-		population biology, population genomics, software development, software, biodiversity, cells,
-		genetic network, gene function, functional genomics, computational biology, 
-		tutorials, science education, science-art, sciart, jacob steenwyk, steenwyck, steenwick">
-		<meta name="description" content="">
-		<article id="Top">
-			<div id="page-wrapper">
-			<!-- Header -->
-				<header id="header">
-					<nav id="nav">
-						<ul>
-							<li><a href="../index.html#content" style="color: white">About</a></li>
-							<li><a href="../index.html#content" style="color: white">Blog</a></li>
-							<li><a href="../publications.html" style="color: white">Publications</a></li>
-							<li><a href="../news.html" style="color: white">News</a></li>
-							<li><a href="../software.html" style="color: white">Software</a></li>
-							<li><a href="../curriculum_vitae.html" style="color: white">Curriculum Vitae</a></li>
-							<!-- <li><a href="../evo_goodreads/index.html" alt="index.html" style="color: white">Evo GoodReads</a></li> -->
-							<li>
-								<a href="../genomely.html" style="color: white">Genomely
-								<ul>
-									<li><a href="../genomely.html" style="color: white">What is Genomely?</a></li>
-									<li><a href="https://genomelybio.com" style="color: white">Home</a></li>
-									<li><a href="https://genomely.substack.com" style="color: white">Blog</a></li>
-									<li><a href="https://clipkit.genomelybio.com/#/" style="color: white">ClipKIT browser</a></li>
-								</ul>
-							</li>
-							<li><a href="../resources.html" style="color: white">Resources</a></li>
-							<li><a href="../contact.html" style="color: white">Contact</a></li>
-						</ul>
-					</nav>
-				</header>
-
-			<!-- Main -->
-				<div id="main" class="wrapper style1">
-					<div class="container">
-						<!-- Content -->
-							<section id="content">
-								<header class="major">
-									<h2>Sensitivity analysis: detecting incongruence at different scales</h2>
-								</header>
-								<p style="color: black">
-									<a href="#Introduction" class="goto-pub scrolly">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+<script defer src="../assets/js/analytics.js"></script>
+  <link rel="canonical" href="https://jlsteenwyk.com/tutorials/ub_sensitivity_analysis.html"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Sensitivity analysis: detecting incongruence at different scales | Jacob L. Steenwyk</title>
+  <meta name="theme-color" content="#faf9f4"/>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/portfolio/mark.svg"/>
+  <link rel="stylesheet" href="../assets/css/portfolio.css"/>
+  <link rel="stylesheet" href="../assets/css/collections.css"/>
+<script defer src="../assets/js/portfolio.js"></script>
+</head>
+<body id="Top" class="collection tutorial">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead" id="header">
+  <div class="wrap header-row" id="titleBar">
+    <a href="../index.html" class="signature" aria-label="Jacob L. Steenwyk, home"><img class="portrait" src="../images/17225603.jpeg" width="460" height="460" alt=""/>Jacob L. Steenwyk</a>
+    <button type="button" class="toggle" aria-controls="navPanel" aria-expanded="false">Menu <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div id="navPanel">
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#content" class="nav-link">About</a></li>
+          <li><a href="../publications.html" class="nav-link">Publications</a></li>
+          <li><a href="../software.html" class="nav-link">Software</a></li>
+          <li><a href="../news.html" class="nav-link">News</a></li>
+          <li><a href="../curriculum_vitae.html" class="nav-link">CV</a></li>
+          <li><a href="../resources.html" class="nav-link nav-active">Resources</a></li>
+          <li><a href="../contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <header class="collection-head long-title">
+    <h1>Sensitivity analysis: detecting incongruence at different scales</h1>
+    <a class="collection-back" href="../resources.html#tutorials">All tutorials</a>
+  </header>
+  <div class="collection-layout with-contents">
+    <nav class="contents" aria-label="On this page">
+      <h2>On this page</h2>
+      <a href="#Introduction">Introduction</a>
+      <a href="#Section1">Section 1: Data collection and preparation</a>
+      <a href="#Section2">Section 2: Phylogenomic subsampling across genes</a>
+      <a href="#Section3">Section 3: Phylogenomic subsampling across taxa</a>
+      <a href="#Section4">Section 4: Phylogenomic subsampling across sites</a>
+      <a href="#Closing_remarks">Closing remarks</a>
+      <a href="#References">Additional reading</a>
+    </nav>
+    <article id="content" class="work">
+<details class="outline"><summary>Detailed outline</summary><div class="outline-content"><p>
+									<a href="#Introduction">
 										Introduction
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;Objective, relevant literature and tutorial technicalities<br />
-									<a href="#Section1" class="goto-pub scrolly">
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;Objective, relevant literature and tutorial technicalities<br>
+									<a href="#Section1">
 										Section 1: Data collection and preparation
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;1.1. Set up your working directory<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;1.2. Collect data<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;1.3. Examine dataset<br />
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;1.1. Set up your working directory<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;1.2. Collect data<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;1.3. Examine dataset<br>
 									<!-- <a href="#Section2" class="goto-pub scrolly">
 										Section 2: Generate alignments and single-gene phylogenies
 									</a><br />
 									&nbsp;&nbsp;&nbsp;&nbsp;2.1. Align orthologous genes<br />
 									&nbsp;&nbsp;&nbsp;&nbsp;2.2. Trim multiple sequence alignments<br />
 									&nbsp;&nbsp;&nbsp;&nbsp;2.3. Infer single-gene phylogenies<br /> -->
-									<a href="#Section2" class="goto-pub scrolly">
+									<a href="#Section2">
 										Section 2: Phylogenomic subsampling across genes
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;2.1. Summarize information content across genes<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;2.2. Visualize information content from genes<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;2.3. Conduct sensitivity analysis<br />
-									<a href="#Section3" class="goto-pub scrolly">
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;2.1. Summarize information content across genes<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;2.2. Visualize information content from genes<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;2.3. Conduct sensitivity analysis<br>
+									<a href="#Section3">
 										Section 3: Phylogenomic subsampling across taxa
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;3.1. Summarize information content across taxa<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;3.2. Visualize information content from taxa<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;3.3. Create subsampled data matrices and infer phylogenies<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;3.4. Determine the impact of subsampling taxa on species tree inference<br />
-									<a href="#Section4" class="goto-pub scrolly">
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;3.1. Summarize information content across taxa<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;3.2. Visualize information content from taxa<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;3.3. Create subsampled data matrices and infer phylogenies<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;3.4. Determine the impact of subsampling taxa on species tree inference<br>
+									<a href="#Section4">
 										Section 4: Phylogenomic subsampling across sites
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;4.1. Summarize information content across sites<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;4.2. Infer phylogenies from subsampled data<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;4.3. Compare subsampled inferred trees to the species tree<br />
-									<a href="#Closing_remarks" class="goto-pub scrolly">
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;4.1. Summarize information content across sites<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;4.2. Infer phylogenies from subsampled data<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;4.3. Compare subsampled inferred trees to the species tree<br>
+									<a href="#Closing_remarks">
 										Closing remarks
-									</a><br />
-									&nbsp;&nbsp;&nbsp;&nbsp;Summary<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;Additional reading<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;Acknowledgements<br />
-									&nbsp;&nbsp;&nbsp;&nbsp;Thank you!<br />
-									<a href="#References" classs="goto-pub scrolly">
-										References
-									</a>
-								</p>
-								<hr>
+									</a><br>
+									&nbsp;&nbsp;&nbsp;&nbsp;Summary<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;Additional reading<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;Acknowledgements<br>
+									&nbsp;&nbsp;&nbsp;&nbsp;Thank you!<br>
+
+								</p></div></details>
+<!-- Content -->
+
+
+
+
 								<section id="Introduction">
-								<h3>
+								<h2>
 									Introduction
-								</h3>
+								</h2>
 								<p>
-									<strong>The objective of sensitivity analysis</strong><br />
+									<strong>The objective of sensitivity analysis</strong><br>
 									Phylogenomics provides the necessary framework for conducting comparative studies, tracing the origin of phenotypes,
-									and pinpointing genomic innovation and loss. However, accurately inferring organismal histories is not trivial. 
+									and pinpointing genomic innovation and loss. However, accurately inferring organismal histories is not trivial.
 									Sensitivity analysis plays a crucial role in phylogenomics, serving as a valuable method for assessing the robustness of
 									evolutionary relationships.
 									This approach is particularly important for:
-									<li><i>Detecting phylogenomic instability:</i><br />By systematically varying input parameters and data subsets,
+									</p><ul>
+										<li><i>Detecting phylogenomic instability:</i><br>By systematically varying input parameters and data subsets,
 										sensitivity analysis can reveal branches or clades that are susceptible to changes in the underlying data or
-										analytical methods.</li><br />
-									<li><i>Identifying incongruence:</i><br />
+										analytical methods.</li>
+									<li><i>Identifying incongruence:</i><br>
 										It helps researchers pinpoint areas of the phylogeny where different genes, taxa or sites that
-										have conflicting evolutionary signals.</li><br />
-									<li>and <i>Guiding further investigation:</i><br />
+										have conflicting evolutionary signals.</li>
+									<li>and <i>Guiding further investigation:</i><br>
 										Unstable branches highlighted by sensitivity analysis often warrant deeper examination,
 										as they may indicate interesting biological phenomena (e.g., incomplete lineage sorting and
 										introgression/hybridization).</li>
-									
-									<br />
+										</ul>
+
+									<br>
 
 									In summary, sensitivity analysis enables researchers to test the reliability of phylogenomic inference and potentially
 									uncover biological processes influencing organismal history.
 
-									<br /><br /><br />
+									<br><br><br>
 
-									<strong>Additional reading</strong><br />
+									<strong>Additional reading</strong><br>
 									In this tutorial, we will go over methods to conduct sensitivity analysis at the scale of genes, sites, and taxa.
 									This tutorial covers many facets of phylogenomic sensitivity analysis, but, like any tutorial, it is not exhaustive.
 									For additional reading on phylogenomic incongruence and various sources of error, see
 									(<a href="../publication_pdfs/2023_Steenwyk_etal_Nature_Reviews_Genetics.pdf">Steenwyk <i>et al.</i>, 2023,
 									<i>Nature Reviews Genetics</i></a>).
-									<br /><br />
-									As is true of any analysis grounded in statistics, assumptions will be made. 
+									<br><br>
+									As is true of any analysis grounded in statistics, assumptions will be made.
 									An in-depth understanding of the assumptions being made during phylogenomic analysis is important, but that is beyond
 									the scope of this tutorial. Readers may refer to an non-exhaustive list of additional
-									resources for further reading to enhance their understanding of potential caveats and sources of 
+									resources for further reading to enhance their understanding of potential caveats and sources of
 									error — e.g., <a href="https://www.nature.com/articles/s41576-020-0233-0">Kapli <i>et al.</i> (2020), <i>Nature Reviews Genetics</i></a>;
-									<a href="https://www.nature.com/articles/nrg3186">Yang & Rannala (2012), <i>Nature Reviews Genetics</i></a>; and
+									<a href="https://www.nature.com/articles/nrg3186">Yang &amp; Rannala (2012), <i>Nature Reviews Genetics</i></a>; and
 									<a href="https://www.annualreviews.org/doi/10.1146/annurev.ecolsys.35.112202.130205">Philippe
-									<i>et al.</i> (2005), <i>Annual Review of Ecology, Evolution, and Systematics</i></a>.<br />
+									<i>et al.</i> (2005), <i>Annual Review of Ecology, Evolution, and Systematics</i></a>.<br>
 									I'd also like to acknowledge that species trees are
 									hypotheses, not ground truths.
 
-									<br /><br /><br />
+									<br><br><br>
 
-									<strong>Technicalities of this tutorial</strong><br />
+									<strong>Technicalities of this tutorial</strong><br>
 									This tutorial assumes some familiarity with basic UNIX commands such as making directories, changing into
-									them, etc. This tutorial will also assume familiarity with the R programming language. Commands in the UNIX or R 
+									them, etc. This tutorial will also assume familiarity with the R programming language. Commands in the UNIX or R
 									prgrogramming environment will be displayed as code blocks that have a light grey background.
-									For example,<br />
-									<pre><code class="codeblock" style="background:#EBEDEF">
+									For example,<br>
+<pre tabindex="0"><code class="codeblock">
 this is a command you would execute!
 									</code></pre>
-									<br />
+									<br>
 									This tutorial also extensively uses PhyKIT, a multi-tool for phylogenomics that I engineered
 									<a href="https://jlsteenwyk.com/publication_pdfs/2021_Steenwyk_etal_Bioinformatics.pdf">(Steenwyk <i>et al.</i> 2021, <i>Bioinformatics</i>)</a>.
 									PhyKIT is <i>a</i> tool for phylogenomics, not <i>the</i> tool for phylogenomics. So, while this tutorial frequently will use PhyKIT, many other
 									great tools exist and I encourage you to check them out and use what fits your needs and style.
-									<br /><br />
+									<br><br>
 									Throughout the tutorial, hints and solutions will be provided. Hints and solutions will look as follows and to access them, simply click on the
 									word "Hint" or the word "Solution":
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 This is a hint!
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 This is a solution!
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									Lastly, I also want to acknowledge a source of phylogenomic error that we may encounter during this tutorial.
 									Specifically, reproducibility in phylogenomics. It seems hard to believe but even using the same seed during
 									tree search does not guarantee inferring the same phylogeny. In fact, this is observed among around 9-18%
 									of single-locus phylogenetic trees <a href="https://www.nature.com/articles/s41467-020-20005-6">(Shen <i>et al.</i> 2020, <i>Nature Communications</i>)</a>.
-									This can be due to several reasons, some of which involve how hardware interacts with software and are 
+									This can be due to several reasons, some of which involve how hardware interacts with software and are
 									beyond the scope of the present tutorial. However, if you notice slight differences between your results
 									and the results presented here, there is a non-zero possibility that it is driven by irreproducibility.
-									<br /><br />
+									<br><br>
 									With that, let's do some phylogenomic sensitivity analysis!
-								</p>
-								<br />
+
+								<br>
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
 								<hr>
 								<section id="Section1">
-								<h3>Section 1: Data collection and preparation</h3>
+								<h2>Section 1: Data collection and preparation</h2>
 								<p>
 									Phylogenomic subsampling first requires that researchers have assembled a dataset.
 									The objective of this step is to assemble and prepare the dataset for downstream
 									alignment and single-gene tree inference. The resulting alignments and single-gene
 									trees will be further processed in the sensitivity/subsampling analysis.
-									<br /><br />
-									<strong>1.1. Set up your working directory</strong><br />
+									<br><br>
+									<strong>1.1. Set up your working directory</strong><br>
 									To keep everything organized, we will first make a directory for this tutorial called <i>sensitivity_analysis</i> with the <i>mkdir</i> command.
-									<details>
+									</p><details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 mkdir sensitivity_analysis
 										</code></pre>
 									</details>
 
-									<br /><br />
+									<br><br>
 
 									Thereafter, move into the directory you made with the <i>cd</i> command.
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 cd sensitivity_analysis
 										</code></pre>
 									</details>
 
-									<br /><br />
+									<br><br>
 
-									<strong>1.2. Collect data</strong><br />
+									<strong>1.2. Collect data</strong><br>
 									1) I have precompiled a set of trimmed alignments and single-gene phylogenies for the purposes of this tutorial.
 									While phylogenomics typically involves several hundreds of genes,
 									we will focus on two sets of 50 orthologs each — one set from mammals and another from yeast. Mammalian sequences
-									were obtained from <a href="www.ensembl.org/biomart">Ensembl BioMart</a>; yeast sequences were obtained from the
+									were obtained from <a href="https://www.ensembl.org/biomart">Ensembl BioMart</a>; yeast sequences were obtained from the
 									<a href="http://ygob.ucd.ie/browser/versions.html">Yeast Gene Order Browser</a>.
-									<br /><br />
+									<br><br>
 									Click these links to download the data or use <i>wget</i> or <i>curl</i>.
-									<center><strong><a href="ub_sensitivity_files/data_mammals.tar.gz" download="data_mammals.tar.gz">Mammalian dataset</strong></a></center>
-									<center><strong><a href="ub_sensitivity_files/data_yeast.tar.gz" download="data_yeast.tar.gz">Yeast dataset</strong></a></center>
+									<div class="legacy-center"><strong><a href="ub_sensitivity_files/data_mammals.tar.gz" download="data_mammals.tar.gz">Mammalian dataset</a></strong></div>
+									<div class="legacy-center"><strong><a href="ub_sensitivity_files/data_yeast.tar.gz" download="data_yeast.tar.gz">Yeast dataset</a></strong></div>
 									<details>
 										<summary>
 											Solution: <i>wget</i> or <i>curl</i>
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 # curl solution
 curl -O https://jlsteenwyk.com/tutorials/ub_sensitivity_files/data_mammals.tar.gz
 curl -O https://jlsteenwyk.com/tutorials/ub_sensitivity_files/data_yeast.tar.gz
@@ -261,62 +255,62 @@ wget https://jlsteenwyk.com/tutorials/ub_sensitivity_files/data_mammals.tar.gz
 wget https://jlsteenwyk.com/tutorials/ub_sensitivity_files/data_yeast.tar.gz
 										</code></pre>
 									</details>
-									<br /><br />
-									2) Unzip the directories with the <i>tar</i> command. <br />
+									<br><br>
+									2) Unzip the directories with the <i>tar</i> command. <br>
 									Note, before doing so, double check that the downloaded files are in the correct directory. They should be in your current working
 									directory <i>sensitivity_analysis</i>. If they are not, use the <i>mv</i> command to move them into your current directory.
-									<br />
+									<br>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 tar -zxvf data_mammals.tar.gz ;
 tar -zxvf data_yeast.tar.gz
 										</code></pre>
 									</details>
-									<br />
+									<br>
 
-									<br /><br />
-									<strong>1.3. Examine dataset</strong><br />
+									<br><br>
+									<strong>1.3. Examine dataset</strong><br>
 									1) Look at the contents of each directory and determine what information is in each file/subdirectory.
-									<br />
+									<br>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 ls data_mammals
 FILES_trees		FILES_trimmed		Mammals_2002_eMRC.tree
-<br />
+<br>
 # EXPLANATION:
-# FILES_trees: single-locus phylogenies that have been already been inferred to save time 
+# FILES_trees: single-locus phylogenies that have been already been inferred to save time&#32;
 # FILES_trimmed: trimmed multiple sequence alignments. Sequences were aligned using MAFFT and trimmed using ClipKIT with default parameters.
 # Mammals_2002_eMRC.tree: Species tree inferred using several thousand loci. Only a subset of loci are used in this tutorial for the sake of time.
 										</code></pre>
-										<br />
+										<br>
 										The same set of files and naming convention are observed in the <i>data_yeast</i> directory.
 									</details>
 
-									<br /><br />
+									<br><br>
 									2) Examine the names of the tree tips and FASTA entries. Do they match?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-All alignments have 100% taxon occupancy, meaning all species have an ortholog for each gene.<br />
+<pre tabindex="0"><code class="codeblock">
+All alignments have 100% taxon occupancy, meaning all species have an ortholog for each gene.<br>
 As a result, we can take a look at the names in any alignment file (e.g., data_mammals/FILES_unaligned/24_ENSG00000000005.fasta)
-and compare them to the tree file and see if they match.<br />
+and compare them to the tree file and see if they match.<br>
 For getting the names of the tips in the phylogeny, use the <a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#tip-labels"><i>pk_labels</i></a> command in PhyKIT.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-paste <(pk_labels data_mammals/Mammals_2002_eMRC.tree | sort) <(grep ">" data_mammals/FILES_trimmed/24_ENSG00000000005.fasta.mafft.clipkit | sed 's/>//g' | sort)
+<pre tabindex="0"><code class="codeblock">
+paste &lt;(pk_labels data_mammals/Mammals_2002_eMRC.tree | sort) &lt;(grep "&gt;" data_mammals/FILES_trimmed/24_ENSG00000000005.fasta.mafft.clipkit | sed 's/&gt;//g' | sort)
 
 # EXPLANATION:
 # Yes, the FASTA entry names match the tree name.
@@ -324,10 +318,10 @@ paste <(pk_labels data_mammals/Mammals_2002_eMRC.tree | sort) <(grep ">" data_ma
 # The same set of files and naming convention are observed in the <i>data_yeast</i> directory.
 </code></pre>
 									</details>
-								</p>
-								<br />
+
+								<br>
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
 								<hr>
 								<!-- <section id="Section2">
 								<h3>Section 2: Generate alignments and single-gene phylogenies</h3>
@@ -337,23 +331,23 @@ paste <(pk_labels data_mammals/Mammals_2002_eMRC.tree | sort) <(grep ">" data_ma
 								<p>
 									<p>
 									<strong>2.1. Align orthologous genes</strong><br />
-									Write a for loop that aligns each orthologous sequence using the <i>auto</i> parameter with 
+									Write a for loop that aligns each orthologous sequence using the <i>auto</i> parameter with
 									<a href="https://mafft.cbrc.jp/alignment/software/">MAFFT</a>. Write the results to a new subdirectory
 									named <i>FILES_aligned</i>.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-# here is an exemplary command to align	sequences using MAFFT			
+<pre><code class="codeblock" style="background:#EBEDEF">
+# here is an exemplary command to align	sequences using MAFFT&#9;&#9;&#9;
 mafft --auto input_file > output_file
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre><code class="codeblock" style="background:#EBEDEF">
 mkdir -p data_mammals/FILES_aligned
 mkdir -p data_yeast/FILES_aligned
 
@@ -363,24 +357,24 @@ for i in $(ls data_yeast/FILES_renamed/); do mafft --auto data_yeast/FILES_renam
 									</details>
 									<br /><br />
 									<strong>2.2. Trim multiple sequence alignments</strong><br />
-									Write a for loop that trims each alignment using 
+									Write a for loop that trims each alignment using
 									<a href="https://jlsteenwyk.com/publication_pdfs/2020_Steenwyk_etal_PLOS_Biology.pdf">ClipKIT</a>
 									using the default parameters.
 									Write the output to a new subdirectory named <i>FILES_trimmed</i>.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-# here is an exemplary command to trim alignments using ClipKIT			
+<pre><code class="codeblock" style="background:#EBEDEF">
+# here is an exemplary command to trim alignments using ClipKIT&#9;&#9;&#9;
 clipkit input_file -o output_file
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre><code class="codeblock" style="background:#EBEDEF">
 mkdir -p data_mammals/FILES_trimmed
 mkdir -p data_yeast/FILES_trimmed
 
@@ -392,21 +386,21 @@ for i in $(ls data_yeast/FILES_aligned/) ; do clipkit data_yeast/FILES_aligned/$
 									<strong>2.3. Infer single-gene phylogenies</strong><br />
 									1) Write a for loop that infers single-locus phylogenies using <a href="http://www.iqtree.org/">IQTREE</a> from each trimmed alignment.
 									Write the results to a new subdirectory named <i>FILES_trees</i>. To speed up computation,
-									use the parameters <code>-bb 1000 -m TEST</code>.
+									use the parameters<code>-bb 1000 -m TEST</code>.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-When inferring phylogenies using IQTREE, two other arguments that are needed but not yet mentioned include the 
+<pre><code class="codeblock" style="background:#EBEDEF">
+When inferring phylogenies using IQTREE, two other arguments that are needed but not yet mentioned include the&#32;
 -s argument and the -pre argument.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre><code class="codeblock" style="background:#EBEDEF">
 mkdir data_mammals/FILES_trees
 mkdir data_yeast/FILES_trees
 
@@ -415,21 +409,21 @@ for i in $(ls data_yeast/FILES_trimmed/); do iqtree2 -s data_yeast/FILES_trimmed
 										</code></pre>
 									</details>
 									<br /><br />
-									2) What is the <code>-bb</code> and why does it speed up computation?
+									2) What is the<code>-bb</code> and why does it speed up computation?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre><code class="codeblock" style="background:#EBEDEF">
 An important and infrequently discussed skill in bioinformatics is being able to sift through software documentation.
-Read the relevant text in <a href="http://www.iqtree.org/doc/Tutorial#assessing-branch-supports-with-ultrafast-bootstrap-approximation">this link</a> to learn more about the -bb argument.											
+Read the relevant text in <a href="http://www.iqtree.org/doc/Tutorial#assessing-branch-supports-with-ultrafast-bootstrap-approximation">this link</a> to learn more about the -bb argument.&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9;
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre><code class="codeblock" style="background:#EBEDEF">
 The -bb argument doesn't use traditional bootstrapping methods to determine branch support. Instead, an ultrafast bootstrap (UFBoot)
 method is used, which collects phylogenies during tree search to use as bootstrap approximations. Because of this, UFBoot values need
 to be interpreted more conservatively. Specifically, for UFBoot, very robust confidence is considered if support is ≥95%.
@@ -443,14 +437,15 @@ For more information, refer to IQTREE documentation <a href="http://www.iqtree.o
 								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
 								<hr> -->
 								<section id="Section2">
-									<h3>Section 2: Phylogenomic subsampling across genes</h3>
+									<h2>Section 2: Phylogenomic subsampling across genes</h2>
 									The objective of this step is to calculate diverse measures of information content of the phylogenomic data matrices.
-									<br /><br />
+									<br><br>
 									<p>
-									<strong>2.1. Summarize information content across genes</strong><br />
+									<strong>2.1. Summarize information content across genes</strong><br>
 									1) There are numerous metrics that capture the information content of multiple sequence alignments and phylogenetic trees. Here, we will calculate
 									seven of the many metrics. Specifically, we will calculate:
-									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#alignment-length">Alignment length:</a>
+									</p><ul>
+										<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#alignment-length">Alignment length:</a>
 										longer alignments are associated with greater phylogenetic signal</li>
 									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#bipartition-support-statistics">Average bipartition support:</a>
 										single-locus phylogenies that are better supported are thought to have more robust phylogenetic signal</li>
@@ -462,22 +457,25 @@ For more information, refer to IQTREE documentation <a href="http://www.iqtree.o
 										a measure of the accuracy between distances measured using alignments compared to phylogenetic trees; data with no saturation will have a value of 1</li>
 									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#treeness-over-rcv">Treeness / RCV:</a>
 										Higher treeness/RCV values are thoguht to be desirable because they have a higher signal-to-noise ratio and are less susceptible to compositional biases.</li>
-									<br /><br />
+										</ul>
+									<br><br>
 									2) For each ortholog, calculate all seven metrics that capture many features of information content using PhyKIT.
 									Save the output to a file titled <i>info_content_genes.txt</i>.
 									The output should have four columns.
-									<li>Column 1 should specify the dataset (mammals or yeast);</li>
+									<ul>
+										<li>Column 1 should specify the dataset (mammals or yeast);</li>
 									<li>Column 2 should specify the ortholog;</li>
 									<li>Column 3 should specify which metric is being calculated; and</li>
 									<li>Column 4 should be the value of that metric.</li>
-									<br />
+									</ul>
+									<br>
 									Note, this step will take some time. Feel free to stretch your legs and check on how your neighbors are progressing. If you are not familiar with nested <i>for</i>
 									loops, we will be using them throughout the tutorial. As a result, it would be good to make sure you understand the nested <i>for</i> loop solution.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Links to PhyKIT documentation for each metric are provided in the text above.
 
 There are two solutions. One uses a nested for loop and the other does not.
@@ -488,11 +486,11 @@ throughout the remainder of the tutorial.
 									</details>
 									<details>
 										<summary>
-											Solution: nested for loop 
+											Solution: nested for loop
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast;
-  do 
+  do&#32;
   for i in $(ls data_${dataset}/FILES_trimmed/);
   do
 	aln=$(echo "$i")
@@ -520,9 +518,9 @@ done |tee info_content_genes.txt
 									</details>
 									<details>
 										<summary>
-											Solution: no nested for loop 
+											Solution: no nested for loop
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for i in $(ls data_mammals/FILES_trimmed/);
   do
 	aln=$(echo "$i")
@@ -570,26 +568,26 @@ for i in $(ls data_yeast/FILES_trimmed/);
 done |tee -a info_content_genes.txt
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									3) Determine if the mammal or yeast dataset has a higher or lower average RCV score.
 									What is the interpretation for the dataset with a lower RCV score?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 One solution is to write a loop that will loop through "mammals" and "yeast", obtain rows that contain those strings and "rcv"
 and then calculate the average of the fourth column using awk.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for i in $(echo "mammals yeast"); do
   avg_rcv=$(cat info_content_genes.txt | grep $i | grep rcv | awk '{s+=$4} END {print s/NR}') ;
-  echo -e "${i}\t${avg_rcv}" ; 
+  echo -e "${i}\t${avg_rcv}" ;&#32;
 done
 
 mammals	0.659387
@@ -599,25 +597,25 @@ yeast	0.918839
 Because the average RCV value is lower in the mammal dataset, the mammalian dataset is less susceptible to compositional biases.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									4) Determine which dataset — the yeast or mammal dataset — is subject to higher amounts of saturation.
 									What is the interpretation for the dataset with a lower saturation score?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The solution from the previous question can be tweaked to address this question.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for i in $(echo "mammals yeast"); do
-  res=$(cat info_content_genes.txt | grep $i | grep saturation | awk '{s+=$4} END {print s/NR}') ; 
-  echo -e "$i\t$res" ; 
+  res=$(cat info_content_genes.txt | grep $i | grep saturation | awk '{s+=$4} END {print s/NR}') ;&#32;
+  echo -e "$i\t$res" ;&#32;
 done
 
 mammals	0.227978
@@ -627,22 +625,22 @@ yeast	0.688004
 Because the average value is lower in the mammal dataset, the mammalian dataset has fewer signatures of saturation.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									5) For each dataset, what three genes have the best score for treeness / RCV?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Modify the previous solution and use the sort function in UNIX.
 Also, higher values are better.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for i in $(echo "mammals yeast"); do
   grep "$i" info_content_genes.txt | grep treeness_over_rcv | sort -k 4,4 -nr | head -n 3 ;
 done
@@ -664,22 +662,22 @@ For the yeast dataset,
 Moreover, these values indicate that the highest relative signal to noise ratios are observed in the yeast dataset.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									6) For each dataset, what three genes have the best long branch score values?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Modify the previous solution and use the sort function in UNIX.
 Also, lower values are better.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for i in $(echo "mammals yeast"); do
   grep "$i" info_content_genes.txt | grep lbs | sort -k 4,4 -n | head -n 3 ;
 done
@@ -699,36 +697,36 @@ For the yeast dataset,
 12_YAL010C_Anc_7.103, 12_YAR008W_Anc_4.116, and 12_YAL046C_Anc_7.23 have the lowest long branch score values.
 										</code></pre>
 									</details>
-									<br /><br />
-									<strong>2.2. Visualize information content from genes</strong><br />
+									<br><br>
+									<strong>2.2. Visualize information content from genes</strong><br>
 									The objective here is to learn how to make (near) publication-ready figures that summarize the distributions of the
-									information content in both data matrices. Moreover, 
-									<br /><br />
+									information content in both data matrices. Moreover,
+									<br><br>
 									Using R, Python, or any other method for plotting, plot the distribution of each metric. Note, the solution will be in
 									the R programming language since many scientists are familiar with it and there is extensive, easily accessible documentation
 									for plotting.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The R package ggplot2 can be very helpful for plotting. The facet_wrap() function will be very helpful for this data structure (i.e., long format).
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 # load R packages
 library(ggplot2)
 library(ggpubfigs)
 
 # read in the data
-dat<-read.table("info_content_genes.txt")
+dat&lt;-read.table("info_content_genes.txt")
 
 # rename the columns
-colnames(dat) <- c("dataset", "gene", "metric", "value")
+colnames(dat) &lt;- c("dataset", "gene", "metric", "value")
 
 # use ggplot2 and ggpubfigs to make the figure
 ggplot(dat, aes(dataset, value, fill=dataset)) +
@@ -736,71 +734,71 @@ ggplot(dat, aes(dataset, value, fill=dataset)) +
   facet_wrap(~metric, scales="free_y") + theme_simple() +
   scale_fill_manual(values = friendly_pal("ito_seven"))
 										</code></pre>
-										<center><img src="ub_sensitivity_files/distributions_of_information_content_across_genes.png" alt="distributions_of_information_content_across_genes.png"></center>
+										<div class="legacy-center"><img src="ub_sensitivity_files/distributions_of_information_content_across_genes.png" alt="" width="480" height="480" decoding="async" loading="lazy"></div>
 									</details>
-									<br /><br />
-									<strong>2.3. Conduct sensitivity analysis</strong><br />
+									<br><br>
+									<strong>2.3. Conduct sensitivity analysis</strong><br>
 									1) Next, we will conduct sensitivity analysis for each dataset separately. The objective is to determine if any branches in the organismal history
 									is unstable. Each metric accounts for different potential sources of error. For example, incongruence detected among genes with the best long branch scores
 									suggests the organismal history may be subject to long branch attraction artifacts.
-									<br /><br />
+									<br><br>
 									Create concatenation matrices for the top 50% best scoring genes for each metric using the
 									<a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#create-concatenation-matrix"><i>create_concat</i></a> function in PhyKIT.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 There are 50 genes in each dataset. So, create concatenation matrices of the best scoring 25 genes.
 
 Take a look at the help message for the create_concat function in PhyKIT:
 pk_create_concat -h
 
 Here is a summary of each of the metrics as well as if higher or lower values are better.
-abs: higher is better 
-aln_len: higher is better 
-lbs: lower is better 
-rcv: lower is better 
-saturation: lower is better 
+abs: higher is better&#32;
+aln_len: higher is better&#32;
+lbs: lower is better&#32;
+rcv: lower is better&#32;
+saturation: lower is better&#32;
 treeness: higher is better
 treeness_over_rcv: higher is better
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-for dataset in mammals yeast ; do 
+<pre tabindex="0"><code class="codeblock">
+for dataset in mammals yeast ; do&#32;
   for metric in aln_len rcv abs lbs treeness saturation treeness_over_rcv ; do
-    metric_dat=$(grep "$dataset" info_content_genes.txt | grep "$metric") ; 
+    metric_dat=$(grep "$dataset" info_content_genes.txt | grep "$metric") ;&#32;
 	echo "$dataset $metric"
 	if [[ "$metric" == "lbs" || "$metric" == "rcv" || "$metric" == "saturation" ]]; then
-      echo "$metric_dat" | sort -k4,4 -n | head -n 25 | awk -v dataset="$dataset" '{print "data_"dataset"/FILES_trimmed/"$2".fasta.mafft.clipkit"}' > best_scoring_${dataset}_${metric}.txt
+      echo "$metric_dat" | sort -k4,4 -n | head -n 25 | awk -v dataset="$dataset" '{print "data_"dataset"/FILES_trimmed/"$2".fasta.mafft.clipkit"}' &gt; best_scoring_${dataset}_${metric}.txt
     else
-	  echo "$metric_dat" | sort -k4,4 -nr | head -n 25 | awk -v dataset="$dataset" '{print "data_"dataset"/FILES_trimmed/"$2".fasta.mafft.clipkit"}' > best_scoring_${dataset}_${metric}.txt
+	  echo "$metric_dat" | sort -k4,4 -nr | head -n 25 | awk -v dataset="$dataset" '{print "data_"dataset"/FILES_trimmed/"$2".fasta.mafft.clipkit"}' &gt; best_scoring_${dataset}_${metric}.txt
     fi
 	pk_create_concat -a best_scoring_${dataset}_${metric}.txt -p best_scoring_${dataset}_${metric}
-  done ; 
+  done ;&#32;
 done
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									2) What are the three files that the <i>create_concat</i> function generates?
 									<a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#create-concatenation-matrix"><i>create_concat</i></a> function in PhyKIT.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The answer is in the help message.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 PhyKIT will output three files:
 1) A fasta file with '.fa' appended to the prefix specified
 	with the -p/--prefix parameter.
@@ -809,46 +807,46 @@ PhyKIT will output three files:
 	per sequence.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									3) Infer phylogenetic trees for each concatenation matrix generated using phylogenomic subsampling.
 									To accelerate computation, use IQTREE with the <i>-fast</i> argument. Similarly, for the mammalian dataset,
-									use the <i>GTR+F+G4</i> substitution model and, for the yeast dataset, use the <i>LG+F+G4</i> model. For 
+									use the <i>GTR+F+G4</i> substitution model and, for the yeast dataset, use the <i>LG+F+G4</i> model. For
 									reproducibility, use the seed 2016, which is specified with the <i>-seed</i> argument.
-									<br />
+									<br>
 									Note, this step may take time. It is another great opportunity to check in on your neigbor!
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for fasta in *${dataset}*fa ; do
-  [ "$dataset" == "mammals" ] && iqtree2 -s $fasta -pre $fasta -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fasta -pre $fasta -m LG+F+G4 -fast -seed 2016
+  [ "$dataset" == "mammals" ] &amp;&amp; iqtree2 -s $fasta -pre $fasta -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fasta -pre $fasta -m LG+F+G4 -fast -seed 2016
   done
 done
 									</code></pre>
-									<br /><br />
+									<br><br>
 									</details>
-									<br /><br />
+									<br><br>
 									4) Determine if the phylogenetic trees inferred using phylogenomic subsampling differ from the species tree. To do so,
-									calculate <a href="https://en.wikipedia.org/wiki/Robinson%E2%80%93Foulds_metric">Robinson-Foulds metric</a>, a measure of 
+									calculate <a href="https://en.wikipedia.org/wiki/Robinson%E2%80%93Foulds_metric">Robinson-Foulds metric</a>, a measure of
 									distance between two phylogenetic trees.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The paths for the species tree for mammals and yeast are ./data_mammals/Mammals_2002_eMRC.tree and ./data_yeast/Yeasts_2832_eMRC.tree, respectively.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for tree in *${dataset}*treefile ; do
-    rf=$([ "$dataset" == "mammals" ] && pk_rf_dist ./data_mammals/Mammals_2002_eMRC.tree $tree || pk_rf_dist ./data_yeast/Yeasts_2832_eMRC.tree $tree) ;
+    rf=$([ "$dataset" == "mammals" ] &amp;&amp; pk_rf_dist ./data_mammals/Mammals_2002_eMRC.tree $tree || pk_rf_dist ./data_yeast/Yeasts_2832_eMRC.tree $tree) ;
 	echo -e "${dataset}\t${tree}\t${rf}" | sed -e 's/best_scoring_mammals_//g' -e 's/best_scoring_yeast_//g' -e 's/.fa.treefile//g' ;
   done ;
 done
@@ -869,24 +867,24 @@ yeast	treeness	0	0.0
 yeast	treeness_over_rcv	0	0.0
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									5) Based on these results, which phylogenetic tree is more unstable, the mammalian or yeast phylogeny?
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The mammalian phylogeny is more unstable because some of the species trees inferred using phylogenomic subsampling differ compared to the species tree.
 										</code></pre>
 									</details>
-									<br /><br />
-									6) Determine what branch (or branches) in the mammalian phylogeny are unstable. To do so, use the <i>-sup</i> argument in IQTREE and your 
+									<br><br>
+									6) Determine what branch (or branches) in the mammalian phylogeny are unstable. To do so, use the <i>-sup</i> argument in IQTREE and your
 									favorite tree visualization program.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 To use the -sup argument, you will also have to use the -t argument.
 
 iTOL is a user-friendly tree visualization software but there are many choices.
@@ -894,10 +892,10 @@ iTOL is a user-friendly tree visualization software but there are many choices.
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-cat *mammals*treefile > mammals_subsampling_trees.tre
+<pre tabindex="0"><code class="codeblock">
+cat *mammals*treefile &gt; mammals_subsampling_trees.tre
 iqtree2 -t mammals_subsampling_trees.tre -sup data_mammals/Mammals_2002_eMRC.tree
 
 Here, I used iTOL to quickly visualize the phylogeny and branch support.
@@ -909,18 +907,18 @@ Instability at these branches has been observed in other studies - e.g., <a href
 
 Note, the phylogeny (and subsequent phylogenies) are rooted on the clade containing <i>Monodelphis_domestica, Macropus_eugenii,</i> and <i>Sacrophilus harrsii</i>.
 										</code></pre>
-										<br /><br />
-									<center><img src="ub_sensitivity_files/mammalian_phylogeny_suptree.png" alt="mammalian_phylogeny_suptree.png"></center>
+										<br><br>
+									<div class="legacy-center"><img src="ub_sensitivity_files/mammalian_phylogeny_suptree.png" alt="" width="2173" height="1553" decoding="async" loading="lazy"></div>
 									</details>
-									<br /><br />
+									<br><br>
 									7) What are some reasons that could drive incongruence at these bipartitions?
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 1) Regarding the ancestal bipartition of <i>Loxodonta africana</i> and <i>Dasypus novemcinctus</i>, one reason for error may be that
-many loci lack sufficient phylogenetic signal. Evidence supporting this idea stems from this branch being correctly recovered 
+many loci lack sufficient phylogenetic signal. Evidence supporting this idea stems from this branch being correctly recovered&#32;
 among genes with the best average UFBoot scores.
 
 2) Regarding, the ancestor of <i>Felis catus</i> and <i>Sus scrofa</i>, one reason for the lack of resolution may be successive
@@ -934,13 +932,13 @@ Radiation events are well documented among mammals (e.g., <a href="https://www.p
 that are common in phylogenomic analyses. Thus, some errors may also stem from insufficient gene sampling.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									8) Bonus question: There is a common source of phylogenomic error not examined in these datasets. What do you think it is?
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 While there could be many answers to this question, I was specifically thinking of taxon occupancy. In these datasets, all orthologs have all taxa present.
 However, orthologs that have many missing taxa can contribute noise due to low taxon occupancy.
 
@@ -948,49 +946,53 @@ Of course, more broadly, insufficient taxon sampling may also be a source of err
 
 If you had another source of phylogenomic error in mind, share it with someone sitting next to you or a teaching assistant and get their opinion :D
 									</code></pre>
-									<br /><br />
+									<br><br>
 									</details>
-									<br /><br />
+									<br><br>
 									Together, these values help explore the various dimensions of information content observed in single genes.
-									</p>
+
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
 								<hr>
 								<section id="Section3">
-									<h3>Section 3: Phylogenomic subsampling across taxa</h3>
-									<strong>3.1. Summarize information content across taxa</strong><br />
+									<h2>Section 3: Phylogenomic subsampling across taxa</h2>
+									<strong>3.1. Summarize information content across taxa</strong><br>
 									The objective of this section is to identify taxa that may potentially contribute to error during species tree inference.
-									<br /><br />
+									<br><br>
 									1) Other metrics capture information content in a taxon-specific manner. This can be useful for diagnosing is any specific taxa may be problematic.
 									These metrics include:
-									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#relative-composition-variability-taxon">RCV, taxon (or RCVT):</a>
+									<ul>
+										<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#relative-composition-variability-taxon">RCV, taxon (or RCVT):</a>
 										a measure of compositional bias per taxon wherein lower values are indicative of less bias</li>
 									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#long-branch-score">Long branch score:</a>
 										taxa with lower long branch score values are less likely to contribute to long branch attraction errors.</li>
-									<br /><br />
+										</ul>
+									<br><br>
 									2) For each ortholog, calculate both metrics using PhyKIT.
 									Save the output to a file titled <i>info_content_taxa.txt</i>.
 									The output should have five columns.
-									<li>Column 1 should specify the dataset (mammals or yeast);</li>
+									<ul>
+										<li>Column 1 should specify the dataset (mammals or yeast);</li>
 									<li>Column 2 should specify the ortholog;</li>
 									<li>Column 3 should specify which metric is being calculated; and</li>
 									<li>Column 4 should specify the taxon that the metric is being calculated for</li>
 									<li>Column 5 should be the value of that metric.</li>
+									</ul>
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Links to PhyKIT documentation for each metric are provided in the text above.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in $(echo "mammals yeast");
-do 
+do&#32;
   for i in $(ls data_${dataset}/FILES_trimmed/);
   do
  	aln=$(echo "$i")
@@ -1003,32 +1005,32 @@ do
 done |tee info_content_taxa.txt
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									3) For each dataset, what three taxa have the best long branch score and RCVT values?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Modify the previous solution and use the sort function in UNIX.
 Also, lower values are better.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for metric in $(echo "lbs rcvt");
 do
   for i in $(echo "yeast mammals");
   do
     grep "$i" info_content_taxa.txt | awk '{print $4}' | sort | uniq | \
-	while read taxon ; 
-	do 
+	while read taxon ;&#32;
+	do&#32;
 	  avg=$(grep "$taxon" info_content_taxa.txt | grep "$metric" | awk '{s+=$5} END {print s/NR}') ;
-	  echo -e "${metric}\t${i}\t${taxon}\t${avg}" ; 
-	done | sort -k4,4 -n | head -n 3; 
+	  echo -e "${metric}\t${i}\t${taxon}\t${avg}" ;&#32;
+	done | sort -k4,4 -n | head -n 3;&#32;
   done ;
   echo ""
 done
@@ -1063,31 +1065,31 @@ Saccharomyces_mikatae, Saccharomyces_cerevisiae, and Saccharomyces_kudriavzevii 
 Species mentioned herein are unlikely contributing to error due to long branch attraction artifacts or compositional bias.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									4) For each dataset, what three taxa have the <i>worst</i> long branch score and RCVT values?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Modify the previous solution.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for metric in $(echo "lbs rcvt");
 do
   for i in $(echo "yeast mammals");
   do
     grep "$i" info_content_taxa.txt | awk '{print $4}' | sort | uniq | \
-	while read taxon ; 
-	do 
+	while read taxon ;&#32;
+	do&#32;
 	  avg=$(grep "$taxon" info_content_taxa.txt | grep "$metric" | awk '{s+=$5} END {print s/NR}') ;
-	  echo -e "${metric}\t${i}\t${taxon}\t${avg}" ; 
-	done | sort -k4,4 -nr | head -n 3; 
+	  echo -e "${metric}\t${i}\t${taxon}\t${avg}" ;&#32;
+	done | sort -k4,4 -nr | head -n 3;&#32;
   done ;
   echo ""
 done
@@ -1122,51 +1124,51 @@ Kluyveromyces_blattae, Saccharomyces_naganishii, and Kluyveromyces_polysporus ha
 Species mentioned herein may contribute to error due to long branch attraction artifacts or compositional bias.
 										</code></pre>
 									</details>
-									<br /><br />
-									<strong>3.2. Visualize information content from taxa</strong><br />
+									<br><br>
+									<strong>3.2. Visualize information content from taxa</strong><br>
 									The objective here is to learn how to make (near) publication-ready figures that summarize the distributions of the
 									taxon-level information content in both data matrices.
-									<br /><br />
+									<br><br>
 									1) Using R, Python, or any other method for plotting, plot the distribution of each metric. Note, the solution will be in
 									the R programming language since many scientists are familiar with it and there is extensive, easily accessible documentation
 									for plotting.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The R package ggplot2 can be very helpful for plotting. The facet_wrap() function will be very helpful for this data structure (i.e., long format).
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 # load R packages
 library(ggplot2)
 library(ggpubfigs)
 library(cowplot)
 
 # read in the data
-dat<-read.table("info_content_taxa.txt")
+dat&lt;-read.table("info_content_taxa.txt")
 
 # rename the columns
-colnames(dat) <- c("dataset", "gene", "metric", "taxon", "value")
+colnames(dat) &lt;- c("dataset", "gene", "metric", "taxon", "value")
 
-# split data by dataset 
-mdat<-dat[dat$dat=="mammals",]
-ydat<-dat[dat$dat=="yeast",]
+# split data by dataset&#32;
+mdat&lt;-dat[dat$dat=="mammals",]
+ydat&lt;-dat[dat$dat=="yeast",]
 
 # use ggplot2 and ggpubfigs to make the figure
-mplot<-ggplot(mdat, aes(taxon, value)) +
+mplot&lt;-ggplot(mdat, aes(taxon, value)) +
   geom_violin(fill="darkgrey") + geom_boxplot(width=0.2, fill="white", alpha=0.7) +
   facet_wrap(~metric, scales="free_y") + theme_simple() +
   scale_fill_manual(values = friendly_pal("ito_seven")) +
   facet_wrap(~metric, scales="free_y") +
   theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1))
 
-yplot<-ggplot(ydat, aes(taxon, value)) +
+yplot&lt;-ggplot(ydat, aes(taxon, value)) +
   geom_violin(fill="darkgrey") + geom_boxplot(width=0.2, fill="white", alpha=0.7) +
   facet_wrap(~metric, scales="free_y") + theme_simple() +
   scale_fill_manual(values = friendly_pal("ito_seven")) +
@@ -1175,31 +1177,31 @@ yplot<-ggplot(ydat, aes(taxon, value)) +
 
 plot_grid(mplot, yplot, nrow=2, align="htv")
 										</code></pre>
-										<center><img src="ub_sensitivity_files/distributions_of_information_content_across_taxa.png" alt="distributions_of_information_content_across_taxa.png"></center>
+										<div class="legacy-center"><img src="ub_sensitivity_files/distributions_of_information_content_across_taxa.png" alt="" width="1000" height="850" decoding="async" loading="lazy"></div>
 									</details>
-									<br /><br />
+									<br><br>
 									2) Examine the resulting distributions and determine if there are any other pontential outliers.
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 There are no other obvious outliers but visualization of the resulting distributions does indentify other taxa that may be problematic.
 For example, in the mammalian dataset, <i>Mus_musculus</i> has a long branch score higher than some other taxa.
 										</code></pre>
 									</details>
-									<br /><br />
-									<strong>3.3. Create subsampled data matrices and infer phylogenies</strong><br />
+									<br><br>
+									<strong>3.3. Create subsampled data matrices and infer phylogenies</strong><br>
 									Conduct phylogenomic subsampling analysis by removing the three taxa that have the worst long
 									branch score or RCVT scores. Like the previous section, reinfer the species tree using a
-									concatenation matrix that excludes that particular taxon.<br /><br />
+									concatenation matrix that excludes that particular taxon.<br><br>
 									Reinfer the species tree using IQTREE with the same models as in the previous section and with
 									the <i>-fast</i> parameter.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Suggested workflow:
 1) create a concatenation with all the data.
 2) Remove individual taxa from that data matrix using the BioKIT function <i>remove_fasta_entry</i>
@@ -1209,16 +1211,16 @@ Suggested workflow:
 To achieve this, one solution is to write one for loop for creating the concatenated matrices with all the data,
 a second for loop to generate the matrices with the individual taxon pruned, and a third loop that infers a
 phylogenetic tree from the resulting pruned matrices.
-										</code></pre>
+										</output_file></entry></fasta></code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 # generate concatenation matrices
 for dataset in mammals yeast ; do
-  ls data_${dataset}/FILES_trimmed/* > ${dataset}_all_alns.txt ;
+  ls data_${dataset}/FILES_trimmed/* &gt; ${dataset}_all_alns.txt ;
   pk_create_concat -a ${dataset}_all_alns.txt -p ${dataset}_all_data ;
 done
 
@@ -1232,7 +1234,7 @@ for metric in lbs rcvt; do
     done | sort -k4,4 -nr | head -n 3 | awk '{print $3}' | \
     while read indiv ; do
       echo "pruning $indiv from ${dataset}_all_data.fa only if ${dataset}_all_alns_${indiv}_pruned.fa does not exist"
-      [ ! -f "${dataset}_all_alns_${indiv}_pruned.fa" ] && bk_remove_fasta_entry ${dataset}_all_data.fa -e $indiv -o ${dataset}_all_alns_${indiv}_pruned.fa
+      [ ! -f "${dataset}_all_alns_${indiv}_pruned.fa" ] &amp;&amp; bk_remove_fasta_entry ${dataset}_all_data.fa -e $indiv -o ${dataset}_all_alns_${indiv}_pruned.fa
     done ;
   done ;
 done
@@ -1240,22 +1242,22 @@ done
 # infer phylogenetic trees using the pruned datasets
 for dataset in mammals yeast ; do
   for fasta in *${dataset}*pruned.fa ; do
-  [ "$dataset" == "mammals" ] && iqtree2 -s $fasta -pre $fasta -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fasta -pre $fasta -m LG+F+G4 -fast -seed 2016
+  [ "$dataset" == "mammals" ] &amp;&amp; iqtree2 -s $fasta -pre $fasta -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fasta -pre $fasta -m LG+F+G4 -fast -seed 2016
   done
 done
 										</code></pre>
-									</details>									
-									<br /><br />
-									<strong>3.4. Determine the impact of subsampling taxa on species tree inference</strong><br />
+									</details>
+									<br><br>
+									<strong>3.4. Determine the impact of subsampling taxa on species tree inference</strong><br>
 									1) Using the <i>rf_dist</i> function in PhyKIT, determine if removing taxa had any impact on phylogenetic stability.
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for tree in *${dataset}*pruned.fa.treefile ; do
-    rf=$([ "$dataset" == "mammals" ] && pk_rf_dist ./data_mammals/Mammals_2002_eMRC.tree $tree || pk_rf_dist ./data_yeast/Yeasts_2832_eMRC.tree $tree) ;
+    rf=$([ "$dataset" == "mammals" ] &amp;&amp; pk_rf_dist ./data_mammals/Mammals_2002_eMRC.tree $tree || pk_rf_dist ./data_yeast/Yeasts_2832_eMRC.tree $tree) ;
 	echo -e "${dataset}\t${tree}\t${rf}" | sed -e 's/best_scoring_mammals_//g' -e 's/best_scoring_yeast_//g' -e 's/.fa.treefile//g' ;
   done ;
 done
@@ -1273,30 +1275,30 @@ yeast	yeast_all_alns_Saccharomyces_naganishii_pruned	0	0.0
 These observations indicate that, like the previous analysis, the mammalian dataset is sensitive to taxon sampling.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									2) Determine what bipartitions are not well supported in the mammalian phylogeny. What is your interpretation of why these bipartitions
 									are not well supported?
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-Like before, use the <i>-sup</i> argument in IQTREE to map single gene phylogenies back onto the species tree and 
+<pre tabindex="0"><code class="codeblock">
+Like before, use the <i>-sup</i> argument in IQTREE to map single gene phylogenies back onto the species tree and&#32;
 visualize the resulting phylogeny in your favorite tree viewing program.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 # create a file with the phylogenies inferred using pruned taxa
-cat mammals_*pruned*treefile > mammals_pruned_trees.tre
+cat mammals_*pruned*treefile &gt; mammals_pruned_trees.tre
 
-# map phylogenies inferred using pruned taxa onto the species tree 
+# map phylogenies inferred using pruned taxa onto the species tree&#32;
 iqtree2 -t mammals_pruned_trees.tre -sup data_mammals/Mammals_2002_eMRC.tree
 
-Visualize the resulting output, mammals_pruned_trees.tre.suptree, in your favorite 
+Visualize the resulting output, mammals_pruned_trees.tre.suptree, in your favorite&#32;
 tree viewing software. Note that in this analysis bipartition support of 100% isn't possible
 for all bipartitions due to taxon sampling.
 
@@ -1307,46 +1309,50 @@ Thus, it is likely the similar drivers of incongruence are at play.
 Lastly, it is important to underscore that the yeast phylogeny remains stable using this analysis. Therefore, researchers can
 conclude that the yeast phylogeny is stable.
 										</code></pre>
-										<center><img src="ub_sensitivity_files/mammalian_phylogeny_pruned_suptree.png" alt="mammalian_phylogeny_pruned_suptree.png"></center>
+										<div class="legacy-center"><img src="ub_sensitivity_files/mammalian_phylogeny_pruned_suptree.png" alt="" width="2173" height="1553" decoding="async" loading="lazy"></div>
 									</details>
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
 								<hr>
-								<br />
+								<br>
 								<section id="Section4">
-									<h3>Section 4: Phylogenomic subsampling across sites</h3>
-									<strong>4.1. Summarize information content across sites</strong><br />
+									<h2>Section 4: Phylogenomic subsampling across sites</h2>
+									<strong>4.1. Summarize information content across sites</strong><br>
 									The objective of this section is to determine if phylogenomic inference is sensitive to specific sites.
-									<br /><br />
+									<br><br>
 									1) Numerous methods identify sites that may be sources of phylogenomic error.
 									These metrics include:
-									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#evolutionary-rate-per-site">Evolutionary rate:</a>
+									<ul>
+										<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#evolutionary-rate-per-site">Evolutionary rate:</a>
 										one minus the sum of squared frequency of different characters at a given site wherein values range from 0
 										(slow evolving; no diversity at the given site) to 1 (fast evolving; all characters appear only once).
 										Typically, fast-evolving sites are removed from analysis because they may be subject to saturation.
 									</li>
 									<li><a href="https://jlsteenwyk.com/PhyKIT/usage/index.html#compositional-bias-per-site">Compositional bias:</a>
 										site-wise chi-squared tests are conducted in an alignment to detect compositional biases.</li>
-									<br /><br />
-									2) For each concatenated matrix, calculate the evolutionary rate and compositional bias per site. Save all 
+										</ul>
+									<br><br>
+									2) For each concatenated matrix, calculate the evolutionary rate and compositional bias per site. Save all
 									results to one file with the following structure:
-									<li>Column 1 should specify the dataset (mammals or yeast);</li>
+									<ul>
+										<li>Column 1 should specify the dataset (mammals or yeast);</li>
 									<li>Column 2 should specify the method (evo. rate or comp. bias); and</li>
 									<li>The remaining columns can be the output from PhyKIT</li>
+									</ul>
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-Like before, use the <i>-sup</i> argument in IQTREE to map single gene phylogenies back onto the species tree and 
+<pre tabindex="0"><code class="codeblock">
+Like before, use the <i>-sup</i> argument in IQTREE to map single gene phylogenies back onto the species tree and&#32;
 visualize the resulting phylogeny in your favorite tree viewing program.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for method in comp_bias_per_site evo_rate_per_site ; do
   for dataset in mammals yeast; do
 	pk_${method} ${dataset}_all_data.fa | awk -v OFS='\t' -v method="$method" -v dataset="$dataset" '{print dataset, method, $0}'
@@ -1354,22 +1360,22 @@ for method in comp_bias_per_site evo_rate_per_site ; do
 done |tee site_wise_info_content.txt
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									3) Next, we will remove between 1000 and 9000 sites (step of 4000) that are the fastest evolving or
 									have the greatest degree of compositional bias. Typically, I would pick a much smaller step but
-									we will use a large step to save time.<br />
-									Additionally, there is no general consensus about how many 
-									sites should be removed during this analysis. The "best practice" will likely depend on many factors including 
-									the size of the full alignment. My personal recommendation would be to remove up to 20% of the full data matrix 
+									we will use a large step to save time.<br>
+									Additionally, there is no general consensus about how many
+									sites should be removed during this analysis. The "best practice" will likely depend on many factors including
+									the size of the full alignment. My personal recommendation would be to remove up to 20% of the full data matrix
 						            but, of course, as I just noted, this recommendation may vary depending on dataset size.
 
-									To remove a list of sites from an alignment, use the ClipKIT <i>cst</i> trimming mode, which stands for 
+									To remove a list of sites from an alignment, use the ClipKIT <i>cst</i> trimming mode, which stands for
 									<a href="https://jlsteenwyk.com/ClipKIT/advanced/index.html#custom-site-trimming-cst-mode">custom trimming mode</a>.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The cst method of trimming in ClipKIT requires a two column tab-delimited file. The first column is the site (starting with 1) and
 the second column is if the site should be removed (specified with the string "trim") or kept (specified with the string "keep").
 To streamline the user experience, researchers can also only specify which sites to trim (or keep) and ClipKIT will assume the others
@@ -1395,7 +1401,7 @@ cat auxiliary_file.txt
 2       trim
 
 
-format 3: specify what sites to keep 
+format 3: specify what sites to keep&#32;
 
 cat auxiliary_file.txt
 
@@ -1408,62 +1414,62 @@ cat auxiliary_file.txt
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for method in comp_bias_per_site evo_rate_per_site ; do
     for num_sites in `seq 1000 4000 9000` ; do
-	  grep "$dataset" site_wise_info_content.txt | grep "$method" | sort -k4,4 -nr | head -n ${num_sites} | awk -v OFS='\t' '{print $3, "trim"}' > sites_to_trim_${dataset}_${method}_${num_sites}.txt ;
+	  grep "$dataset" site_wise_info_content.txt | grep "$method" | sort -k4,4 -nr | head -n ${num_sites} | awk -v OFS='\t' '{print $3, "trim"}' &gt; sites_to_trim_${dataset}_${method}_${num_sites}.txt ;
 	  clipkit ${dataset}_all_data.fa -m cst -a sites_to_trim_${dataset}_${method}_${num_sites}.txt -o ${dataset}_${method}_${num_sites}sites_trimmed.fa ;
 	done ;
   done ;
 done
 										</code></pre>
 									</details>
-									<br /><br />
-									<strong>4.2. Infer phylogenies from subsampled data</strong><br />
-									Infer species trees from each trimmed dataset using IQTREE. As before, use the GTR+F+G4 model for the mammalian dataset 
+									<br><br>
+									<strong>4.2. Infer phylogenies from subsampled data</strong><br>
+									Infer species trees from each trimmed dataset using IQTREE. As before, use the GTR+F+G4 model for the mammalian dataset
 									and use the LG+F+G4 model for the yeast dataset. Similarly, use the <i>-fast</i> argument in IQTREE with the <i>seed</i>
-									argument set to 2016.<br />
+									argument set to 2016.<br>
 									Note, it is generally not best practice to use the same seed number over and over. We are only doing it for simplicity.
 									Experimentally, it is best to assign a random number to the seed.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
-User previously written for loops to quickly infer phylogenetic trees 
+<pre tabindex="0"><code class="codeblock">
+User previously written for loops to quickly infer phylogenetic trees&#32;
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for fa in ${dataset}*trimmed.fa ; do
-    [ "$dataset" == "mammals" ] && iqtree2 -s $fa -pre $fa -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fa -pre $fa -m LG+F+G4 -fast -seed 2016 ;
+    [ "$dataset" == "mammals" ] &amp;&amp; iqtree2 -s $fa -pre $fa -m GTR+F+G4 -fast -seed 2016 || iqtree2 -s $fa -pre $fa -m LG+F+G4 -fast -seed 2016 ;
   done ;
 done
 										</code></pre>
 									</details>
-									<br /><br />
-									<strong>4.3. Compare subsampled inferred trees to the species tree</strong><br />
+									<br><br>
+									<strong>4.3. Compare subsampled inferred trees to the species tree</strong><br>
 									1) Measure the Robinson-Foulds distance between each inferred phylogeny and the species tree.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 Iterate on a written loop to achieve this aim.
 										</code></pre>
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for dataset in mammals yeast ; do
   for method in comp_bias_per_site evo_rate_per_site ; do
 	for num_sites in `seq 1000 4000 9000` ; do
@@ -1491,28 +1497,28 @@ yeast	evo_rate_per_site	5000	0	0.0
 yeast	evo_rate_per_site	9000	0	0.0
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									2) What is your interpretation of these results?
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The mammalian phylogeny is sensitive to removing sites with compositional bias and fast evolutionary rates.
 
 In contrast, the yeast phylogeny remains stable.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 									3) Map the resulting mammalian phylogenies onto the species tree using IQTREE. While mapping these results, make sure to map phylogenies
 									from datasets pruned using each method separately. In other words, map phylogenies inferred using evolutionary rate as a subsampling method
 									separately from phylogenies inferred using data subsampled based on compositional bias. Next, determine which bipartitions are
 									unstable using your favorite visualization method.
 									<details>
 										<summary>
-											Hint 
+											Hint
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 As you have done before, use the -sup argument in IQTREE.
 
 Also, among the many options you have, iTOL is a great user-friendly program to visualize phylogenetic trees.
@@ -1520,108 +1526,98 @@ Also, among the many options you have, iTOL is a great user-friendly program to 
 									</details>
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 for method in evo_rate_per_site comp_bias_per_site ; do
-  cat mammals_${method}*treefile > mammals_site_subsampling_${method}_trees.tre ;
+  cat mammals_${method}*treefile &gt; mammals_site_subsampling_${method}_trees.tre ;
   iqtree2 -t mammals_site_subsampling_${method}_trees.tre -sup data_mammals/Mammals_2002_eMRC.tree ;
 done
 
 Below, the resulting phylogenies are depicted.
 
-The first phylogeny is the tree with support values from phylogenies inferred using compositional bias 
-as a subsampling strategy. The second phylogeny has support values from phylogenies inferred from 
+The first phylogeny is the tree with support values from phylogenies inferred using compositional bias&#32;
+as a subsampling strategy. The second phylogeny has support values from phylogenies inferred from&#32;
 mapping phylogenies inferred from subsampling the full data matrix based on site-wise evolutionary rate.
 										</code></pre>
-										<br /><br />
-										<center><img src="ub_sensitivity_files/support_values_from_subsampling_comp_bias.png" alt="support_values_from_subsampling_comp_bias.png"></center>
-										<center><img src="ub_sensitivity_files/support_values_from_subsampling_evo_rates.png" alt="support_values_from_subsampling_evo_rates.png"></center>
+										<br><br>
+										<div class="legacy-center"><img src="ub_sensitivity_files/support_values_from_subsampling_comp_bias.png" alt="" width="2173" height="1553" decoding="async" loading="lazy"></div>
+										<div class="legacy-center"><img src="ub_sensitivity_files/support_values_from_subsampling_evo_rates.png" alt="" width="2173" height="1553" decoding="async" loading="lazy"></div>
 									</details>
-									<br /><br />
+									<br><br>
 									4) What is your interpretation of the results?
 									<details>
 										<summary>
-											Solution 
+											Solution
 										</summary>
-										<pre><code class="codeblock" style="background:#EBEDEF">
+<pre tabindex="0"><code class="codeblock">
 The same branches as identified before have signatures of incongruence. Thus, our interpretation remains the same.
 
-However, in the analysis of the evolutionary rate-based subsampling, an additiona bipartition does not have full support. 
+However, in the analysis of the evolutionary rate-based subsampling, an additiona bipartition does not have full support.&#32;
 This bipartition is at the ancestor of <i>Tupaia belangeri</i> and <i>Musc musculus</i>.
 										</code></pre>
 									</details>
-									<br /><br />
+									<br><br>
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
 								<hr>
 								<section id="Closing_remarks">
-									<h3>Closing remarks</h3>
+									<h2>Closing remarks</h2>
 									<p>
-										<strong>Summary.</strong><br />
+										<strong>Summary.</strong><br>
 										In this tutorial, we conducted phylogenomic subsampling at three levels: taxa, genes, and sites.
 										The workflow executed here can be used to identify unstable bipartitions in a phylogeny.
 										Unstable bipartitions warrant further dissection, which can lead to determining underlying drivers
 										of incongruence.
-										<br /><br />
+										<br><br>
 										As a reminder, there are two classes for types of errors in phylogenomic studies:
-										<li>Biological factors: evolutionary processes that can contribute to variation in the evolutionary history of loci, which may differ from the species tree</li>
+										</p><ul>
+											<li>Biological factors: evolutionary processes that can contribute to variation in the evolutionary history of loci, which may differ from the species tree</li>
 										<li>Analytical factors: errors introduced during or shortcomings of analytical approaches</li>
+										</ul>
 										Additionally, this tutorial should not be thought of as <i>the</i> phylogenomic subsampling workflow, but one of many.
 										Other researchers have developed compelling tools that can facilitate conducting diverse types of sensitivity / phylogenomic subsampling analysis.
-										<br /><br />
-										<strong>Additional reading.</strong><br />
+										<br><br>
+										<strong id="References">Additional reading.</strong><br>
 										Ultimately, phylogenomic subsampling and sensitivity anlaysis is part of a large canon of work that aims to identify
 										phylogenomically informative loci to help reconstruct the Tree of Life. Here is additional reading that follows a similar theme.
-										<li>Koch. <a href="https://academic.oup.com/mbe/article/38/9/4025/6275248">Phylogenomic subsampling and the search for phylogenetically reliable loci.</a> <i>Molecular Biology and Evolution.</i> DOI: 10.1093/molbev/msab151</li>
-										<li>Salichos & Rokas. <a href="Inferring ancient divergences requires genes with strong phylogenetic signals">Inferring ancient divergences requires genes with strong phylogenetic signals.</a> <i>Nature.</i> DOI: 10.1038/nature12130</li>
+										<ul>
+											<li>Koch. <a href="https://academic.oup.com/mbe/article/38/9/4025/6275248">Phylogenomic subsampling and the search for phylogenetically reliable loci.</a> <i>Molecular Biology and Evolution.</i> DOI: 10.1093/molbev/msab151</li>
+										<li>Salichos &amp; Rokas. <a href="https://doi.org/10.1038/nature12130">Inferring ancient divergences requires genes with strong phylogenetic signals.</a> <i>Nature.</i> DOI: 10.1038/nature12130</li>
 										<li>Steenwyk et al. <a href="https://journals.asm.org/doi/full/10.1128/mbio.00925-19">A Robust Phylogenomic Time Tree for Biotechnologically and Medically Important Fungi in the Genera Aspergillus and Penicillium.</a> <i>mBio.</i> DOI: 10.1128/mbio.00925-19</li>
 										<li>Edwards. <a href="https://onlinelibrary.wiley.com/doi/10.1111/zsc.12210">Phylogenomic subsampling: a brief review.</a> <i>Zoologica Scripta.</i> DOI: 10.1111/zsc.12210</li>
-										<br /><br />
-										<strong>Acknowledgements.</strong><br />
-										This tutorial was written for the University of Barcelona advanced course titled <i>Phylogenomics and Population Genomics: Inference and Applications</i>. 
-										<a href="ub_sensitivity_files/ub_sensitivity_analysis.pdf" target="_blank">Lecture slides are available here</a>. I especially want to thank
+										</ul>
+										<br><br>
+										<strong>Acknowledgements.</strong><br>
+										This tutorial was written for the University of Barcelona advanced course titled <i>Phylogenomics and Population Genomics: Inference and Applications</i>.
+										<a href="ub_sensitivity_files/ub_sensitivity_analysis.pdf" target="_blank" rel="noopener">Lecture slides are available here</a>. I especially want to thank
 										the organizers for their invitation as well as Gemma I. Martínez-Redondo for her help in effectively teaching this tutorial. This includes providing feedback
-										on earlier versions of this tutorial as well as helping students in real time. Thank you so much!<br />
-										<br />
+										on earlier versions of this tutorial as well as helping students in real time. Thank you so much!<br>
+										<br>
 										At the time of writing this tutorial, I am a Howard Hughes Medical Institute Awardee of the Life Sciences Research Foundation. Similarly, I am an advisor for Forensis Group Inc.
-										<br /><br /><br />
-										<strong>Thank you!</strong><br />
+										<br><br><br>
+										<strong>Thank you!</strong><br>
 										Thank you so much for taking this tutorial. Part of my goal is to democratize bioinformatics and I am excited by every opportunity to do so.
 										So, sincerely, thank you for your time and attention throughout this section on phylogenomic subsampling.
-									</p>
+
 								</section>
-								<center><a href="#Top" class="goto-pub scrolly">Top of page</a></center>
-							</section>
-						</div>
-					</div>
-				</div>
-			</article>
-
-			<!-- Footer -->
-				<footer id="footer">
-					<ul class="icons">
-						<li><a href="https://twitter.com/jlsteenwyk" class="icon brands alt fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&hl=en" class="icon brands alt fa-google" aria-label="Google"><span class="label">Google</span></a></li>
-						<li><a href="https://github.com/JLSteenwyk" class="icon brands alt fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/jlsteenwyk/" class="icon brands alt fa-linkedin-in" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
-						<li><a href="../contact.html" class="icon solid alt fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; <span class="current-year"></span> Jacob L. Steenwyk</li>
-					</ul>
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="../assets/js/jquery.min.js"></script>
-			<script src="../assets/js/jquery.scrolly.min.js"></script>
-			<script src="../assets/js/jquery.dropotron.min.js"></script>
-			<script src="../assets/js/browser.min.js"></script>
-			<script src="../assets/js/breakpoints.min.js"></script>
-			<script src="../assets/js/util.js"></script>
-			<script src="../assets/js/main.js"></script>
-
-	</body>
+								<div class="legacy-center"><a href="#Top" class="up-link">Back to top</a></div>
+    </article>
+  </div>
+</main>
+<footer id="footer">
+  <div class="wrap footer-row">
+    <span class="copyright">© <span class="current-year"></span> Jacob L. Steenwyk</span>
+    <nav aria-label="Profiles and contact">
+      <a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/JLSteenwyk">GitHub</a>
+      <a href="https://bsky.app/profile/jlsteenwyk.bsky.social">Bluesky</a>
+      <a href="https://www.linkedin.com/in/jlsteenwyk/">LinkedIn</a>
+      <a href="https://twitter.com/jlsteenwyk">Twitter</a>
+      <a href="../contact.html">Email</a>
+    </nav>
+    <a class="back-top" href="#Top">Top <svg class="icon icon-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</footer>
+</body>
 </html>

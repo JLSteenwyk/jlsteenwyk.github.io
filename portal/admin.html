@@ -1,196 +1,183 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<title>Admin | Client Portal</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="robots" content="noindex, nofollow" />
-		<link rel="stylesheet" href="../assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="../assets/css/main.min.css" />
-		<link rel="stylesheet" href="../assets/css/portal.css" />
-		<link rel="icon" href="../images/website_flavicon_network.png">
-		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
-		<!-- Quill -->
-		<link href="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.snow.css" rel="stylesheet" />
-	</head>
-	<body class="sparkit-theme is-preload page-portal">
-		<article id="Top">
-			<div id="page-wrapper">
-			<!-- Header -->
-				<header id="header">
-					<nav id="nav">
-						<ul>
-							<li><a href="../index.html#content" class="nav-link">About</a></li>
-							<li><a href="../publications.html" class="nav-link">Publications</a></li>
-							<li><a href="../news.html" class="nav-link">News</a></li>
-							<li><a href="../software.html" class="nav-link">Software</a></li>
-							<li><a href="../curriculum_vitae.html" class="nav-link">CV</a></li>
-							<li><a href="../resources.html" class="nav-link">Resources</a></li>
-							<li><a href="../contact.html" class="nav-link">Contact</a></li>
-						</ul>
-					</nav>
-				</header>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Admin panel | Jacob L. Steenwyk</title>
+  <meta name="theme-color" content="#faf9f4"/>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/portfolio/mark.svg"/>
+  <link rel="stylesheet" href="../assets/css/portfolio.css"/>
+  <link rel="stylesheet" href="../assets/css/portal.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.snow.css"/>
+  <link rel="stylesheet" href="../assets/css/collections.css"/>
+<script defer src="../assets/js/portfolio.js"></script>
+</head>
+<body id="Top" class="collection private page-portal">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead" id="header">
+  <div class="wrap header-row" id="titleBar">
+    <a href="../index.html" class="signature" aria-label="Jacob L. Steenwyk, home"><img class="portrait" src="../images/17225603.jpeg" width="460" height="460" alt=""/>Jacob L. Steenwyk</a>
+    <button type="button" class="toggle" aria-controls="navPanel" aria-expanded="false">Menu <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div id="navPanel">
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html#content" class="nav-link">About</a></li>
+          <li><a href="../publications.html" class="nav-link">Publications</a></li>
+          <li><a href="../software.html" class="nav-link">Software</a></li>
+          <li><a href="../news.html" class="nav-link">News</a></li>
+          <li><a href="../curriculum_vitae.html" class="nav-link">CV</a></li>
+          <li><a href="../resources.html" class="nav-link">Resources</a></li>
+          <li><a href="../contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <header class="collection-head">
+    <h1>Admin panel</h1>
 
-			<!-- Main -->
-				<div id="main" class="wrapper style1">
-					<div class="container">
-						<section id="content">
-							<header class="major">
-								<h2>Admin Panel</h2>
-							</header>
+  </header>
+  <div class="collection-layout">
+    <article id="content" class="work">
 
-							<div class="portal-topbar">
-								<span class="portal-topbar-user" id="user-greeting"></span>
-								<button class="portal-btn portal-btn-secondary portal-btn-small" id="logout-btn">Sign Out</button>
-							</div>
+<div class="portal-topbar">
+        <span class="portal-topbar-user" id="user-greeting"></span>
+        <button class="portal-btn portal-btn-secondary portal-btn-small" id="logout-btn">Sign Out</button>
+      </div>
 
-							<!-- Tabs -->
-							<div class="portal-tabs">
-								<button class="portal-tab active" data-tab="clients">Clients</button>
-								<button class="portal-tab" data-tab="users">Users</button>
-								<button class="portal-tab" data-tab="pages">Pages</button>
-							</div>
+      <!-- Tabs -->
+      <div class="portal-tabs">
+        <button class="portal-tab active" data-tab="clients">Clients</button>
+        <button class="portal-tab" data-tab="users">Users</button>
+        <button class="portal-tab" data-tab="pages">Pages</button>
+      </div>
 
-							<!-- ─── Clients Tab ─── -->
-							<div class="portal-tab-panel active" id="tab-clients">
-								<h3>Create Client</h3>
-								<div class="portal-form-row">
-									<div class="portal-field">
-										<label for="client-name">Client Name</label>
-										<input type="text" id="client-name" placeholder="Acme Corp" />
-									</div>
-									<div class="portal-field" style="flex:0 0 auto;">
-										<label>&nbsp;</label>
-										<button class="portal-btn portal-btn-primary portal-btn-small" id="create-client-btn">Create</button>
-									</div>
-								</div>
-								<div id="client-msg"></div>
+      <!-- ─── Clients Tab ─── -->
+      <div class="portal-tab-panel active" id="tab-clients">
+        <h2>Create Client</h2>
+        <div class="portal-form-row">
+          <div class="portal-field">
+            <label for="client-name">Client Name</label>
+            <input type="text" id="client-name" placeholder="Acme Corp">
+          </div>
+          <div class="portal-field" style="flex:0 0 auto;">
+            <label>&nbsp;</label>
+            <button class="portal-btn portal-btn-primary portal-btn-small" id="create-client-btn">Create</button>
+          </div>
+        </div>
+        <div id="client-msg"></div>
 
-								<h3>Existing Clients</h3>
-								<div id="clients-list">
-									<p class="portal-loading">Loading&hellip;</p>
-								</div>
-							</div>
+        <h2>Existing Clients</h2>
+        <div id="clients-list">
+          <p class="portal-loading">Loading…</p>
+        </div>
+      </div>
 
-							<!-- ─── Users Tab ─── -->
-							<div class="portal-tab-panel" id="tab-users">
-								<h3>Create User</h3>
-								<div class="portal-form-row">
-									<div class="portal-field">
-										<label for="user-email">Email</label>
-										<input type="email" id="user-email" placeholder="user@example.com" />
-									</div>
-									<div class="portal-field">
-										<label for="user-password">Password</label>
-										<input type="text" id="user-password" placeholder="min 6 chars" />
-									</div>
-									<div class="portal-field">
-										<label for="user-display-name">Display Name</label>
-										<input type="text" id="user-display-name" placeholder="Jane Smith" />
-									</div>
-									<div class="portal-field">
-										<label for="user-client-select">Client</label>
-										<select id="user-client-select">
-											<option value="">-- Select client --</option>
-										</select>
-									</div>
-									<div class="portal-field" style="flex:0 0 auto;">
-										<label>&nbsp;</label>
-										<button class="portal-btn portal-btn-primary portal-btn-small" id="create-user-btn">Create</button>
-									</div>
-								</div>
-								<div id="user-msg"></div>
+      <!-- ─── Users Tab ─── -->
+      <div class="portal-tab-panel" id="tab-users">
+        <h2>Create User</h2>
+        <div class="portal-form-row">
+          <div class="portal-field">
+            <label for="user-email">Email</label>
+            <input type="email" id="user-email" placeholder="user@example.com">
+          </div>
+          <div class="portal-field">
+            <label for="user-password">Password</label>
+            <input type="text" id="user-password" placeholder="min 6 chars">
+          </div>
+          <div class="portal-field">
+            <label for="user-display-name">Display Name</label>
+            <input type="text" id="user-display-name" placeholder="Jane Smith">
+          </div>
+          <div class="portal-field">
+            <label for="user-client-select">Client</label>
+            <select id="user-client-select">
+              <option value="">-- Select client --</option>
+            </select>
+          </div>
+          <div class="portal-field" style="flex:0 0 auto;">
+            <label>&nbsp;</label>
+            <button class="portal-btn portal-btn-primary portal-btn-small" id="create-user-btn">Create</button>
+          </div>
+        </div>
+        <div id="user-msg"></div>
 
-								<h3>Existing Users</h3>
-								<div id="users-list">
-									<p class="portal-loading">Loading&hellip;</p>
-								</div>
-							</div>
+        <h2>Existing Users</h2>
+        <div id="users-list">
+          <p class="portal-loading">Loading…</p>
+        </div>
+      </div>
 
-							<!-- ─── Pages Tab ─── -->
-							<div class="portal-tab-panel" id="tab-pages">
-								<h3 id="page-form-title">Create Page</h3>
-								<div class="portal-form-row">
-									<div class="portal-field">
-										<label for="page-client-select">Client</label>
-										<select id="page-client-select">
-											<option value="">-- Select client --</option>
-										</select>
-									</div>
-									<div class="portal-field">
-										<label for="page-title">Page Title</label>
-										<input type="text" id="page-title" placeholder="Project Update" />
-									</div>
-									<div class="portal-field">
-										<label for="page-sort">Sort Order</label>
-										<input type="number" id="page-sort" value="0" min="0" />
-									</div>
-								</div>
+      <!-- ─── Pages Tab ─── -->
+      <div class="portal-tab-panel" id="tab-pages">
+        <h2 id="page-form-title">Create Page</h2>
+        <div class="portal-form-row">
+          <div class="portal-field">
+            <label for="page-client-select">Client</label>
+            <select id="page-client-select">
+              <option value="">-- Select client --</option>
+            </select>
+          </div>
+          <div class="portal-field">
+            <label for="page-title">Page Title</label>
+            <input type="text" id="page-title" placeholder="Project Update">
+          </div>
+          <div class="portal-field">
+            <label for="page-sort">Sort Order</label>
+            <input type="number" id="page-sort" value="0" min="0">
+          </div>
+        </div>
 
-								<div class="portal-field" style="margin-bottom: 1em;">
-									<label for="html-file-upload">Upload HTML File</label>
-									<div style="display: flex; align-items: center; gap: 1em; flex-wrap: wrap;">
-										<input type="file" id="html-file-upload" accept=".html,.htm" />
-										<span id="html-file-name" style="color: #4a5568; font-size: 0.9em;"></span>
-									</div>
-								</div>
+        <div class="portal-field" style="margin-bottom: 1em;">
+          <label for="html-file-upload">Upload HTML File</label>
+          <div style="display: flex; align-items: center; gap: 1em; flex-wrap: wrap;">
+            <input type="file" id="html-file-upload" accept=".html,.htm">
+            <span id="html-file-name" style="color: #4a5568; font-size: 0.9em;"></span>
+          </div>
+        </div>
 
-								<p style="margin-bottom: 0.5em; color: #6b7264; font-size: 0.9em;">Or write content with the editor:</p>
-								<div class="portal-editor-wrap">
-									<div id="quill-editor"></div>
-								</div>
+        <p style="margin-bottom: 0.5em; color: #6b7264; font-size: 0.9em;">Or write content with the editor:</p>
+        <div class="portal-editor-wrap">
+          <div id="quill-editor"></div>
+        </div>
 
-								<div style="margin: 1em 0; display: flex; gap: 0.5em; flex-wrap: wrap;">
-									<button class="portal-btn portal-btn-primary portal-btn-small" id="save-page-btn">Save Page</button>
-									<button class="portal-btn portal-btn-secondary portal-btn-small portal-hidden" id="cancel-edit-btn">Cancel Edit</button>
-								</div>
-								<div id="page-msg"></div>
+        <div style="margin: 1em 0; display: flex; gap: 0.5em; flex-wrap: wrap;">
+          <button class="portal-btn portal-btn-primary portal-btn-small" id="save-page-btn">Save Page</button>
+          <button class="portal-btn portal-btn-secondary portal-btn-small portal-hidden" id="cancel-edit-btn">Cancel Edit</button>
+        </div>
+        <div id="page-msg"></div>
 
-								<h3>Existing Pages</h3>
-								<div id="pages-list">
-									<p class="portal-loading">Loading&hellip;</p>
-								</div>
-							</div>
-
-						</section>
-					</div>
-				</div>
-			</article>
-
-			<!-- Footer -->
-				<footer id="footer">
-					<ul class="icons">
-						<li><a href="https://twitter.com/jlsteenwyk" class="icon brands alt fa-twitter" aria-label="Twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&hl=en" class="icon brands alt fa-google" aria-label="Google"><span class="label">Google</span></a></li>
-						<li><a href="https://github.com/JLSteenwyk" class="icon brands alt fa-github" aria-label="GitHub"><span class="label">GitHub</span></a></li>
-						<li><a href="https://www.linkedin.com/in/jlsteenwyk/" class="icon brands alt fa-linkedin-in" aria-label="LinkedIn"><span class="label">LinkedIn</span></a></li>
-						<li><a href="../contact.html" class="icon solid alt fa-envelope" aria-label="Email"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; <span class="current-year"></span> Jacob L. Steenwyk</li>
-					</ul>
-				</footer>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="../assets/js/jquery.min.js"></script>
-			<script src="../assets/js/browser.min.js"></script>
-			<script src="../assets/js/breakpoints.min.js"></script>
-			<script src="../assets/js/util.js"></script>
-			<script src="../assets/js/main.js"></script>
-
-			<!-- Firebase -->
-			<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-			<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-			<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-			<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
-			<script src="../assets/js/firebase-config.js"></script>
-			<script src="../assets/js/portal-auth.js"></script>
-
-			<!-- Quill -->
-			<script src="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.js"></script>
-
-			<script src="../assets/js/portal-admin.js"></script>
-	</body>
+        <h2>Existing Pages</h2>
+        <div id="pages-list">
+          <p class="portal-loading">Loading…</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+<footer id="footer">
+  <div class="wrap footer-row">
+    <span class="copyright">© <span class="current-year"></span> Jacob L. Steenwyk</span>
+    <nav aria-label="Profiles and contact">
+      <a href="https://scholar.google.com/citations?user=VXV2j6gAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/JLSteenwyk">GitHub</a>
+      <a href="https://bsky.app/profile/jlsteenwyk.bsky.social">Bluesky</a>
+      <a href="https://www.linkedin.com/in/jlsteenwyk/">LinkedIn</a>
+      <a href="https://twitter.com/jlsteenwyk">Twitter</a>
+      <a href="../contact.html">Email</a>
+    </nav>
+    <a class="back-top" href="#Top">Top <svg class="icon icon-up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+<script src="../assets/js/firebase-config.js"></script>
+<script src="../assets/js/portal-auth.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/quill@2/dist/quill.js"></script>
+<script src="../assets/js/portal-admin.js"></script>
+</body>
 </html>

@@ -96,7 +96,7 @@ main:focus, #content[tabindex]:focus { outline: none; }
   gap: 1.3rem; font-size: 1rem; padding: .9rem 1.3rem; justify-content: center; min-height: 3.25rem;
 }
 .button.primary, .button:hover { background: var(--accent); color: #fff; }
-.button.primary:hover { background: var(--dark); border-color: var(--dark); }
+.button.primary:hover { background: var(--dark); border-color: var(--dark); color: #fff; }
 button .icon, .button .icon, .inline-link .icon { transition: transform .15s ease-out; }
 :is(.button,.inline-link):hover .icon-arrow { transform: translateX(3px); }
 :is(.button,.inline-link):hover .icon-out { transform: translate(2px,-2px); }
@@ -426,7 +426,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .return-search:hover { border-color: var(--accent); }
 
 /* Publications */
-.library { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 22%); gap: 6.25%; }
+.library { display: grid; grid-template-columns: minmax(0, 1fr) minmax(218px, 20.6%); gap: 6.25%; }
 .pub-card {
   border-top: 1px solid var(--line); display: grid; grid-template-columns: 2.5rem minmax(0, 1fr);
   gap: .85rem; padding-block: 1.55rem; font-size: 1rem; scroll-margin-top: 1rem; overflow-wrap: anywhere;
@@ -464,24 +464,23 @@ body:has(dialog[open]) { overflow: hidden; }
 .pub-badges iframe { max-width: 100%; }
 #writing h2 { padding: 2.5rem 0 1.2rem; font-size: 2.25rem; }
 #Published[hidden] + #writing h2 { padding-top: 0; }
-#sidebar { border-top: 1px solid var(--line); align-self: start; }
+#sidebar { align-self: start; }
 #sidebar h2 { font-size: 1.55rem; }
-.cover-controls { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; justify-content: space-between; margin: 1.4rem 0 1.1rem; }
-.cover-steps { display: flex; gap: .25rem; }
-.cover-steps button {
-  display: grid; place-items: center; padding: .42rem; border-radius: 50%;
-  border: 1px solid var(--line); color: var(--accent);
+#papers-heading, #sidebar #covers-heading {
+  font-size: clamp(1.75rem, 2.1vw, 2rem); line-height: 1.2; margin: .7rem 0 1.45rem;
 }
-.cover-steps button:hover { border-color: var(--accent); }
-.cover-steps [data-offset="-1"] .icon { transform: rotate(180deg); }
-.cover { display: block; text-decoration: none; color: var(--muted); font-size: .9rem; }
-.cover:hover b { color: var(--accent); text-decoration: underline; }
-html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
+.covers-jump { display: none; }
+.cover-gallery { display: grid; gap: 2.1rem; }
+.cover {
+  display: block; color: #0064b9; text-decoration-color: currentColor;
+  font-size: 1.05rem; line-height: 1.5; text-underline-offset: .12em;
+}
+.cover:hover { color: #003b78; }
 .cover img {
-  display: block; width: 100%; max-width: 18rem; box-shadow: 0 6px 12px #1825210d;
-  border: 1px solid var(--line); aspect-ratio: .76; object-fit: contain; background: white;
+  display: block; width: 100%; height: auto; border: 1px solid var(--ink);
+  border-radius: 4px; background: white;
 }
-.cover b { display: block; color: var(--ink); margin-top: 1.05rem; font-size: 1rem; }
+.cover span { display: block; }
 .citation-key { margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--line); font-size: .925rem; }
 .citation-key h2 { margin-bottom: .8rem; }
 .citation-key dl { margin-top: .75rem; display: grid; grid-template-columns: 1.15rem 1fr; }
@@ -512,9 +511,10 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
   .page-head { align-items: start; flex-direction: column; gap: .9rem; }
   .page-head .button { font-size: .94rem; }
   .library { display: block; }
-  #sidebar { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-  .citation-key { margin-top: 0; border: 0; }
-  .cover img { max-width: 14rem; }
+  #sidebar { margin-top: 2.75rem; }
+  .covers-jump { display: inline-flex; min-height: 2.75rem; align-items: center; }
+  .cover { width: min(100%, 15rem); }
+  .citation-key { max-width: 34rem; }
   .news-item { grid-template-columns: 4.5rem 1fr 9rem; gap: 1rem; }
 }
 @media (max-width: 650px) {
@@ -543,8 +543,6 @@ html:not(.js) .cover + .cover:not([hidden]) { margin-top: 1rem; }
   .news-date, .news-by { font-size: .875rem; }
   .news-by { gap: .35rem; }
   .page-news .archive > h3 { font-size: 2.05rem; }
-  #sidebar { display: block; }
-  .cover { width: min(100%, 16rem); }
 }
 @media (max-width: 380px) {
   .page-publications .select-field { flex-basis: 100% !important; }
