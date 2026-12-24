@@ -265,6 +265,20 @@
   ],
   "publications": [
     {
+      "authors": "103. <strong>Steenwyk, J.L.</strong>",
+      "title": "<u>ClustKIT improves protein family recovery at low sequence identity.</u>",
+      "status": "<strong><i>Submitted.</i></strong>",
+      "links": [
+        "https://github.com/JLSteenwyk/clustkit",
+        "https://jlsteenwyk.com/clustkit/"
+      ],
+      "bold": [
+        "Steenwyk, J.L.",
+        "Submitted."
+      ],
+      "badges": []
+    },
+    {
       "authors": "102. Aime, M.C., U. Kõljalg, T.W. May, K. Bensch, M. Bradshaw, G. Cardinali, P.W. Crous, J.Z. Groenewald, L. Guzmán-Dávalos, D.L. Hawksworth, M. Hernández-Restrepo, D. Hibbett, K.D. Hyde, E. Malosso, R.H. Nilsson, A. Rosling, N. Schoutteten, M. Stadler, A.M. Vasco-Palacios, C.M. Visagie, N. Wijayawardene, A. Yurkov, K. Abarenkov, H.A. Ariyawansa, J.P.M. Araújo, C. Baschien, M. Bakhshi, M. Bendiksby, M. Chuvochina, A. Conti, E. D'hooge, V. Flores-Almaraz, B. Furneaux, G.W. Griffith, D. Hernández-Hernández, J. Houbraken, G. Jones, P. Kirk, Y. Marin-Felix, W. Meyer, I. Pyrri, T. Rämä, V. Robert, <strong>J.L. Steenwyk</strong>, D. Stephens, L. Tedersoo, M. Thines, D. Vu, J. Xu, N. Zhang, &amp; R. Lücking.",
       "title": "<u>How to name dark fungal taxa outside the Code: The International Standard to Catalogue Dark Fungal Taxa (ISCDFT).</u>",
       "status": "<strong><i>Submitted.</i></strong>",
@@ -287,15 +301,26 @@
       "badges": []
     },
     {
-      "authors": "100. Cao, X.*, C. Liu*, D. Liu*, <strong>J.L. Steenwyk</strong>, X. Zhong, Y. Wang, H. Liu, Y. Wang, Q. Zhang, X.-X. Shen, Z. Qu^, &amp; Y. Li^.",
-      "title": "<u>The evolution and function of eukaryote-to-cyanobacteria horizontal gene transfer.</u>",
-      "status": "<strong><i>Submitted.</i></strong>",
-      "links": [],
+      "authors": "100. Cao, X.*, C. Liu*, D. Liu*, Y. Wang*, <strong>J.L. Steenwyk</strong>, X. Zhong, Y. Wang, H. Liu, Q. Zhang, X.-X. Shen, Z. Qu, C. Shao, S. Li, &amp; Y. Li^ (2026).",
+      "title": "<a href=\"publication_pdfs/2026_Cao_etal_PNAS.pdf\">The evolution and function of eukaryote-to-cyanobacteria horizontal gene transfer.</a>",
+      "status": "<strong><i>PNAS</i></strong>. DOI: 10.1073/pnas.2630965123.",
+      "links": [
+        "publication_pdfs/2026_Cao_etal_PNAS.pdf"
+      ],
       "bold": [
         "J.L. Steenwyk",
-        "Submitted."
+        "PNAS"
       ],
-      "badges": []
+      "badges": [
+        [
+          "dimensions",
+          "10.1073/pnas.2630965123"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1073/pnas.2630965123"
+        ]
+      ]
     },
     {
       "authors": "99. <strong>Steenwyk, J.L.</strong> (2026).",

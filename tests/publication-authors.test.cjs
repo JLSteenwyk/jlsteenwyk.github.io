@@ -8,7 +8,7 @@ test('without JavaScript every lengthy author list is open and complete', () => 
   const dom = new JSDOM(fs.readFileSync('publications.html', 'utf8'));
   try {
     const lists = [...dom.window.document.querySelectorAll('.pub-author-details')];
-    assert.equal(lists.length, 24);
+    assert.equal(lists.length, 25);
     assert.ok(lists.every(details => details.open && details.querySelector('.pub-author-list').textContent.length > 0));
   } finally { dom.window.close(); }
 });

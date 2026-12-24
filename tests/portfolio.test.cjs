@@ -422,7 +422,7 @@ test('paper summaries can be read without JavaScript or combined with the existi
     assert.deepEqual(visible().map(c => c.id), ['paper-31']);
     doc.querySelector('[data-reset]').click();
     assert.equal(brief.checked, false);
-    assert.equal(visible().length, 108);
+    assert.equal(visible().length, 109);
     assert.equal(window.location.search, '');
   } finally { original.window.close(); dom.window.close(); }
 });
