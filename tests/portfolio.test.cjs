@@ -288,10 +288,28 @@ test('DOI buttons and citation badges identify the paper being displayed', () =>
   } finally { dom.window.close(); }
 });
 
-test('local publication filters combine author, text, type, year and available PDF', () => {
+test('submitted papers lead and the rest run from newest to oldest with descending numbers', () => {
+  const dom = read('publications');
+  try {
+    const cards = [...dom.window.document.querySelectorAll('#Published .pub-card')];
+    const submitted = cards.filter(card => card.dataset.kind === 'submitted');
+    assert.deepEqual(cards.slice(0, submitted.length), submitted);
+    const years = cards.slice(submitted.length).map(card => Number(card.dataset.year));
+    assert.deepEqual(years, [...years].sort((a, b) => b - a));
+    cards.forEach((card, i) => {
+      const number = String(cards.length - i);
+      assert.equal(card.querySelector('.pub-number').textContent, number + '.');
+      const label = card.querySelector('.paper-summary .sr-only');
+      if (label) assert.equal(label.textContent, ' for paper ' + number);
+    });
+    assert.equal(new Set(cards.map(card => card.id)).size, cards.length);
+  } finally { dom.window.close(); }
+});
+
+test('local publication filters combine author, text, type and year', () => {
   const dom = read('publications', true);
   const { window } = dom, d = window.document, form = d.querySelector('.filters');
-  const { query, type, year, pdf } = form.elements;
+  const { query, type, year } = form.elements;
   const search = text => {
     query.value = text;
     query.dispatchEvent(new window.Event('input', { bubbles: true }));
@@ -302,7 +320,6 @@ test('local publication filters combine author, text, type, year and available P
     assert.ok(search('Koljalg').includes('paper-102'));
     type.value = 'research';
     year.value = '2026';
-    pdf.checked = true;
     assert.deepEqual(search('s41586-026-10137-y'), ['paper-92']);
     assert.deepEqual(search('no publication matches this test phrase'), []);
     assert.equal(d.querySelector('.empty-state').hidden, false);
@@ -410,18 +427,15 @@ test('paper summaries can be read without JavaScript or combined with the existi
       assert.ok(card.querySelector('.paper-summary p').textContent.endsWith('.'));
     }
     const {window} = dom, doc = window.document;
-    const {brief, year, pdf, query} = doc.querySelector('.filters').elements;
+    const {year, query} = doc.querySelector('.filters').elements;
+    assert.equal(doc.querySelectorAll('.filters input[type=checkbox]').length, 0);
     const visible = () => [...doc.querySelectorAll('.pub-card:not([hidden])')];
-    brief.click();
-    assert.equal(visible().length, 13);
     year.value = '2021';
-    pdf.click();
-    assert.deepEqual(visible().map(c => c.id), ['paper-43','paper-33','paper-32','paper-31']);
     query.value = 'daughter cell';
     query.dispatchEvent(new window.Event('input', {bubbles:true}));
     assert.deepEqual(visible().map(c => c.id), ['paper-31']);
     doc.querySelector('[data-reset]').click();
-    assert.equal(brief.checked, false);
+    assert.equal(year.value, '');
     assert.equal(visible().length, 109);
     assert.equal(window.location.search, '');
   } finally { original.window.close(); dom.window.close(); }

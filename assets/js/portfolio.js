@@ -95,11 +95,11 @@
   const archive = $('[data-archive]');
   if (archive) {
     const form = $('.filters', archive);
-    const { query, year, type, pdf, brief } = form.elements;
+    const { query, year, type } = form.elements;
     const records = $$('[data-record]', archive).map(node => {
       const parts = $$('.pub-title, .pub-author-list, .pub-status, .paper-summary p, .news-date, .news-link, .news-source', node);
       const label = parts.map(part => part.textContent).join(' ');
-      return { node, summary: node.querySelector('.paper-summary'), text: normalize(label + ' ' + node.dataset.year) };
+      return { node, text: normalize(label + ' ' + node.dataset.year) };
     });
     const years = new Set(records.map(item => item.node.dataset.year).filter(Boolean));
     [...years].sort().reverse().forEach(value => year.add(new Option(value, value)));
@@ -114,10 +114,10 @@
       const words = normalize(query.value).split(' ').filter(Boolean);
       const kind = type?.value;
       let total = 0;
-      for (const { node, text, summary } of records) {
+      for (const { node, text } of records) {
         const data = node.dataset;
         node.hidden = !!((year.value && data.year !== year.value) || (kind && data.kind !== kind) ||
-          (pdf?.checked && data.pdf !== 'true') || (brief?.checked && !summary) || !words.every(word => text.includes(word)));
+          !words.every(word => text.includes(word)));
         if (!node.hidden) total++;
       }
       sections.forEach(section => {
@@ -125,7 +125,7 @@
         if (section.classList.contains('news-timeline')) section.previousElementSibling.hidden = section.hidden;
       });
       const noun = archive.dataset.archive === 'story' ? 'stories' : 'entries';
-      const active = !!(query.value || year.value || kind || pdf?.checked || brief?.checked);
+      const active = !!(query.value || year.value || kind);
       clear.hidden = !active;
       empty.hidden = total !== 0;
       count.textContent = (active ? total + ' of ' : '') + records.length + ' ' + noun;

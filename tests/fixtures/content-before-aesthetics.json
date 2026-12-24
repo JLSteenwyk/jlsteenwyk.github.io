@@ -279,29 +279,7 @@
       "badges": []
     },
     {
-      "authors": "102. Aime, M.C., U. Kõljalg, T.W. May, K. Bensch, M. Bradshaw, G. Cardinali, P.W. Crous, J.Z. Groenewald, L. Guzmán-Dávalos, D.L. Hawksworth, M. Hernández-Restrepo, D. Hibbett, K.D. Hyde, E. Malosso, R.H. Nilsson, A. Rosling, N. Schoutteten, M. Stadler, A.M. Vasco-Palacios, C.M. Visagie, N. Wijayawardene, A. Yurkov, K. Abarenkov, H.A. Ariyawansa, J.P.M. Araújo, C. Baschien, M. Bakhshi, M. Bendiksby, M. Chuvochina, A. Conti, E. D'hooge, V. Flores-Almaraz, B. Furneaux, G.W. Griffith, D. Hernández-Hernández, J. Houbraken, G. Jones, P. Kirk, Y. Marin-Felix, W. Meyer, I. Pyrri, T. Rämä, V. Robert, <strong>J.L. Steenwyk</strong>, D. Stephens, L. Tedersoo, M. Thines, D. Vu, J. Xu, N. Zhang, &amp; R. Lücking (2026).",
-      "title": "<a href=\"https://preprints.arphahub.com/article/221892/\">How to name dark fungal taxa outside the Code: The International Standard to Catalogue Dark Fungal Taxa (ISCDFT).</a>",
-      "status": "<strong><i>ARPHA Preprints</i></strong>. DOI: 10.3897/arphapreprints.e221892.",
-      "links": [
-        "https://preprints.arphahub.com/article/221892/"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "ARPHA Preprints"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.3897/arphapreprints.e221892"
-        ],
-        [
-          "altmetric",
-          "doi: 10.3897/arphapreprints.e221892"
-        ]
-      ]
-    },
-    {
-      "authors": "101. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
+      "authors": "102. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
       "title": "<u>Site Subsampling Based on Posterior Mean Site Frequency Improves Phylogenomic Estimation Accuracy.</u>",
       "status": "<strong><i>Submitted.</i></strong>",
       "links": [],
@@ -312,7 +290,7 @@
       "badges": []
     },
     {
-      "authors": "100. Cao, X.*, C. Liu*, D. Liu*, Y. Wang*, <strong>J.L. Steenwyk</strong>, X. Zhong, Y. Wang, H. Liu, Q. Zhang, X.-X. Shen, Z. Qu, C. Shao, S. Li, &amp; Y. Li^ (2026).",
+      "authors": "101. Cao, X.*, C. Liu*, D. Liu*, Y. Wang*, <strong>J.L. Steenwyk</strong>, X. Zhong, Y. Wang, H. Liu, Q. Zhang, X.-X. Shen, Z. Qu, C. Shao, S. Li, &amp; Y. Li^ (2026).",
       "title": "<a href=\"publication_pdfs/2026_Cao_etal_PNAS.pdf\">The evolution and function of eukaryote-to-cyanobacteria horizontal gene transfer.</a>",
       "status": "<strong><i>PNAS</i></strong>. DOI: 10.1073/pnas.2630965123.",
       "links": [
@@ -330,6 +308,28 @@
         [
           "altmetric",
           "doi: 10.1073/pnas.2630965123"
+        ]
+      ]
+    },
+    {
+      "authors": "100. Aime, M.C., U. Kõljalg, T.W. May, K. Bensch, M. Bradshaw, G. Cardinali, P.W. Crous, J.Z. Groenewald, L. Guzmán-Dávalos, D.L. Hawksworth, M. Hernández-Restrepo, D. Hibbett, K.D. Hyde, E. Malosso, R.H. Nilsson, A. Rosling, N. Schoutteten, M. Stadler, A.M. Vasco-Palacios, C.M. Visagie, N. Wijayawardene, A. Yurkov, K. Abarenkov, H.A. Ariyawansa, J.P.M. Araújo, C. Baschien, M. Bakhshi, M. Bendiksby, M. Chuvochina, A. Conti, E. D'hooge, V. Flores-Almaraz, B. Furneaux, G.W. Griffith, D. Hernández-Hernández, J. Houbraken, G. Jones, P. Kirk, Y. Marin-Felix, W. Meyer, I. Pyrri, T. Rämä, V. Robert, <strong>J.L. Steenwyk</strong>, D. Stephens, L. Tedersoo, M. Thines, D. Vu, J. Xu, N. Zhang, &amp; R. Lücking (2026).",
+      "title": "<a href=\"https://preprints.arphahub.com/article/221892/\">How to name dark fungal taxa outside the Code: The International Standard to Catalogue Dark Fungal Taxa (ISCDFT).</a>",
+      "status": "<strong><i>ARPHA Preprints</i></strong>. DOI: 10.3897/arphapreprints.e221892.",
+      "links": [
+        "https://preprints.arphahub.com/article/221892/"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "ARPHA Preprints"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.3897/arphapreprints.e221892"
+        ],
+        [
+          "altmetric",
+          "doi: 10.3897/arphapreprints.e221892"
         ]
       ]
     },
@@ -422,29 +422,7 @@
       ]
     },
     {
-      "authors": "95. van Rhijn, N., E. Gan, P. Hepo-oja, X. Wang, J. Li, S. Duggan, D. Firer, L. Alsharqi, H. Gifford, <strong>J.L. Steenwyk</strong>, A.P. Brackin, A. Abdolrasouli, A.M. Borman, C.A. Cuomo, M.C. Fisher, D. Armstrong-James, R.A. Farrer, J. Usher, &amp; J. Rhodes (2026).",
-      "title": "<a href=\"https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1\">Antarctic marine microplastics reveals environmental persistence and rapid evolution of <i>Candida auris</i>.</a>",
-      "status": "<strong><i>bioRxiv.</i></strong> DOI: 10.64898/2026.03.13.711634.",
-      "links": [
-        "https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "bioRxiv."
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.64898/2026.03.13.711634"
-        ],
-        [
-          "altmetric",
-          "doi: 10.64898/2026.03.13.711634"
-        ]
-      ]
-    },
-    {
-      "authors": "94. Li, N., <strong>J.L. Steenwyk</strong>, S. O’Donnell, E. Gluck-Thaler, S.M. Kane, D.M. Geiser, &amp; F.N. Martin (2026).",
+      "authors": "95. Li, N., <strong>J.L. Steenwyk</strong>, S. O’Donnell, E. Gluck-Thaler, S.M. Kane, D.M. Geiser, &amp; F.N. Martin (2026).",
       "title": "<a href=\"publication_pdfs/2026_Li_etal_BMC_Genomics.pdf\">Assembling telomere-to-telomere genomes of <i>Fusarium oxysporum</i> f. sp. <i>lactucae</i> provides a roadmap for studying genome and phenotype evolution.</a>",
       "status": "<strong><i>BMC Genomics</i></strong>. DOI: 10.1186/s12864-026-12744-5.<br>",
       "links": [
@@ -466,7 +444,7 @@
       ]
     },
     {
-      "authors": "93. <strong>Bjornson, S.</strong>, T.T. Bringloe, K. Uthanumallian, R. De Paoli-Iseppi, M. B. Clark, C.M.C. Cremen, R. Hossen, O. McGinley, T. Jalali, J. West, F. Leliaert, R. Wetherbee, O. De Clerck, S. Duchene, <strong>J.L. Steenwyk</strong>, &amp; H. Verbruggen (2026).",
+      "authors": "94. <strong>Bjornson, S.</strong>, T.T. Bringloe, K. Uthanumallian, R. De Paoli-Iseppi, M. B. Clark, C.M.C. Cremen, R. Hossen, O. McGinley, T. Jalali, J. West, F. Leliaert, R. Wetherbee, O. De Clerck, S. Duchene, <strong>J.L. Steenwyk</strong>, &amp; H. Verbruggen (2026).",
       "title": "<a href=\"publication_pdfs/2026_Bjornson_etal_Current_biology.pdf\">Stepwise evolutionary transitions in Cladophorales plastid genomes reveal origins of hairpin chromosomes.</a>",
       "status": "<strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2026.02.038.<br>",
       "links": [
@@ -485,6 +463,28 @@
         [
           "altmetric",
           "doi: 10.1016/j.cub.2026.02.038"
+        ]
+      ]
+    },
+    {
+      "authors": "93. van Rhijn, N., E. Gan, P. Hepo-oja, X. Wang, J. Li, S. Duggan, D. Firer, L. Alsharqi, H. Gifford, <strong>J.L. Steenwyk</strong>, A.P. Brackin, A. Abdolrasouli, A.M. Borman, C.A. Cuomo, M.C. Fisher, D. Armstrong-James, R.A. Farrer, J. Usher, &amp; J. Rhodes (2026).",
+      "title": "<a href=\"https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1\">Antarctic marine microplastics reveals environmental persistence and rapid evolution of <i>Candida auris</i>.</a>",
+      "status": "<strong><i>bioRxiv.</i></strong> DOI: 10.64898/2026.03.13.711634.",
+      "links": [
+        "https://www.biorxiv.org/content/10.64898/2026.03.13.711634v1"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "bioRxiv."
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.64898/2026.03.13.711634"
+        ],
+        [
+          "altmetric",
+          "doi: 10.64898/2026.03.13.711634"
         ]
       ]
     },
@@ -556,29 +556,7 @@
       ]
     },
     {
-      "authors": "89. <strong>Steenwyk, J.L.</strong>^ &amp; T.J. Buida III (2025).",
-      "title": "<a href=\"https://www.biorxiv.org/content/10.1101/2024.11.28.625917v2\">RCVT: a diagnostic to quantify compositional biases among taxa for large phylogenomic studies.</a>",
-      "status": "<strong><i>bioRxiv</i></strong>. DOI: 10.1101/2024.11.28.625917.",
-      "links": [
-        "https://www.biorxiv.org/content/10.1101/2024.11.28.625917v2"
-      ],
-      "bold": [
-        "Steenwyk, J.L.",
-        "bioRxiv"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1101/2024.11.28.625917"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1101/2024.11.28.625917"
-        ]
-      ]
-    },
-    {
-      "authors": "88. <strong>Steenwyk, J.L.</strong>^ &amp; N. King^ (2025).",
+      "authors": "89. <strong>Steenwyk, J.L.</strong>^ &amp; N. King^ (2025).",
       "title": "<a href=\"publication_pdfs/2025_Steenwyk_and_King_Science.pdf\">Retracted: Integrative phylogenomics positions sponges at the root of the animal tree.</a>",
       "status": "<strong><i>Science</i></strong>. DOI: 10.1126/science.adw9456.<br>",
       "links": [
@@ -591,7 +569,7 @@
       "badges": []
     },
     {
-      "authors": "87. Gonçalves, C.*, <strong>J.L. Steenwyk</strong>*, D.C. Rinker, D.A. Opulente, A.L. LaBella, M.-C. Harrison, J.F. Wolters, X. Zhou, X.-X. Shen, S. Covo, M. Groenewald, C.T. Hittinger, &amp; A. Rokas (2025).",
+      "authors": "88. Gonçalves, C.*, <strong>J.L. Steenwyk</strong>*, D.C. Rinker, D.A. Opulente, A.L. LaBella, M.-C. Harrison, J.F. Wolters, X. Zhou, X.-X. Shen, S. Covo, M. Groenewald, C.T. Hittinger, &amp; A. Rokas (2025).",
       "title": "<a href=\"publication_pdfs/2025_Goncalves_and_Steenwyk_etal_MBE.pdf\">Stable hypermutators revealed by the genomic landscape of genes involved in genome stability among yeast species.</a>",
       "status": "<strong><i>Molecular Biology and Evolution</i></strong>. DOI: 10.1093/molbev/msaf285.<br>",
       "links": [
@@ -613,7 +591,7 @@
       ]
     },
     {
-      "authors": "86. Fan, Y., M. Du, W. Zhang, W. Deng, E. Yang, S. Wang, L. Yan, L. Zhang, S. Kang, <strong>J.L. Steenwyk</strong>, Z. An, X. Liu, &amp; M. Xiang (2025).",
+      "authors": "87. Fan, Y., M. Du, W. Zhang, W. Deng, E. Yang, S. Wang, L. Yan, L. Zhang, S. Kang, <strong>J.L. Steenwyk</strong>, Z. An, X. Liu, &amp; M. Xiang (2025).",
       "title": "<a href=\"publication_pdfs/2025_Fan_etal_MPE.pdf\">The Genomes of Nematode-Trapping Fungi Provide Insights into the Origin and Diversification of Fungal Carnivorism.</a>",
       "status": "<strong><i>Molecular Phylogenetics and Evolution</i></strong>. DOI: 10.1016/j.ympev.2025.108423.",
       "links": [
@@ -635,7 +613,7 @@
       ]
     },
     {
-      "authors": "85. O. Lemke*, B.M. Heineike*, S. Viknander, N. Cohen, <strong>J.L. Steenwyk</strong>, L. Spranger, F. Li, F. Agostini, C.T. Lee, S.K. Aulakh, J. Nielsen, A. Rokas, J. Berman, A. Zelezniak, T.I. Gossmann, &amp; M. Ralser (2025).",
+      "authors": "86. O. Lemke*, B.M. Heineike*, S. Viknander, N. Cohen, <strong>J.L. Steenwyk</strong>, L. Spranger, F. Li, F. Agostini, C.T. Lee, S.K. Aulakh, J. Nielsen, A. Rokas, J. Berman, A. Zelezniak, T.I. Gossmann, &amp; M. Ralser (2025).",
       "title": "<a href=\"publication_pdfs/2025_Lemke_and_Heinneike_etal_Nature.pdf\">The role of metabolism in shaping enzyme structures over 400 million years.</a>",
       "status": "<strong><i>Nature</i></strong>. DOI: 10.1038/s41586-025-09205-6.",
       "links": [
@@ -657,7 +635,7 @@
       ]
     },
     {
-      "authors": "84. Feng, B.*, Y. Li*, H. Liu*, <strong>J.L. Steenwyk</strong>, K.T. David, X. Tian, B. Xu, C. Gonçalves, D.A. Opulente, A.L. LaBella, M.-C. Harrison, J.F. Wolters, S. Shao, Z. Chen, K.J. Fisher, M. Groenewald, C.T. Hittinger, X.-X. Shen, A. Rokas^, X. Zhou^, &amp; Y. Li^ (2025).",
+      "authors": "85. Feng, B.*, Y. Li*, H. Liu*, <strong>J.L. Steenwyk</strong>, K.T. David, X. Tian, B. Xu, C. Gonçalves, D.A. Opulente, A.L. LaBella, M.-C. Harrison, J.F. Wolters, S. Shao, Z. Chen, K.J. Fisher, M. Groenewald, C.T. Hittinger, X.-X. Shen, A. Rokas^, X. Zhou^, &amp; Y. Li^ (2025).",
       "title": "<a href=\"publication_pdfs/2025_Feng_etal_Molecular_Systems_Biology.pdf\">Unique trajectory of gene family evolution from genomic analysis of nearly all known species in an ancient yeast lineage.</a>",
       "status": "<strong><i>Molecular Systems Biology</i></strong>. DOI: 10.1038/s44320-025-00118-0.",
       "links": [
@@ -679,7 +657,7 @@
       ]
     },
     {
-      "authors": "83. <strong>Steenwyk, J.L.</strong>^, J.T. Loucks, &amp; T.J. Buida III (2025).",
+      "authors": "84. <strong>Steenwyk, J.L.</strong>^, J.T. Loucks, &amp; T.J. Buida III (2025).",
       "title": "<a href=\"publication_pdfs/2025_Steenwyk_etal_Nucleic_Acids_Research.pdf\">ClipKIT in the Browser: Fast Online Trimming of Multiple Sequence Alignments for Phylogenetics.</a>",
       "status": "<strong><i>Nucleic Acids Research</i></strong>. DOI: 10.1093/nar/gkaf325.<br>",
       "links": [
@@ -703,7 +681,7 @@
       ]
     },
     {
-      "authors": "82. Delbaje, E., L. Pontes, J. Rhodes, <strong>J.L. Steenwyk</strong>, L. Lu, T.F. dos Reis, A. Rokas, &amp; G.H. Goldman (2025).",
+      "authors": "83. Delbaje, E., L. Pontes, J. Rhodes, <strong>J.L. Steenwyk</strong>, L. Lu, T.F. dos Reis, A. Rokas, &amp; G.H. Goldman (2025).",
       "title": "<a href=\"publication_pdfs/2025_Delbaje_etal_npj_antimicrobials_and_resistance.pdf\"><i>Aspergillus fumigatus</i> mitogenomes and their influence on azole-resistant and -susceptible populations.</a>",
       "status": "<strong><i>npj Antimicrobials and Resistance</i></strong>. DOI: 10.1038/s44259-025-00083-6.",
       "links": [
@@ -725,7 +703,7 @@
       ]
     },
     {
-      "authors": "81. Li, N., D.M. Geiser, <strong>J.L. Steenwyk</strong>, C. Tsuchida, S. Koike, S. Slinski, &amp; F.N. Martin (2025).",
+      "authors": "82. Li, N., D.M. Geiser, <strong>J.L. Steenwyk</strong>, C. Tsuchida, S. Koike, S. Slinski, &amp; F.N. Martin (2025).",
       "title": "<a href=\"publication_pdfs/2025_Li_etal_Phytopathology.pdf\">A systematic approach for identifying unique genomic sequences for <i>Fusarium oxysporum</i> f. sp. <i>lactucae</i> race 1 and development of molecular diagnostic tools.</a>",
       "status": "<strong><i>Phytopathology</i></strong>. DOI: 10.1094/PHYTO-04-24-0142-R.",
       "links": [
@@ -747,7 +725,7 @@
       ]
     },
     {
-      "authors": "80. Sarratto, T., K. Visuri, J. Lehitenen, I. Ortega-Sanz, <strong>J.L. Steenwyk</strong>, &amp; S. Sihvonen (2025).",
+      "authors": "81. Sarratto, T., K. Visuri, J. Lehitenen, I. Ortega-Sanz, <strong>J.L. Steenwyk</strong>, &amp; S. Sihvonen (2025).",
       "title": "<a href=\"publication_pdfs/2025_Saratto_etal_BMC_Bioinformatics.pdf\">Solu: a cloud platform for real-time genomic pathogen surveillance.</a>",
       "status": "<strong><i>BMC Bioinformatics</i></strong>. DOI: 10.1186/s12859-024-06005-z.",
       "links": [
@@ -769,7 +747,7 @@
       ]
     },
     {
-      "authors": "79. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, A. Rokas, &amp; N. King (2024).",
+      "authors": "80. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, A. Rokas, &amp; N. King (2024).",
       "title": "<a href=\"https://www.biorxiv.org/content/10.1101/2024.12.07.627370v1\">OrthoHMM: Improved Inference of Ortholog Groups using Hidden Markov Models.</a>",
       "status": "<strong><i>bioRxiv</i></strong>. DOI: 10.1101/2024.12.07.627370. <br>",
       "links": [
@@ -793,75 +771,29 @@
       ]
     },
     {
-      "authors": "78. <strong>Steenwyk, J.L.</strong>, S. Knowles, R.W. Bastos, <strong>C. Balamurugan</strong>, D. Rinker, M.E. Mead, C.D. Roberts, H.A. Raja, Y. Li, A.C. Colabardini, P.A. de Castro, T.F. dos Reis, D. Canóvas, R.L. Sanchez, K. Lagrou, E. Torrado, F. Rodrigues, N.H. Oberlies, X. Zhou, G.H. Goldman^, &amp; A. Rokas^ (2024).",
-      "title": "<a href=\"publication_pdfs/2024_Steenwyk_etal_Nature_Communications.pdf\">Evolutionary origin and population diversity of a cryptic hybrid pathogen.</a>",
-      "status": "<strong><i>Nature Communications</i></strong>. DOI: 10.1038/s41467-024-52639-1.",
+      "authors": "79. <strong>Steenwyk, J.L.</strong>^ &amp; T.J. Buida III (2024).",
+      "title": "<a href=\"https://www.biorxiv.org/content/10.1101/2024.11.28.625917v2\">RCVT: a diagnostic to quantify compositional biases among taxa for large phylogenomic studies.</a>",
+      "status": "<strong><i>bioRxiv</i></strong>. DOI: 10.1101/2024.11.28.625917.",
       "links": [
-        "publication_pdfs/2024_Steenwyk_etal_Nature_Communications.pdf"
+        "https://www.biorxiv.org/content/10.1101/2024.11.28.625917v2"
       ],
       "bold": [
         "Steenwyk, J.L.",
-        "C. Balamurugan",
-        "Nature Communications"
+        "bioRxiv"
       ],
       "badges": [
         [
           "dimensions",
-          "10.1038/s41467-024-52639-1"
+          "10.1101/2024.11.28.625917"
         ],
         [
           "altmetric",
-          "doi: 10.1038/s41467-024-52639-1"
+          "doi: 10.1101/2024.11.28.625917"
         ]
       ]
     },
     {
-      "authors": "77. Gonçalves, C., M.-C. Harrison, <strong>J.L. Steenwyk</strong>, D.A. Opulente, A.L. LaBella, J.F. Wolters, X. Zhou, X.-X. Shen, M. Groenewald, C.T. Hittinger, &amp; A. Rokas (2024).",
-      "title": "<a href=\"publication_pdfs/2024_Goncalves_etal_PLOS_Biology.pdf\">Diverse signatures of convergent evolution in cactus-associated yeasts.</a>",
-      "status": "<strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3002832.",
-      "links": [
-        "publication_pdfs/2024_Goncalves_etal_PLOS_Biology.pdf"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "PLOS Biology"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1371/journal.pbio.3002832"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1371/journal.pbio.3002832"
-        ]
-      ]
-    },
-    {
-      "authors": "76. <strong>Bjornson, S.</strong>, H. Verbruggen, N.S. Upham^, &amp; <strong>J.L. Steenwyk</strong>^ (2024).",
-      "title": "<a href=\"publication_pdfs/2024_Bjornson_etal_Molecular_Phylogenetics_and_Evolution.pdf\">Reticulate Evolution: Detection and Utility in the Phylogenomics Era.</a>",
-      "status": "<strong><i>Molecular Phylogenetics and Evolution</i></strong>. DOI: 10.1016/j.ympev.2024.108197.",
-      "links": [
-        "publication_pdfs/2024_Bjornson_etal_Molecular_Phylogenetics_and_Evolution.pdf"
-      ],
-      "bold": [
-        "Bjornson, S.",
-        "J.L. Steenwyk",
-        "Molecular Phylogenetics and Evolution"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1016/j.ympev.2024.108197"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1016/j.ympev.2024.108197"
-        ]
-      ]
-    },
-    {
-      "authors": "75. <strong>Steenwyk, J.L.</strong>, G.I. Martínez-Redondo, T.J. Buida III, E. Gluck-Thaler, X.-X. Shen, T. Gabaldón, A. Rokas, &amp; R. Fernández (2024).",
+      "authors": "78. <strong>Steenwyk, J.L.</strong>, G.I. Martínez-Redondo, T.J. Buida III, E. Gluck-Thaler, X.-X. Shen, T. Gabaldón, A. Rokas, &amp; R. Fernández (2024).",
       "title": "<a href=\"publication_pdfs/2024_Steenwyk_etal_CurrentProtocols.pdf\">PhyKIT: A Multitool for Phylogenomics.</a>",
       "status": "<strong><i>Current Protocols</i></strong>. DOI: 10.1002/cpz1.70016.",
       "links": [
@@ -884,7 +816,52 @@
       ]
     },
     {
-      "authors": "74. Liu, H., <strong>J.L. Steenwyk</strong>, X. Zhou, D.T. Schultz, K.M. Kocot, X.-X. Shen, A. Rokas^, &amp; Y. Li^ (2024).",
+      "authors": "77. <strong>Steenwyk, J.L.</strong>, S. Knowles, R.W. Bastos, <strong>C. Balamurugan</strong>, D. Rinker, M.E. Mead, C.D. Roberts, H.A. Raja, Y. Li, A.C. Colabardini, P.A. de Castro, T.F. dos Reis, D. Canóvas, R.L. Sanchez, K. Lagrou, E. Torrado, F. Rodrigues, N.H. Oberlies, X. Zhou, G.H. Goldman^, &amp; A. Rokas^ (2024).",
+      "title": "<a href=\"publication_pdfs/2024_Steenwyk_etal_Nature_Communications.pdf\">Evolutionary origin and population diversity of a cryptic hybrid pathogen.</a>",
+      "status": "<strong><i>Nature Communications</i></strong>. DOI: 10.1038/s41467-024-52639-1.",
+      "links": [
+        "publication_pdfs/2024_Steenwyk_etal_Nature_Communications.pdf"
+      ],
+      "bold": [
+        "Steenwyk, J.L.",
+        "C. Balamurugan",
+        "Nature Communications"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1038/s41467-024-52639-1"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1038/s41467-024-52639-1"
+        ]
+      ]
+    },
+    {
+      "authors": "76. Gonçalves, C., M.-C. Harrison, <strong>J.L. Steenwyk</strong>, D.A. Opulente, A.L. LaBella, J.F. Wolters, X. Zhou, X.-X. Shen, M. Groenewald, C.T. Hittinger, &amp; A. Rokas (2024).",
+      "title": "<a href=\"publication_pdfs/2024_Goncalves_etal_PLOS_Biology.pdf\">Diverse signatures of convergent evolution in cactus-associated yeasts.</a>",
+      "status": "<strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3002832.",
+      "links": [
+        "publication_pdfs/2024_Goncalves_etal_PLOS_Biology.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "PLOS Biology"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1371/journal.pbio.3002832"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1371/journal.pbio.3002832"
+        ]
+      ]
+    },
+    {
+      "authors": "75. Liu, H., <strong>J.L. Steenwyk</strong>, X. Zhou, D.T. Schultz, K.M. Kocot, X.-X. Shen, A. Rokas^, &amp; Y. Li^ (2024).",
       "title": "<a href=\"publication_pdfs/2024_Liu_etal_PLOS_Biology.pdf\">A taxon-rich and genome-scale phylogeny of Opisthokonta.</a>",
       "status": "<strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3002794.",
       "links": [
@@ -906,29 +883,30 @@
       ]
     },
     {
-      "authors": "73. Pinzan, C.F., C. Valero, P.A. de Castro, J. Luiz da Silva, K. Earle, H. Liu, M.A.C. Horta, O. Kniemeyer, T. Krüger, A. Pschibul, D.N. Cömert, T. Heinekamp, A.A. Brakhage, <strong>J.L. Steenwyk</strong>, M.E. Mead, N. Hermsdorf, S.G. Filler, N.G. da Rosa-Garzon, E. Delbaje, M.J. Bromley, H. Cabral, C. Diehl, C.B. Angeli, G. Palmisano, A.S. Ibrahim, D.C. Rinker, T.J.C. Sauters, K. Steffen, A. Gumilang, A. Rokas^, S. Gago^, &amp; T.F. dos Reis^, G.H. Goldman^ (2024).",
-      "title": "<a href=\"publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf\"><i>Aspergillus fumigatus</i> conidial surface-associated proteome reveals factors for fungal evasion and host immunity modulation.</a>",
-      "status": "<strong><i>Nature Microbiology</i></strong>. DOI: 10.1038/s41564-024-01782-y.",
+      "authors": "74. <strong>Bjornson, S.</strong>, H. Verbruggen, N.S. Upham^, &amp; <strong>J.L. Steenwyk</strong>^ (2024).",
+      "title": "<a href=\"publication_pdfs/2024_Bjornson_etal_Molecular_Phylogenetics_and_Evolution.pdf\">Reticulate Evolution: Detection and Utility in the Phylogenomics Era.</a>",
+      "status": "<strong><i>Molecular Phylogenetics and Evolution</i></strong>. DOI: 10.1016/j.ympev.2024.108197.",
       "links": [
-        "publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf"
+        "publication_pdfs/2024_Bjornson_etal_Molecular_Phylogenetics_and_Evolution.pdf"
       ],
       "bold": [
+        "Bjornson, S.",
         "J.L. Steenwyk",
-        "Nature Microbiology"
+        "Molecular Phylogenetics and Evolution"
       ],
       "badges": [
         [
           "dimensions",
-          "10.1038/s41564-024-01782-y"
+          "10.1016/j.ympev.2024.108197"
         ],
         [
           "altmetric",
-          "doi: 10.1038/s41564-024-01782-y"
+          "doi: 10.1016/j.ympev.2024.108197"
         ]
       ]
     },
     {
-      "authors": "72. Zhang, W., Y. Fan, W. Deng, Y. Chen, S. Wang, S. Kang, <strong>J.L. Steenwyk</strong>, M. Xiang, &amp; X. Liu (2024).",
+      "authors": "73. Zhang, W., Y. Fan, W. Deng, Y. Chen, S. Wang, S. Kang, <strong>J.L. Steenwyk</strong>, M. Xiang, &amp; X. Liu (2024).",
       "title": "<a href=\"publication_pdfs/2024_Zhang_etal_mBio.pdf\">Characterization of Genome-wide Phylogenetic Conflict Uncovers Evolutionary Modes of Carnivorous Fungi.</a>",
       "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mbio.02133-24.",
       "links": [
@@ -946,6 +924,28 @@
         [
           "altmetric",
           "doi: 10.1128/mbio.02133-24"
+        ]
+      ]
+    },
+    {
+      "authors": "72. Pinzan, C.F., C. Valero, P.A. de Castro, J. Luiz da Silva, K. Earle, H. Liu, M.A.C. Horta, O. Kniemeyer, T. Krüger, A. Pschibul, D.N. Cömert, T. Heinekamp, A.A. Brakhage, <strong>J.L. Steenwyk</strong>, M.E. Mead, N. Hermsdorf, S.G. Filler, N.G. da Rosa-Garzon, E. Delbaje, M.J. Bromley, H. Cabral, C. Diehl, C.B. Angeli, G. Palmisano, A.S. Ibrahim, D.C. Rinker, T.J.C. Sauters, K. Steffen, A. Gumilang, A. Rokas^, S. Gago^, &amp; T.F. dos Reis^, G.H. Goldman^ (2024).",
+      "title": "<a href=\"publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf\"><i>Aspergillus fumigatus</i> conidial surface-associated proteome reveals factors for fungal evasion and host immunity modulation.</a>",
+      "status": "<strong><i>Nature Microbiology</i></strong>. DOI: 10.1038/s41564-024-01782-y.",
+      "links": [
+        "publication_pdfs/2024_Pinzan_etal_Nature_Microbiology.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "Nature Microbiology"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1038/s41564-024-01782-y"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1038/s41564-024-01782-y"
         ]
       ]
     },
@@ -1128,29 +1128,7 @@
       ]
     },
     {
-      "authors": "63. Wang, J.-T.J., <strong>J.L. Steenwyk</strong>, &amp; R. Brem (2024).",
-      "title": "<a href=\"publication_pdfs/2024_Wang_etal_FEMS_Yeast_Research.pdf\">Natural trait variation across <i>Saccharomycotina</i> species.</a>",
-      "status": "<strong><i>FEMS Yeast Research</i></strong>. DOI: 10.1093/femsyr/foae002.",
-      "links": [
-        "publication_pdfs/2024_Wang_etal_FEMS_Yeast_Research.pdf"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "FEMS Yeast Research"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1093/femsyr/foae002"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1093/femsyr/foae002"
-        ]
-      ]
-    },
-    {
-      "authors": "62. Yea, R., M. Biango-Daniels, <strong>J.L. Steenwyk</strong>, A. Rokas, N. Louwa, R. Nardellaa, &amp; B.E. Wolfe (2024).",
+      "authors": "63. Yea, R., M. Biango-Daniels, <strong>J.L. Steenwyk</strong>, A. Rokas, N. Louwa, R. Nardellaa, &amp; B.E. Wolfe (2024).",
       "title": "<a href=\"publication_pdfs/2024_Yea_et_al_FGB.pdf\">Genomic, transcriptomic, and ecological diversity of <i>Penicillium</i> species in cheese rind microbiomes.</a>",
       "status": "<strong><i>Fungal Genetics and Biology</i></strong>. DOI: 10.1016/j.fgb.2023.103862.",
       "links": [
@@ -1168,6 +1146,28 @@
         [
           "altmetric",
           "doi: 10.1016/j.fgb.2023.103862"
+        ]
+      ]
+    },
+    {
+      "authors": "62. Wang, J.-T.J., <strong>J.L. Steenwyk</strong>, &amp; R. Brem (2024).",
+      "title": "<a href=\"publication_pdfs/2024_Wang_etal_FEMS_Yeast_Research.pdf\">Natural trait variation across <i>Saccharomycotina</i> species.</a>",
+      "status": "<strong><i>FEMS Yeast Research</i></strong>. DOI: 10.1093/femsyr/foae002.",
+      "links": [
+        "publication_pdfs/2024_Wang_etal_FEMS_Yeast_Research.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "FEMS Yeast Research"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1093/femsyr/foae002"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1093/femsyr/foae002"
         ]
       ]
     },
@@ -1371,30 +1371,7 @@
       ]
     },
     {
-      "authors": "52. <strong>Zheng, Q.</strong>, <strong>J.L. Steenwyk</strong>^, &amp; A. Rokas^ (2022).",
-      "title": "<a href=\"https://www.biorxiv.org/content/10.1101/2022.03.29.486229v1\">Lack of universal mutational biases in a fungal phylum.</a>",
-      "status": "<strong><i>bioRxiv</i></strong>. DOI: 10.1101/2022.03.29.486229.",
-      "links": [
-        "https://www.biorxiv.org/content/10.1101/2022.03.29.486229v1"
-      ],
-      "bold": [
-        "Zheng, Q.",
-        "J.L. Steenwyk",
-        "bioRxiv"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1101/2022.03.29.486229"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1101/2022.03.29.486229"
-        ]
-      ]
-    },
-    {
-      "authors": "51. Li, Y.^, H. Liu, <strong>J.L. Steenwyk</strong>, A.L. LaBella, M.C. Harrison, M. Groenewald, X. Zhou, X.-X. Shen, T. Zhao, C.T. Hittinger, A. Rokas^ (2022).",
+      "authors": "52. Li, Y.^, H. Liu, <strong>J.L. Steenwyk</strong>, A.L. LaBella, M.C. Harrison, M. Groenewald, X. Zhou, X.-X. Shen, T. Zhao, C.T. Hittinger, A. Rokas^ (2022).",
       "title": "<a href=\"publication_pdfs/2022_Li_etal_Current_Biology.pdf\">Contrasting modes of macro- and micro-synteny evolution in a eukaryotic subphylum.</a>",
       "status": "<strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2022.10.025.",
       "links": [
@@ -1416,7 +1393,7 @@
       ]
     },
     {
-      "authors": "50. <strong>Steenwyk, J.L.</strong>^, D.C. Goltz, T.J. Buida III, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2022).",
+      "authors": "51. <strong>Steenwyk, J.L.</strong>^, D.C. Goltz, T.J. Buida III, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2022).",
       "title": "<a href=\"publication_pdfs/2022_Steenwyk_etal_PLoS_Biology.pdf\">OrthoSNAP: a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees.</a>",
       "status": "<strong><i>PLOS Biology</i></strong>. DOI: 10.1371/journal.pbio.3001827.",
       "links": [
@@ -1440,7 +1417,7 @@
       ]
     },
     {
-      "authors": "49. Brown, A., M.E. Mead, <strong>J.L. Steenwyk</strong>, G.H. Goldman, &amp; A. Rokas (2022).",
+      "authors": "50. Brown, A., M.E. Mead, <strong>J.L. Steenwyk</strong>, G.H. Goldman, &amp; A. Rokas (2022).",
       "title": "<a href=\"publication_pdfs/2022_Brown_etal_Frontiers_in_Fungal_Biology.pdf\">Extensive non-coding sequence divergence between the major human pathogen <i>Aspergillus fumigatus</i> and its relatives.</a>",
       "status": "<strong><i>Frontiers in Fungal Biology</i></strong>. DOI: 10.3389/ffunb.2022.802494.",
       "links": [
@@ -1462,7 +1439,7 @@
       ]
     },
     {
-      "authors": "48. Horta, M.A., <strong>J.L. Steenwyk</strong>, M.E. Mead, L.H.B. dos Santos, S. Zhao, J.G. Gibbons, M. Marcet-Houben, T. Gabaldón, A. Rokas^, &amp; G.H. Goldman^ (2022).",
+      "authors": "49. Horta, M.A., <strong>J.L. Steenwyk</strong>, M.E. Mead, L.H.B. dos Santos, S. Zhao, J.G. Gibbons, M. Marcet-Houben, T. Gabaldón, A. Rokas^, &amp; G.H. Goldman^ (2022).",
       "title": "<a href=\"publication_pdfs/2022_Horta_etal_mBio.pdf\">Examination of genome-wide ortholog variation in clinical and environmental isolates of the fungal pathogen <i>Aspergillus fumigatus</i>.</a>",
       "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mbio.01519-22.",
       "links": [
@@ -1484,7 +1461,7 @@
       ]
     },
     {
-      "authors": "47. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, C. Gonçalves, D.C. Goltz, G.H. Morales, M.E. Mead, A.L. LaBella, C.M. Chavez, J.E. Schmitz, M. Hadjifrangiskou, Y. Li, &amp; A. Rokas^ (2022).",
+      "authors": "48. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, C. Gonçalves, D.C. Goltz, G.H. Morales, M.E. Mead, A.L. LaBella, C.M. Chavez, J.E. Schmitz, M. Hadjifrangiskou, Y. Li, &amp; A. Rokas^ (2022).",
       "title": "<a href=\"publication_pdfs/2022_Steenwyk_etal_Genetics.pdf\">BioKIT: a versatile toolkit for processing and analyzing diverse types of sequence data.</a>",
       "status": "<strong><i>Genetics</i></strong>. DOI: 10.1093/genetics/iyac079.",
       "links": [
@@ -1508,7 +1485,7 @@
       ]
     },
     {
-      "authors": "46. <strong>Steenwyk, J.L.</strong>, <strong>M.A. Phillips</strong>, F. Yang, S.S. Date, T. Graham, J. Berman,  C.T. Hittinger, &amp; A. Rokas (2022).",
+      "authors": "47. <strong>Steenwyk, J.L.</strong>, <strong>M.A. Phillips</strong>, F. Yang, S.S. Date, T. Graham, J. Berman,  C.T. Hittinger, &amp; A. Rokas (2022).",
       "title": "<a href=\"publication_pdfs/2022_Steenwyk_etal_Science_Advances.pdf\">An orthologous gene coevolution network provides insight into eukaryotic cellular and genomic structure and function.</a>",
       "status": "<strong><i>Science Advances</i></strong>. DOI: 10.1126/sciadv.abn0105.",
       "links": [
@@ -1529,6 +1506,29 @@
         [
           "altmetric",
           "doi: 10.1126/sciadv.abn0105"
+        ]
+      ]
+    },
+    {
+      "authors": "46. <strong>Zheng, Q.</strong>, <strong>J.L. Steenwyk</strong>^, &amp; A. Rokas^ (2022).",
+      "title": "<a href=\"https://www.biorxiv.org/content/10.1101/2022.03.29.486229v1\">Lack of universal mutational biases in a fungal phylum.</a>",
+      "status": "<strong><i>bioRxiv</i></strong>. DOI: 10.1101/2022.03.29.486229.",
+      "links": [
+        "https://www.biorxiv.org/content/10.1101/2022.03.29.486229v1"
+      ],
+      "bold": [
+        "Zheng, Q.",
+        "J.L. Steenwyk",
+        "bioRxiv"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1101/2022.03.29.486229"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1101/2022.03.29.486229"
         ]
       ]
     },
@@ -1646,7 +1646,29 @@
       ]
     },
     {
-      "authors": "40. <strong>Steenwyk, J.L.</strong>^ &amp; A. Rokas^ (2021).",
+      "authors": "40. Ries, L., P. de Castro, L. Silva, C. Valero, T. dos Reis, R. Saborano, I. Duarte, G. Persinoti, <strong>J.L. Steenwyk</strong>, A. Rokas, F. Almeida, J. Costa, T. Fill, S.S.W. Wong, V. Aimanianda, F. Rodrigues, R. Gonçales, C. Duarte-Oliveira, A. Carvalho, &amp; G.H. Goldman (2021).",
+      "title": "<a href=\"publication_pdfs/2021_Ries_etal_mBio.pdf\"><i>Aspergillus fumigatus</i> acetate utilization impacts virulence traits and pathogenicity.</a>",
+      "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mBio.01682-21.",
+      "links": [
+        "publication_pdfs/2021_Ries_etal_mBio.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "mBio"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1128/mBio.01682-21"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1128/mBio.01682-21"
+        ]
+      ]
+    },
+    {
+      "authors": "39. <strong>Steenwyk, J.L.</strong>^ &amp; A. Rokas^ (2021).",
       "title": "<a href=\"publication_pdfs/2021_Steenwyk_and_Rokas_G3.pdf\">orthofisher: a broadly applicable tool for automated gene identification and retrieval.</a>",
       "status": "<strong><i>G3 Genes|Genomes|Genetics</i></strong>. DOI: 10.1093/g3journal/jkab250.",
       "links": [
@@ -1670,51 +1692,7 @@
       ]
     },
     {
-      "authors": "39. Ries, L., P. de Castro, L. Silva, C. Valero, T. dos Reis, R. Saborano, I. Duarte, G. Persinoti, <strong>J.L. Steenwyk</strong>, A. Rokas, F. Almeida, J. Costa, T. Fill, S.S.W. Wong, V. Aimanianda, F. Rodrigues, R. Gonçales, C. Duarte-Oliveira, A. Carvalho, &amp; G.H. Goldman (2021).",
-      "title": "<a href=\"publication_pdfs/2021_Ries_etal_mBio.pdf\"><i>Aspergillus fumigatus</i> acetate utilization impacts virulence traits and pathogenicity.</a>",
-      "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mBio.01682-21.",
-      "links": [
-        "publication_pdfs/2021_Ries_etal_mBio.pdf"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "mBio"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1128/mBio.01682-21"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1128/mBio.01682-21"
-        ]
-      ]
-    },
-    {
-      "authors": "38. Mead, M.E.*, <strong>J.L. Steenwyk</strong>*, L.P. Silva, P.A. de Castro, N. Saeed, F. Hillmann, G.H. Goldman, &amp; A. Rokas (2021).",
-      "title": "<a href=\"publication_pdfs/2021_Mead_and_Steenwyk_etal_Genetics.pdf\">An evolutionary genomic approach reveals both conserved and species-specific genetic elements related to human disease in closely related <i>Aspergillus</i> fungi.</a>",
-      "status": "<strong><i>Genetics</i></strong>. DOI: 10.1093/genetics/iyab066.",
-      "links": [
-        "publication_pdfs/2021_Mead_and_Steenwyk_etal_Genetics.pdf"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "Genetics"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1093/genetics/iyab066"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1093/genetics/iyab066"
-        ]
-      ]
-    },
-    {
-      "authors": "37. <strong>Steenwyk, J.L.</strong>, M.E. Mead, P.A. Castro, C. Valero, A. Damasio, R.A.C. Santos, A.L. LaBella, Y. Li, S.L. Knowles, H.A. Raja, N.H. Oberlies, X. Zhou, O.A. Cornely, F. Fuchs, P. Koehler^, G.H. Goldman^, &amp; A. Rokas^ (2021).",
+      "authors": "38. <strong>Steenwyk, J.L.</strong>, M.E. Mead, P.A. Castro, C. Valero, A. Damasio, R.A.C. Santos, A.L. LaBella, Y. Li, S.L. Knowles, H.A. Raja, N.H. Oberlies, X. Zhou, O.A. Cornely, F. Fuchs, P. Koehler^, G.H. Goldman^, &amp; A. Rokas^ (2021).",
       "title": "<a href=\"publication_pdfs/2021_Steenwyk_etal_Microbiology_Spectrum.pdf\">Genomic and phenotypic analysis of COVID-19-associated pulmonary aspergillosis isolates of <i>Aspergillus fumigatus</i>.</a>",
       "status": "<strong><i>mSpectrum</i></strong>. DOI: 10.1128/Spectrum.00010-21.",
       "links": [
@@ -1732,6 +1710,28 @@
         [
           "altmetric",
           "doi: 10.1128/Spectrum.00010-21"
+        ]
+      ]
+    },
+    {
+      "authors": "37. Mead, M.E.*, <strong>J.L. Steenwyk</strong>*, L.P. Silva, P.A. de Castro, N. Saeed, F. Hillmann, G.H. Goldman, &amp; A. Rokas (2021).",
+      "title": "<a href=\"publication_pdfs/2021_Mead_and_Steenwyk_etal_Genetics.pdf\">An evolutionary genomic approach reveals both conserved and species-specific genetic elements related to human disease in closely related <i>Aspergillus</i> fungi.</a>",
+      "status": "<strong><i>Genetics</i></strong>. DOI: 10.1093/genetics/iyab066.",
+      "links": [
+        "publication_pdfs/2021_Mead_and_Steenwyk_etal_Genetics.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "Genetics"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1093/genetics/iyab066"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1093/genetics/iyab066"
         ]
       ]
     },
@@ -1802,7 +1802,30 @@
       ]
     },
     {
-      "authors": "33. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, A.L. LaBella, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2021).",
+      "authors": "33. Li, Y., <strong>J.L. Steenwyk</strong>, Y. Chang, Y. Wang, T.Y. James, J.E. Stajich, J.W. Spatafora, M. Groenewald, C. Dunn, C.T. Hittinger, X.-X. Shen^, A. Rokas^ (2021).",
+      "title": "<a href=\"publication_pdfs/2021_Li_etal_Current_Biology.pdf\">A genome-scale phylogeny of the kingdom Fungi.</a>",
+      "status": "<strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2021.01.074.",
+      "links": [
+        "publication_pdfs/2021_Li_etal_Current_Biology.pdf",
+        "https://www.cell.com/current-biology/issue?pii=S0960-9822(20)X0009-1#fullCover"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "Current Biology"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1016/j.cub.2021.01.074"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1016/j.cub.2021.01.074"
+        ]
+      ]
+    },
+    {
+      "authors": "32. <strong>Steenwyk, J.L.</strong>^, T.J. Buida III, A.L. LaBella, Y. Li, X.-X. Shen, &amp; A. Rokas^ (2021).",
       "title": "<a href=\"publication_pdfs/2021_Steenwyk_etal_Bioinformatics.pdf\">PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data.</a>",
       "status": "<strong><i>Bioinformatics</i></strong>. DOI: 10.1093/bioinformatics/btab096.",
       "links": [
@@ -1822,29 +1845,6 @@
         [
           "altmetric",
           "doi: 10.1093/bioinformatics/btab096"
-        ]
-      ]
-    },
-    {
-      "authors": "32. Li, Y., <strong>J.L. Steenwyk</strong>, Y. Chang, Y. Wang, T.Y. James, J.E. Stajich, J.W. Spatafora, M. Groenewald, C. Dunn, C.T. Hittinger, X.-X. Shen^, A. Rokas^ (2021).",
-      "title": "<a href=\"publication_pdfs/2021_Li_etal_Current_Biology.pdf\">A genome-scale phylogeny of the kingdom Fungi.</a>",
-      "status": "<strong><i>Current Biology</i></strong>. DOI: 10.1016/j.cub.2021.01.074.",
-      "links": [
-        "publication_pdfs/2021_Li_etal_Current_Biology.pdf",
-        "https://www.cell.com/current-biology/issue?pii=S0960-9822(20)X0009-1#fullCover"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "Current Biology"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1016/j.cub.2021.01.074"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1016/j.cub.2021.01.074"
         ]
       ]
     },
@@ -1942,29 +1942,7 @@
       ]
     },
     {
-      "authors": "27. Santos, R.A.C., O. Rivero-Menendez, <strong>J.L. Steenwyk</strong>, M.E. Mead, G.H. Goldman^, A. Alastruey-Izquierdo, &amp; A. Rokas^ (2020).",
-      "title": "<a href=\"publication_pdfs/2020_dos_Santos_Microbiology_Resource_Announcements.pdf\">Draft genome sequences of four <i>Aspergillus</i> section <i>Fumigati</i> clinical strains.</a>",
-      "status": "<strong><i>Microbiology Resource Announcements</i></strong>. DOI: 10.1128/MRA.00856-20.",
-      "links": [
-        "publication_pdfs/2020_dos_Santos_Microbiology_Resource_Announcements.pdf"
-      ],
-      "bold": [
-        "J.L. Steenwyk",
-        "Microbiology Resource Announcements"
-      ],
-      "badges": [
-        [
-          "dimensions",
-          "10.1128/MRA.00856-20"
-        ],
-        [
-          "altmetric",
-          "doi: 10.1128/MRA.00856-20"
-        ]
-      ]
-    },
-    {
-      "authors": "26. Filho, A.P.C., G.T.P. Brancini, P.A. de Castro, J.A. Ferreira, L.P. Silva, M.C. Rocha, I. Malavazi, J.G.M. Pontes, T. Fill, R. Silva, F. Almeida, <strong>J.L. Steenwyk</strong>, A. Rokas, T.F. dos Reis, L.N.A. Ries, &amp; G.H. Goldman (2020).",
+      "authors": "27. Filho, A.P.C., G.T.P. Brancini, P.A. de Castro, J.A. Ferreira, L.P. Silva, M.C. Rocha, I. Malavazi, J.G.M. Pontes, T. Fill, R. Silva, F. Almeida, <strong>J.L. Steenwyk</strong>, A. Rokas, T.F. dos Reis, L.N.A. Ries, &amp; G.H. Goldman (2020).",
       "title": "<a href=\"publication_pdfs/2020_Filho_etal_mBio.pdf\"><i>Aspergillus fumigatus</i> G-protein coupled receptors GprM and GprJ are important for the regulation of the cell wall integrity pathway, secondary metabolite production, and virulence.</a>",
       "status": "<strong><i>mBio</i></strong>. DOI: 10.1128/mBio.02458-20.",
       "links": [
@@ -1982,6 +1960,28 @@
         [
           "altmetric",
           "doi: 10.1128/mBio.02458-20"
+        ]
+      ]
+    },
+    {
+      "authors": "26. Santos, R.A.C., O. Rivero-Menendez, <strong>J.L. Steenwyk</strong>, M.E. Mead, G.H. Goldman^, A. Alastruey-Izquierdo, &amp; A. Rokas^ (2020).",
+      "title": "<a href=\"publication_pdfs/2020_dos_Santos_Microbiology_Resource_Announcements.pdf\">Draft genome sequences of four <i>Aspergillus</i> section <i>Fumigati</i> clinical strains.</a>",
+      "status": "<strong><i>Microbiology Resource Announcements</i></strong>. DOI: 10.1128/MRA.00856-20.",
+      "links": [
+        "publication_pdfs/2020_dos_Santos_Microbiology_Resource_Announcements.pdf"
+      ],
+      "bold": [
+        "J.L. Steenwyk",
+        "Microbiology Resource Announcements"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.1128/MRA.00856-20"
+        ],
+        [
+          "altmetric",
+          "doi: 10.1128/MRA.00856-20"
         ]
       ]
     },
