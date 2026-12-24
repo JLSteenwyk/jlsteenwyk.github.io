@@ -1,0 +1,60 @@
+# Jacob L. Steenwyk
+
+> Jacob L. Steenwyk studies genome evolution, evaluates AI for biology and builds open-source tools including Iris, ClipKIT, PhyKIT and BioKIT.
+
+## Main pages
+
+- [Genomics, AI for science & research software](https://jlsteenwyk.com/): Jacob L. Steenwyk studies genome evolution, evaluates AI for biology and builds open-source tools including Iris, ClipKIT, PhyKIT and BioKIT.
+- [Genomics & bioinformatics publications](https://jlsteenwyk.com/publications.html): Search Jacob L. Steenwyk’s papers on fungal genomics, phylogenetics, scientific software and AI. Read short summaries and find PDFs and DOIs.
+- [Bioinformatics & scientific visualization tools](https://jlsteenwyk.com/software.html): Explore 20 tools, including Iris for scientific figures, ClipKIT for alignment trimming, PhyKIT for phylogenetics and BioKIT for genome analysis.
+- [Curriculum vitae](https://jlsteenwyk.com/curriculum_vitae.html): Academic appointments, education, consulting, awards, invited talks and service. Download Jacob L. Steenwyk’s CV.
+- [Genomics and bioinformatics in the news](https://jlsteenwyk.com/news.html): Read news coverage of Jacob L. Steenwyk’s work in genomics, evolutionary biology and bioinformatics.
+- [Bioinformatics tutorials & research resources](https://jlsteenwyk.com/resources.html): Learn how to infer phylogenetic trees, test conflicting evolutionary histories and make figures in R with Jacob L. Steenwyk’s tutorials and workshops.
+- [Science & art, from algorithms to journal covers](https://jlsteenwyk.com/science-art.html): Jacob L. Steenwyk’s journal covers, illustrations and computational art, with stories about yeasts, algorithms and conservation.
+- [Contact](https://jlsteenwyk.com/contact.html): Contact Jacob L. Steenwyk about evolutionary biology, scientific software and research collaborations.
+
+## Software
+
+- [Iris](https://jlsteenwyk.com/iris/): Iris helps scientists make figures, illustrations and graphical abstracts. Browse the gallery, choose a figure and adapt its Python or R code to your own data. [Documentation index](https://jlsteenwyk.com/iris/llms.txt)
+- [ClipKIT](https://jlsteenwyk.com/ClipKIT/): ClipKIT trims multiple sequence alignments for evolutionary studies. It keeps sites that help distinguish between different hypotheses about how species are related. Researchers can use ClipKIT in a browser or from the command line. [Documentation index](https://jlsteenwyk.com/ClipKIT/llms.txt)
+- [PhyKIT](https://jlsteenwyk.com/PhyKIT/): PhyKIT brings together tools for studying evolutionary trees and the sequence alignments behind them. Researchers use it to compare trees, measure how strongly genes support a relationship and investigate evolutionary events. [Documentation index](https://jlsteenwyk.com/PhyKIT/llms.txt)
+- [BioKIT](https://jlsteenwyk.com/BioKIT/): BioKIT brings several common genome analyses into one toolkit. It summarizes sequence alignments, measures the quality of genome assemblies and compares how often organisms use different codons for the same amino acid. [Documentation index](https://jlsteenwyk.com/BioKIT/llms.txt)
+- [OrthoHMM](https://jlsteenwyk.com/orthohmm/): OrthoHMM infers orthologous gene groups for comparative genomics and phylogenomics using Hidden Markov Models parameterized from substitution matrices. Its approach models sequence evolution to identify homologous relationships among proteins, including sequences from distantly related organisms. [Documentation index](https://jlsteenwyk.com/orthohmm/llms.txt)
+- [OrthoSNAP](https://jlsteenwyk.com/orthosnap/): OrthoSNAP identifies single-copy orthologous subgroups within larger gene families using a phylogenetically informed splitting and pruning procedure. These subgroups, called SNAP-OGs, provide molecular markers for phylogenomics, studies of positive selection, and other analyses of molecular evolution. [Documentation index](https://jlsteenwyk.com/orthosnap/llms.txt)
+- [orthofisher](https://jlsteenwyk.com/orthofisher/): orthofisher searches proteomes for a predetermined set of orthologs using HMMsearch. It classifies genes as single-copy, multi-copy, or absent and produces sequence files and copy-number summaries for phylogenetic analysis and comparisons of gene families across genomes. [Documentation index](https://jlsteenwyk.com/orthofisher/llms.txt)
+- [treehouse](https://github.com/JLSteenwyk/treehouse): treehouse is a graphical application for extracting subtrees from large phylogenies. Supply a list of tip names and a tree of interest, or choose a tree from its database, then download the resulting subtree as a PDF or Newick file.
+- [ggpubfigs](https://jlsteenwyk.com/ggpubfigs/): ggpubfigs is an R package for preparing figures for publications and presentations. It provides customized themes and colorblind-friendly palettes to support accessible scientific communication, and welcomes contributions of additional themes and palettes from the research community. [Documentation index](https://jlsteenwyk.com/ggpubfigs/llms.txt)
+- [pypubfigs](https://github.com/JLSteenwyk/pypubfigs): pypubfigs brings the themes and colorblind-friendly palettes of ggpubfigs to Python. It works with Matplotlib and seaborn so researchers can use consistent colors and styling across figures in a paper or presentation.
+- [ClustKIT](https://jlsteenwyk.com/clustkit/): Protein sequence clustering. [Documentation index](https://jlsteenwyk.com/clustkit/llms.txt)
+- [gokit](https://jlsteenwyk.com/gokit/): Gene Ontology enrichment. [Documentation index](https://jlsteenwyk.com/gokit/llms.txt)
+- [selkit](https://jlsteenwyk.com/selkit/): Selection analysis in Python. [Documentation index](https://jlsteenwyk.com/selkit/llms.txt)
+- [treeml](https://jlsteenwyk.com/treeml/): Machine learning with phylogenies. [Documentation index](https://jlsteenwyk.com/treeml/llms.txt)
+- [gh-skyline-python](https://jlsteenwyk.com/gh-skyline-python/): 3D models of GitHub contributions. [Documentation index](https://jlsteenwyk.com/gh-skyline-python/llms.txt)
+- [Aura](https://jlsteenwyk.com/aura/): Brand identity design. [Documentation index](https://jlsteenwyk.com/aura/llms.txt)
+- [Orthoflow](https://github.com/rbturnbull/orthoflow): Orthoflow runs end-to-end phylogenomic analyses from multiple input formats with a single command. It supports supermatrix and supertree approaches, bringing workflow execution, programming, and data handling together for researchers conducting phylogenetic analyses.
+- [Solu](https://jlsteenwyk.com/software.html#solu): Solu is a cloud-based platform for real-time genomic surveillance. It integrates new sequencing data, detects encoded antimicrobial resistance genes, and supports continuous monitoring through workflows designed around healthcare providers’ infrastructure, expertise, and data-security needs.
+- [LVBRS](https://jlsteenwyk.com/software.html#lvbrs): LVBRS, the Latch Verified Bulk RNA-Seq toolkit, runs bulk RNA-sequencing workflows in the cloud. It takes raw reads through analysis, differential expression, and functional enrichment, helping researchers focus on biological interpretation while the platform handles processing and data management.
+- [integRATE](https://github.com/haleyeidem/integRATE): integRATE is an R package that combines evidence from studies that measure different things. It puts results on a common scale so researchers can rank candidate genes across multiple datasets.
+
+## Research papers with plain-language summaries
+
+- [Discovery of additional ancient genome duplications in yeasts.](https://doi.org/10.1016/j.cub.2025.12.053): We found evidence of at least two more ancient whole-genome duplications in budding yeasts, suggesting these events may be more common in fungi than we thought.
+- [ClipKIT in the Browser: Fast Online Trimming of Multiple Sequence Alignments for Phylogenetics.](https://doi.org/10.1093/nar/gkaf325): We brought ClipKIT to the browser so researchers can trim and inspect sequence alignments without installing software.
+- [PhyKIT: A Multitool for Phylogenomics.](https://doi.org/10.1002/cpz1.70016): This guide shows how to use PhyKIT to check whether different genes support the same branches of an evolutionary tree.
+- [The Promise and Pitfalls of Synteny in Phylogenomics.](https://doi.org/10.1371/journal.pbio.3002632): The order of genes along chromosomes can help resolve difficult branches of the tree of life, but interpreting that evidence comes with its own challenges.
+- [Incongruence in the phylogenomics era.](https://doi.org/10.1038/s41576-023-00620-x): Genes can tell different evolutionary stories because of events such as hybridization or because of errors in the analysis, and this review explains how to tell the two apart.
+- [OrthoSNAP: a tree splitting and pruning algorithm for retrieving single-copy orthologs from gene family trees.](https://doi.org/10.1371/journal.pbio.3001827): Across seven datasets, OrthoSNAP recovered 10,704 extra groups of genes that were similarly useful for reconstructing evolutionary relationships.
+- [BioKIT: a versatile toolkit for processing and analyzing diverse types of sequence data.](https://doi.org/10.1093/genetics/iyac079): We used BioKIT to compare the quality of 901 genome assemblies and to study how fungi use different three-letter DNA codes for the same amino acid.
+- [An orthologous gene coevolution network provides insight into eukaryotic cellular and genomic structure and function.](https://doi.org/10.1126/sciadv.abn0105): By comparing nearly three million gene pairs across 332 yeast species, we found groups of genes that evolve at similar rates and often work together in the cell.
+- [ggpubfigs: colorblind friendly color palettes and ggplot2 graphic system extensions for publication-quality scientific figures.](https://doi.org/10.1128/MRA.00871-21): We built ggpubfigs to help researchers create figures with consistent styling and colors that readers with color vision deficiencies can distinguish.
+- [A genome-scale phylogeny of the kingdom Fungi.](https://doi.org/10.1016/j.cub.2021.01.074): Across 1,644 fungal species, analyses of 290 genes consistently supported 85% of the relationships in our fungal family tree.
+- [PhyKIT: a broadly applicable UNIX shell toolkit for processing and analyzing phylogenomic data.](https://doi.org/10.1093/bioinformatics/btab096): PhyKIT helps researchers spot biases in their data and find genes that may work together by comparing how quickly they evolve.
+- [A portrait of budding yeasts: A symbol of the arts, sciences and a whole greater than the sum of its parts.](https://doi.org/10.1002/yea.3518): My pop art portraits show the different shapes budding yeasts take and the different places a daughter cell can emerge.
+- [ClipKIT: a multiple sequence alignment-trimming software for accurate phylogenomic inference.](https://doi.org/10.1371/journal.pbio.3001007): In tests spanning nearly 140,000 sequence alignments, ClipKIT kept informative sites and helped researchers infer accurate evolutionary trees in less time.
+
+## Tutorials
+
+- [How to run long jobs in tmux](https://jlsteenwyk.com/tutorials/common_tmux_commands_and_explanations_thereof.html): Start a tmux session, run a command, detach and reconnect to check a long-running analysis. Follow the examples from a terminal.
+- [Phylogenomics tutorial | Proteomes to species tree](https://jlsteenwyk.com/tutorials/phylogenomics_made_easy.html): Build a species tree from proteomes in five steps using orthofisher, MAFFT, ClipKIT, PhyKIT and IQ-TREE. Follow the commands with example data.
+- [How to build a phylogenetic tree from sequences](https://jlsteenwyk.com/tutorials/seqs_to_tree.html): Infer a phylogeny from sequence data. Align sequences with MAFFT, trim the alignment with ClipKIT and reconstruct a tree with IQ-TREE.
+- [Phylogenomic sensitivity analysis tutorial](https://jlsteenwyk.com/tutorials/ub_sensitivity_analysis.html): Test how sampling genes, taxa and alignment sites affects phylogenetic inference. Follow worked examples of conflicting evolutionary relationships.

@@ -35,9 +35,8 @@ test('crawler discovery uses canonical portfolio URLs and all 14 hosted projects
   generate(true);
   assert.ok(read('robots.txt').includes('Sitemap: ' + base + 'sitemap.xml'));
   const maps = sitemap('sitemap.xml', 'sitemapindex');
-  for (const name of ['portfolio-sitemap.xml', 'projects-sitemap.xml']) assert.ok(maps.includes(base + name));
-  const projects = new Set([...maps.filter(u => u.endsWith('/sitemap.xml')), ...sitemap('projects-sitemap.xml', 'urlset')]
-    .map(url => new URL(url).pathname.split('/')[1]));
+  assert.ok(maps.includes(base + 'portfolio-sitemap.xml'));
+  const projects = new Set(maps.filter(u => u.endsWith('/sitemap.xml')).map(url => new URL(url).pathname.split('/')[1]));
   assert.equal(projects.size, 14);
   checkHtml('software.html', doc => {
     for (const link of doc.querySelectorAll('main a[href^="https://jlsteenwyk.com/"]')) {
@@ -58,6 +57,8 @@ test('crawler discovery uses canonical portfolio URLs and all 14 hosted projects
     assert.equal(doc.querySelector('meta[name="twitter:description"]').content, description);
     assert.ok(fs.existsSync(file(doc.querySelector('meta[property="og:image"]').content)));
     assert.doesNotMatch(doc.querySelector('meta[name=robots]')?.content || '', /noindex/);
+    const page = JSON.parse(doc.querySelector('script[data-discovery]').textContent);
+    if (url !== base) assert.deepEqual([page.url, page.name, page.description], [url, doc.title, description]);
   });
 });
 
@@ -99,5 +100,24 @@ test('the profile, software list, papers and images describe real content', () =
     const captions = graph(doc).image.map(img => img.caption);
     assert.equal(new Set(captions).size, 23);
     assert.ok(captions.every(Boolean));
+  });
+});
+
+test('llms.txt lists every tool and summarized paper with working links', () => {
+  const guide = read('llms.txt');
+  const links = [...guide.matchAll(/\]\((https:[^)]+)\)/g)].map(m => m[1]);
+  const maps = new Set(sitemap('sitemap.xml', 'sitemapindex'));
+  for (const link of links.filter(url => url.startsWith(base))) {
+    const name = new URL(link).pathname.split('/')[1];
+    // Project pages are published from their own repositories.
+    if (!maps.has(base + name + '/sitemap.xml')) assert.ok(fs.existsSync(file(link.split('#')[0])), link);
+  }
+  checkHtml('software.html', doc => {
+    assert.equal(guide.split('## Software')[1].split('\n## ')[0].match(/^- /gm).length, doc.querySelectorAll('#all-tools a').length);
+  });
+  checkHtml('publications.html', doc => {
+    for (const card of doc.querySelectorAll('[data-kind="research"]:has(.paper-summary)')) {
+      assert.ok(links.includes(card.querySelector('.doi-link').href));
+    }
   });
 });

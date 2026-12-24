@@ -8,6 +8,12 @@ const author = 'Jacob L. Steenwyk';
 const person = { '@id': root + '#person' };
 const website = { '@id': root + '#website' };
 const context = 'https://schema.org';
+// Pages whose main content is a list of links or works.
+const collections = new Set(['arts.html', 'arts_music.html', 'arts_poetry.html', 'blog/index.html',
+  'evo_goodreads/index.html', 'genomely.html', 'news.html', 'resources.html', 'sciart.html']);
+// Projects at jlsteenwyk.com/<name>/ that publish their own llms.txt.
+const documented = new Set(['aura', 'BioKIT', 'ClipKIT', 'clustkit', 'ggpubfigs', 'gh-skyline-python', 'gokit',
+  'iris', 'orthofisher', 'orthohmm', 'orthosnap', 'PhyKIT', 'selkit', 'treeml']);
 const xml = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const text = element => element.textContent.trim().replace(/\s+/g, ' ');
 const entry = (item, i) => ({ '@type': 'ListItem', position: i + 1, item });
@@ -73,8 +79,11 @@ function structured(doc, file, url) {
   } else if (file.startsWith('tutorials/')) {
     page['@type'] = 'LearningResource';
     page.learningResourceType = 'Tutorial';
-  } else {
-    return null;
+  } else if (file === 'curriculum_vitae.html') {
+    page['@type'] = 'ProfilePage';
+    page.mainEntity = { ...person, '@type': 'Person', name: author, url: root };
+  } else if (collections.has(file)) {
+    page['@type'] = 'CollectionPage';
   }
   return page;
 }
@@ -109,6 +118,30 @@ function metadata(doc, file, url) {
   return tags.join('\n');
 }
 
+// A plain-text guide for AI tools, built from the same visible content as the structured data.
+function guide(pages) {
+  const line = (name, url, note) => '- [' + name + '](' + url + ')' + (note ? ': ' + note : '');
+  const { tools, studies } = pages;
+  const main = ['index.html', 'publications.html', 'software.html', 'curriculum_vitae.html', 'news.html',
+    'resources.html', 'science-art.html', 'contact.html'];
+  const lessons = Object.keys(pages.meta).filter(file => file.startsWith('tutorials/'));
+  const describe = file => {
+    const { title, url, description } = pages.meta[file];
+    return line(title.replace(' | ' + author, ''), url, description);
+  };
+  return ['# ' + author, '', '> ' + pages.meta['index.html'].description, '',
+    '## Main pages', '', ...main.map(describe), '',
+    '## Software', '', ...tools.map(({ item }) => {
+      const home = item.sameAs || item.codeRepository || item.url;
+      const name = home.startsWith(root) && new URL(home).pathname.split('/')[1];
+      const index = documented.has(name) ? ' [Documentation index](' + root + name + '/llms.txt)' : '';
+      return line(item.name, home, item.description.replace(/\.?$/, '.') + index);
+    }), '',
+    '## Research papers with plain-language summaries', '',
+    ...studies.map(({ item }) => line(item.name, item.sameAs, item.description)), '',
+    '## Tutorials', '', ...lessons.map(describe), ''].join('\n');
+}
+
 function generate(check = false) {
   const dir = path.resolve(__dirname, '..');
   const write = (file, value) => {
@@ -118,6 +151,7 @@ function generate(check = false) {
     fs.writeFileSync(dest, value);
   };
   const urls = [];
+  const pages = { meta: {} };
   const folders = ['', 'blog', 'evo_goodreads', 'news_announcements', 'tutorials'];
   for (const folder of folders) {
     for (const name of fs.readdirSync(path.join(dir, folder)).filter(s => s.endsWith('.html')).sort()) {
@@ -131,6 +165,9 @@ function generate(check = false) {
         const url = doc.querySelector('link[rel=canonical]').href;
         assert.ok(url.startsWith(root) && !url.includes('?') && !url.includes('#'), file);
         const tags = metadata(doc, file, url);
+        pages.meta[file] = { title: doc.title, url, description: doc.querySelector('meta[name="description"]').content };
+        if (file === 'software.html') pages.tools = software(doc, url).itemListElement;
+        if (file === 'publications.html') pages.studies = papers(doc, url).itemListElement;
         const updated = source
           .replace(/^  <meta (?:property="og:|name="twitter:).*\n/gm, '')
           .replace(/^  <script type="application\/ld\+json" data-discovery>[\s\S]*?<\/script>\n/m, '')
@@ -146,6 +183,7 @@ function generate(check = false) {
   }
   const xmlHead = '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n';
+  write('llms.txt', guide(pages));
   write('portfolio-sitemap.xml', xmlHead + urls.join('\n') + '\n</urlset>\n');
 }
 module.exports = generate;
