@@ -265,6 +265,31 @@
   ],
   "publications": [
     {
+      "authors": "105. <strong>Steenwyk, J.L.</strong>",
+      "title": "<u>gokit: A reproducible command-line toolkit for Gene Ontology enrichment analysis and comparative functional profiling.</u>",
+      "status": "<strong><i>Submitted.</i></strong>",
+      "links": [
+        "https://github.com/JLSteenwyk/gokit",
+        "https://jlsteenwyk.com/gokit/"
+      ],
+      "bold": [
+        "Steenwyk, J.L.",
+        "Submitted."
+      ],
+      "badges": []
+    },
+    {
+      "authors": "104. <strong>Steenwyk, J.L.</strong>",
+      "title": "<u>The distribution of gaps influences the effectiveness of multiple sequence alignment filtering.</u>",
+      "status": "<strong><i>Submitted.</i></strong>",
+      "links": [],
+      "bold": [
+        "Steenwyk, J.L.",
+        "Submitted."
+      ],
+      "badges": []
+    },
+    {
       "authors": "103. <strong>Steenwyk, J.L.</strong>",
       "title": "<u>ClustKIT improves protein family recovery at low sequence identity.</u>",
       "status": "<strong><i>Submitted.</i></strong>",

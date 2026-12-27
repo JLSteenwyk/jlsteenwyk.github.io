@@ -318,6 +318,8 @@ test('local publication filters combine author, text, type and year', () => {
   try {
     const here = window.location.href;
     assert.ok(search('Koljalg').includes('paper-102'));
+    type.value = 'submitted';
+    assert.deepEqual(search(''), ['paper-105', 'paper-104', 'paper-103', 'paper-101']);
     type.value = 'research';
     year.value = '2026';
     assert.deepEqual(search('s41586-026-10137-y'), ['paper-92']);
@@ -436,7 +438,7 @@ test('paper summaries can be read without JavaScript or combined with the existi
     assert.deepEqual(visible().map(c => c.id), ['paper-31']);
     doc.querySelector('[data-reset]').click();
     assert.equal(year.value, '');
-    assert.equal(visible().length, 109);
+    assert.equal(visible().length, original.window.document.querySelectorAll('.pub-card').length);
     assert.equal(window.location.search, '');
   } finally { original.window.close(); dom.window.close(); }
 });
