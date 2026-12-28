@@ -290,21 +290,7 @@
       "badges": []
     },
     {
-      "authors": "103. <strong>Steenwyk, J.L.</strong>",
-      "title": "<u>ClustKIT improves protein family recovery at low sequence identity.</u>",
-      "status": "<strong><i>Submitted.</i></strong>",
-      "links": [
-        "https://github.com/JLSteenwyk/clustkit",
-        "https://jlsteenwyk.com/clustkit/"
-      ],
-      "bold": [
-        "Steenwyk, J.L.",
-        "Submitted."
-      ],
-      "badges": []
-    },
-    {
-      "authors": "102. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
+      "authors": "103. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
       "title": "<u>Site Subsampling Based on Posterior Mean Site Frequency Improves Phylogenomic Estimation Accuracy.</u>",
       "status": "<strong><i>Submitted.</i></strong>",
       "links": [],
@@ -313,6 +299,30 @@
         "Submitted."
       ],
       "badges": []
+    },
+    {
+      "authors": "102. <strong>Steenwyk, J.L.</strong> (2026).",
+      "title": "<a href=\"https://www.preprints.org/manuscript/202612.2907\">ClustKIT improves protein family recovery at low sequence identity.</a>",
+      "status": "<strong><i>Preprints</i></strong>. DOI: 10.20944/preprints202612.2907.v1.",
+      "links": [
+        "https://www.preprints.org/manuscript/202612.2907",
+        "https://github.com/JLSteenwyk/clustkit",
+        "https://jlsteenwyk.com/clustkit/"
+      ],
+      "bold": [
+        "Steenwyk, J.L.",
+        "Preprints"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.20944/preprints202612.2907.v1"
+        ],
+        [
+          "altmetric",
+          "doi: 10.20944/preprints202612.2907.v1"
+        ]
+      ]
     },
     {
       "authors": "101. Cao, X.*, C. Liu*, D. Liu*, Y. Wang*, <strong>J.L. Steenwyk</strong>, X. Zhong, Y. Wang, H. Liu, Q. Zhang, X.-X. Shen, Z. Qu, C. Shao, S. Li, &amp; Y. Li^ (2026).",

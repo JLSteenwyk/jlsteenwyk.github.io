@@ -319,9 +319,11 @@ test('local publication filters combine author, text, type and year', () => {
     const here = window.location.href;
     assert.ok(search('Koljalg').includes('paper-102'));
     type.value = 'submitted';
-    assert.deepEqual(search(''), ['paper-105', 'paper-104', 'paper-103', 'paper-101']);
-    type.value = 'research';
+    assert.deepEqual(search(''), ['paper-105', 'paper-104', 'paper-101']);
+    type.value = 'preprint';
     year.value = '2026';
+    assert.deepEqual(search('10.20944/preprints202612.2907.v1'), ['paper-103']);
+    type.value = 'research';
     assert.deepEqual(search('s41586-026-10137-y'), ['paper-92']);
     assert.deepEqual(search('no publication matches this test phrase'), []);
     assert.equal(d.querySelector('.empty-state').hidden, false);
