@@ -265,18 +265,7 @@
   ],
   "publications": [
     {
-      "authors": "105. <strong>Steenwyk, J.L.</strong>",
-      "title": "<u>The distribution of gaps influences the effectiveness of multiple sequence alignment filtering.</u>",
-      "status": "<strong><i>Submitted.</i></strong>",
-      "links": [],
-      "bold": [
-        "Steenwyk, J.L.",
-        "Submitted."
-      ],
-      "badges": []
-    },
-    {
-      "authors": "104. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
+      "authors": "105. Zhang, Q., H. Liu, <strong>J.L. Steenwyk</strong>, B. Feng, X. Tian, X. Zhou, X.-X. Shen, X. Cao, Z. Qu, &amp; Y. Li.",
       "title": "<u>Site Subsampling Based on Posterior Mean Site Frequency Improves Phylogenomic Estimation Accuracy.</u>",
       "status": "<strong><i>Submitted.</i></strong>",
       "links": [],
@@ -285,6 +274,28 @@
         "Submitted."
       ],
       "badges": []
+    },
+    {
+      "authors": "104. <strong>Steenwyk, J.L.</strong> (2026).",
+      "title": "<a href=\"https://www.preprints.org/manuscript/202612.3162\">The distribution of gaps influences the effectiveness of multiple sequence alignment filtering.</a>",
+      "status": "<strong><i>Preprints</i></strong>. DOI: 10.20944/preprints202612.3162.v1.",
+      "links": [
+        "https://www.preprints.org/manuscript/202612.3162"
+      ],
+      "bold": [
+        "Steenwyk, J.L.",
+        "Preprints"
+      ],
+      "badges": [
+        [
+          "dimensions",
+          "10.20944/preprints202612.3162.v1"
+        ],
+        [
+          "altmetric",
+          "doi: 10.20944/preprints202612.3162.v1"
+        ]
+      ]
     },
     {
       "authors": "103. <strong>Steenwyk, J.L.</strong> (2026).",
